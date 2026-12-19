@@ -32,6 +32,47 @@ def clean_prezi(value):
         raise ValueError("Provide a shareable HTTPS link to a presentation on prezi.com.")
     return value
 
+def parse_lesson_numbers(value):
+    """Accept individual numbers, joined numbers, and inclusive ranges."""
+    text = clean_text(value, "Numer zajęć", 80)
+    parts = re.split(r"\s*(\band\b|\bi\b|\boraz\b|[&+,;/\-–—])\s*", text, flags=re.IGNORECASE)
+    numbers = []
+    previous = None
+    for i, part in enumerate(parts[::2]):
+        match = re.fullmatch(r"(?:(?:p|lessons?|zajęcia)\s*)?([0-9]{1,3})", part.strip(), flags=re.IGNORECASE)
+        if not match or int(match.group(1)) < 1:
+            raise ValueError("Wpisz numer, np. 1, P10, 1 and 2, 1/2 lub 1–3.")
+        n = int(match.group(1))
+        if i and parts[2*i-1] in ("-", "–", "—"):
+            if n < previous:
+                raise ValueError("Zakres numerów zajęć musi rosnąć, np. 1–3.")
+            numbers.extend(range(previous + 1, n + 1))
+        else:
+            numbers.append(n)
+        previous = n
+    return tuple(sorted(set(numbers)))
+
+def existing_numbers(lesson):
+    try:
+        return parse_lesson_numbers(lesson.get("number"))
+    except ValueError:
+        return ()
+
+def format_lesson_numbers(numbers):
+    numbers = tuple(sorted(set(numbers)))
+    if len(numbers) == 1:
+        return numbers[0]
+    groups = []
+    start = end = numbers[0]
+    for n in numbers[1:]:
+        if n == end + 1:
+            end = n
+        else:
+            groups.append(str(start) if start == end else f"{start}–{end}")
+            start = end = n
+    groups.append(str(start) if start == end else f"{start}–{end}")
+    return ", ".join(groups)
+
 def publish(catalogue, inputs):
     group = clean_text(inputs.get("group", ""), "Group", 40)
     valid = {g["id"] for g in catalogue["groups"]}
@@ -41,36 +82,37 @@ def publish(catalogue, inputs):
     title = clean_text(inputs.get("title", ""), "Tytuł", 160)
     url = clean_prezi(inputs.get("prezi_url", ""))
     lessons = catalogue["lessons"]
+    same_group = [l for l in lessons if l.get("group") == group and str(l.get("semester")) == semester]
     raw_number = str(inputs.get("lesson_number") or "").strip()
     if raw_number:
-        if re.fullmatch(r"[0-9]{1,3}", raw_number) is None or int(raw_number) < 1:
-            raise ValueError("Numer zajęć musi być liczbą całkowitą od 1 do 999.")
-        number = int(raw_number)
+        numbers = parse_lesson_numbers(raw_number)
     else:
-        same_group = [l for l in lessons if l.get("group") == group and str(l.get("semester")) == semester]
-        # An accidental retry with the same Prezi URL updates the existing item.
-        identical = next((l for l in same_group if any(r.get("url") == url and str(r.get("label", "")).casefold() == "prezi"
-            for r in l.get("resources", [])) and str(l.get("number", "")).isdecimal()), None)
+        # Repeated submission of the same URL with no number is an update.
+        identical = next((l for l in same_group if existing_numbers(l) and any(
+            r.get("url") == url and str(r.get("label", "")).casefold() == "prezi"
+            for r in l.get("resources", []))), None)
         if identical is not None:
-            number = int(identical["number"])
+            numbers = existing_numbers(identical)
         else:
-            number = max((int(l["number"]) for l in same_group if str(l.get("number", "")).isdecimal()), default=0) + 1
-        if number > 999:
-            raise ValueError("Brak wolnych numerów zajęć w tym semestrze.")
-    existing = next((l for l in lessons if l.get("group") == group
-        and str(l.get("semester")) == semester and str(l.get("number")) == str(number)), None)
+            n = max((n for l in same_group for n in existing_numbers(l)), default=0) + 1
+            if n > 999:
+                raise ValueError("Brak wolnych numerów zajęć w tym semestrze.")
+            numbers = (n,)
+    number = format_lesson_numbers(numbers)
+    existing = next((l for l in same_group if existing_numbers(l) == numbers), None)
     if existing is None:
         existing = {"group": group, "semester": semester, "number": number, "title": title, "resources": []}
         lessons.append(existing)
+    existing["number"] = number
     existing["title"] = title
     existing["resources"] = [r for r in existing.get("resources", [])
         if str(r.get("label", "")).casefold() != "prezi"] + [{"label": "Prezi", "url": url}]
     group_order = {g["id"]: i for i, g in enumerate(catalogue["groups"])}
     def sort_key(l):
         semester_key = str(l.get("semester", ""))
-        number_key = str(l.get("number", ""))
+        numbers = existing_numbers(l)
         return (group_order.get(l.get("group"), 999), semester_key.casefold().zfill(3),
-            int(number_key) if number_key.isdecimal() else 9999, number_key)
+            numbers or (9999,), str(l.get("number", "")))
     lessons.sort(key=sort_key)
     return catalogue
 

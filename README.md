@@ -10,7 +10,7 @@ Only users with write access to this GitHub repository can run its publishing wo
 
 1. In Settings → Pages, set the publishing source to **GitHub Actions** once.
 2. Open **Actions → Teacher panel — Publish Prezi → Run workflow** on the default branch (`main`).
-3. Select a teaching group, enter the presentation title and a public/shareable HTTPS Prezi link. Semester defaults to 1; leave the lesson number empty to assign the next available number automatically.
+3. Select a teaching group, enter the presentation title and a public/shareable HTTPS Prezi link. Semester defaults to 1; leave the lesson number empty to assign the next available number automatically. Combined lessons can be entered as e.g. `1 and 2`, `1/2`, `P1/P2` or `1–2`.
 4. Click **Run workflow**. Wait for the publishing and deployment jobs to succeed.
 5. The Presentations section appears on INGNITION automatically once the first presentation is published. Students can select their group and semester.
 

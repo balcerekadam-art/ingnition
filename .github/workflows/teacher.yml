@@ -33,7 +33,7 @@ name: Teacher panel — Publish Prezi
         default: "1"
         type: string
       lesson_number:
-        description: Numer zajęć (pusty = automatyczny następny)
+        description: Numer zajęć (np. 1, P10, 1 and 2; pusty = następny)
         required: false
         type: string
 
