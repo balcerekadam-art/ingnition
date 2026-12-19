@@ -64,12 +64,24 @@ function videoTile(v) {
   return '<a class="tile" href="'+h(videoURL(v))+'" target="_blank" rel="noopener noreferrer"><div class="video-icon">'+icon("play")+'</div><span class="tile-label">ROCK YOUR ENGLISH · #'+h(v.episode)+'</span><h3>'+h(v.title)+'</h3><span class="tile-link">Obejrzyj na YouTube ↗</span></a>';
 }
 function hasPresentations() { return data.lessons.lessons.length > 0; }
+function homePresentations() {
+  if(!hasPresentations()) return "";
+  const groups=data.lessons.groups.map(g=>({group:g,lessons:data.lessons.lessons.filter(l=>l.group===g.id)})).filter(item=>item.lessons.length);
+  const groupTiles=groups.map(({group,lessons})=>{
+    const n=lessons.length;
+    const count=n+" "+(n===1?"prezentacja":n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?"prezentacje":"prezentacji");
+    const preview=lessons.slice(-2).reverse().map(l=>h((l.number?"Zajęcia "+l.number+": ":"")+l.title)).join("<br>");
+    return '<a class="tile" href="#classroom/'+encodeURIComponent(group.id)+'">'+icon("presentation")+'<span class="tile-label">'+h(count)+'</span><h3>'+h(group.label)+'</h3><p>'+preview+'</p><span class="tile-link">Prezentacje grupy →</span></a>';
+  }).join("");
+  return sectionHead("Presentations","Wybierz swoją grupę","#classroom","Wszystkie prezentacje")+'<div class="grid">'+groupTiles+'</div>';
+}
 function home() {
   const tiles = Object.entries(sections).filter(([id])=>id!=="classroom"||hasPresentations()).map(([id,[title,desc,ico]]) =>
     '<a class="tile" href="#'+id+'">'+icon(ico)+'<h3>'+h(title)+'</h3><p>'+h(desc)+'</p><span class="tile-link">Otwórz →</span></a>').join("");
   const worldTiles = data.grammar.worlds.map(w=>'<a class="tile" href="#grammar?world='+h(w.id)+'"><span class="tile-label">'+w.topics.length+' zagadnień</span><h3>'+h(w.title)+'</h3><p>'+h(w.description)+'</p><span class="tile-link">Przejdź do gramatyki →</span></a>').join("");
   view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions">'+(hasPresentations()?'<a class="btn primary" href="#classroom">Moje prezentacje →</a><a class="btn" href="#grammar">Zacznij od gramatyki</a>':'<a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a>')+'</div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section>'+
     sectionHead("Explore INGNITION")+'<div class="grid'+(hasPresentations()?' four':'')+'">'+tiles+'</div>'+
+    homePresentations()+
     sectionHead("World of Grammar", data.grammar.topics.length+" zagadnień · "+data.grammar.questions.length+" ćwiczeń","#grammar","Wszystkie zagadnienia")+'<div class="grid">'+worldTiles+'</div>'+
     sectionHead("Rock Your English","Wybrane materiały wideo","#videos","Zobacz bibliotekę")+'<div class="grid">'+data.videos.videos.slice(0,3).map(videoTile).join("")+'</div>';
 }
