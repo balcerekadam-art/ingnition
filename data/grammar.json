@@ -1,0 +1,4896 @@
+{
+  "topics": [
+    {
+      "id": "simple",
+      "title": "Present Simple",
+      "motto": "Tak po prostu jest!",
+      "idea": "Mówisz o zwyczajach, faktach i tym, co regularnie się dzieje. Nie musisz robić tego właśnie teraz.",
+      "forms": [
+        "I / you / we / they + verb: I work.",
+        "He / she / it + verb-s: She works.",
+        "do not / does not + verb: She does not work.",
+        "Do / Does + subject + verb? Does she work?"
+      ],
+      "uses": [
+        "Rutyny: I check my emails every morning.",
+        "Fakty: Water freezes at 0°C under standard conditions.",
+        "Stany: I know the answer.",
+        "Rozkłady: The train leaves at six."
+      ],
+      "tips": [
+        "Po does i does not czasownik wraca do podstawowej formy: Does he work?",
+        "-es: watches, goes; spółgłoska + y: studies; have → has.",
+        "Always i usually pomagają, ale nie są automatycznym dowodem wyboru czasu."
+      ],
+      "life": "Gdy ktoś pyta, czym się zajmujesz, jak często trenujesz albo o której odjeżdża pociąg, nie musisz mówić o tej chwili. Present Simple opisuje Twój zwykły świat.",
+      "everyday": [
+        "I play volleyball on Tuesdays.",
+        "My favourite café closes at six."
+      ],
+      "professional": [
+        "The station keeps a record of each inspection.",
+        "She checks the duty roster every morning."
+      ]
+    },
+    {
+      "id": "continuous",
+      "title": "Present Continuous",
+      "motto": "Patrz! Dzieje się!",
+      "idea": "Włącz kamerę: coś jest w toku. Może też chodzić o sytuację tymczasową w obecnym okresie, niekoniecznie dokładnie w tej sekundzie.",
+      "forms": [
+        "subject + am / is / are + verb-ing: She is working.",
+        "subject + am / is / are + not + verb-ing: She is not working.",
+        "Am / Is / Are + subject + verb-ing? Is she working?"
+      ],
+      "uses": [
+        "Teraz: The crew is checking the equipment.",
+        "Tymczasowo: I am staying with a friend this week.",
+        "Zmiana: The weather is getting colder.",
+        "Ustalenie na przyszłość: We are meeting tomorrow."
+      ],
+      "tips": [
+        "Samo -ing nie wystarczy: She is working.",
+        "make → making; run → running; lie → lying.",
+        "Czasowniki stanu zwykle nie występują w tej formie: I know, nie I am knowing."
+      ],
+      "life": "Chcesz powiedzieć znajomemu, gdzie jesteś i co właśnie robisz? Albo wyjaśnić, że w tym tygodniu mieszkasz gdzie indziej? To właśnie język sytuacji w toku.",
+      "everyday": [
+        "I am waiting for the bus.",
+        "We are meeting our friends tomorrow."
+      ],
+      "professional": [
+        "The inspectors are reviewing the records.",
+        "The team is attending a course this week."
+      ]
+    },
+    {
+      "id": "past-simple",
+      "title": "Past Simple",
+      "motto": "Było, minęło!",
+      "idea": "Opowiadasz o czymś, co należy do zamkniętej przeszłości. Nie musisz podawać daty w każdym zdaniu, jeśli rozmówcy wiedzą, o którym okresie mówisz.",
+      "life": "Opowiedz o weekendzie, reklamuj zamówienie, które wczoraj nie dotarło, albo opisz przebieg zdarzenia. To podstawowy czas opowiadania historii.",
+      "forms": [
+        "+ I visited / I went. (regular -ed lub II forma)",
+        "− I did not visit / go.",
+        "? Did you visit / go?",
+        "To be: I/he/she was; you/we/they were."
+      ],
+      "uses": [
+        "Zamknięty moment: I called yesterday.",
+        "Kolejne wydarzenia: We arrived, signed in and left.",
+        "Dawny zwyczaj: I played tennis every week at school."
+      ],
+      "tips": [
+        "Po did/did not używamy formy podstawowej: Did you go?",
+        "Nie dodawaj -ed do nieregularnej II formy: went, nie goed.",
+        "Was/were nie potrzebują did: Were you there?"
+      ],
+      "everyday": [
+        "I ordered a jacket last Friday.",
+        "The parcel arrived on Monday."
+      ],
+      "professional": [
+        "The team attended a briefing yesterday.",
+        "The inspector wrote a report after the visit."
+      ]
+    },
+    {
+      "id": "past-continuous",
+      "title": "Past Continuous",
+      "motto": "Kamera cofa się w czasie!",
+      "idea": "Patrzysz na czynność w toku w wybranym momencie przeszłości. Past Simple mówi, co się stało; Past Continuous pokazuje tło albo to, co wtedy trwało.",
+      "life": "Kiedy ktoś pyta, co robiłeś, gdy zadzwonił telefon, możesz oddać całe tło historii. Przyda się też przy relacjonowaniu zdarzeń i wyjaśnianiu nieporozumień.",
+      "forms": [
+        "+ I/he/she was working; we/you/they were working.",
+        "− She was not working.",
+        "? Were they working?"
+      ],
+      "uses": [
+        "Tło: It was raining when we arrived.",
+        "Czynność w toku: At eight, I was reading.",
+        "Dwie czynności równoległe: While I was cooking, he was setting the table."
+      ],
+      "tips": [
+        "Nie pomijaj was/were.",
+        "When i while nie wybierają automatycznie czasu: liczy się znaczenie.",
+        "Czasowniki stanu zwykle nie mają formy ciągłej: I knew, nie I was knowing."
+      ],
+      "everyday": [
+        "I was watching a film when you called.",
+        "At seven, we were having dinner."
+      ],
+      "professional": [
+        "The crew members were reviewing the notes when the instructor arrived.",
+        "The witness was waiting outside at the time."
+      ]
+    },
+    {
+      "id": "present-perfect",
+      "title": "Present Perfect",
+      "motto": "Przeszłość ma coś do dziś!",
+      "idea": "Coś wydarzyło się wcześniej, ale interesuje Cię doświadczenie, skutek teraz lub okres, który wciąż trwa. Nie chodzi wyłącznie o to, kiedy to było.",
+      "life": "Szukasz kluczy? I have lost my keys. Odpowiadasz na pytanie o doświadczenie zawodowe? I have worked in a laboratory. Przy reklamacji liczy się często to, czego nadal nie otrzymano.",
+      "forms": [
+        "+ I/you/we/they have worked; he/she/it has worked.",
+        "− She has not received it.",
+        "? Have you seen it?",
+        "Have/has + past participle (III forma): gone, written, seen."
+      ],
+      "uses": [
+        "Skutek teraz: I have lost my wallet.",
+        "Doświadczenie bez daty: Have you ever visited Edinburgh?",
+        "Okres do teraz: I have lived here since 2020."
+      ],
+      "tips": [
+        "Z zamkniętą datą użyj Past Simple: I saw it yesterday.",
+        "Since = punkt początkowy; for = długość okresu.",
+        "Been to = odwiedził i wrócił; gone to = udał się tam i jeszcze nie wrócił (w typowym kontekście)."
+      ],
+      "everyday": [
+        "My order has not arrived yet.",
+        "Have you ever tried Thai food?"
+      ],
+      "professional": [
+        "The inspector has already checked the records.",
+        "We have received three reports so far."
+      ]
+    },
+    {
+      "id": "future",
+      "title": "Future Forms",
+      "motto": "Przewidujesz, planujesz czy masz już umówione?",
+      "idea": "Nie istnieje jedna forma na każdą przyszłość. Will, be going to i Present Continuous pomagają pokazać, czy właśnie podejmujesz decyzję, masz zamiar, widzisz oznaki czy masz konkretne ustalenia.",
+      "life": "Umawianie wizyty, obietnica pomocy, plany urlopowe i przewidywanie wyniku meczu: każda z tych sytuacji może wymagać innej formy.",
+      "forms": [
+        "will + verb: I will call.",
+        "am/is/are going to + verb: She is going to study.",
+        "am/is/are + verb-ing: We are meeting at six.",
+        "Pytania: Will you come? / Are you going to come?"
+      ],
+      "uses": [
+        "Decyzja teraz: I will answer the phone.",
+        "Zamiar: I am going to learn Spanish.",
+        "Przewidywanie z widocznych oznak: Look at those clouds! It is going to rain.",
+        "Ustalenie: I am seeing the dentist tomorrow at nine."
+      ],
+      "tips": [
+        "Po will nie używaj to.",
+        "Going to wymaga am/is/are.",
+        "Formy często się nakładają. Kontekst, a nie samo tomorrow, decyduje o najlepszej formie."
+      ],
+      "everyday": [
+        "I will help you carry that bag.",
+        "We are meeting Ola at the cinema at eight."
+      ],
+      "professional": [
+        "The instructor is going to prepare a new lesson.",
+        "We are attending the seminar on Friday; our places are booked."
+      ]
+    },
+    {
+      "id": "zero",
+      "title": "Zero Conditional",
+      "motto": "Takie są zasady gry!",
+      "idea": "Jeśli warunek zachodzi, zwykle zachodzi też skutek. To dobra konstrukcja do praw, zwyczajów, regulaminów i stałych konsekwencji, również tych wypowiadanych jako ostrzeżenia.",
+      "life": "Regulamin gry, instrukcja obsługi aplikacji czy zabawnie stanowcze zasady w domu: If you eat my chips, you buy me another packet. To brzmi jak stała reguła, nie jednorazowa obietnica. 😄",
+      "forms": [
+        "If + Present Simple, Present Simple.",
+        "If the screen is locked, the app hides the details.",
+        "The app hides the details if the screen is locked."
+      ],
+      "uses": [
+        "Prawo ogólne: If pure water reaches 100°C at standard atmospheric pressure, it boils.",
+        "Reguła: If you miss a deadline, you lose points.",
+        "Powtarzalny skutek: If I drink coffee late, I sleep badly."
+      ],
+      "tips": [
+        "Kiedy mówisz o konkretnej przyszłej konsekwencji, często lepszy jest First Conditional: If you eat my chips, I will hide the next packet.",
+        "When może zastąpić if, jeśli mówisz o regularnym skutku.",
+        "Przecinek zazwyczaj oddziela początkową część z if."
+      ],
+      "everyday": [
+        "If you forget your password, the website asks you to reset it.",
+        "If you borrow my book, you bring it back."
+      ],
+      "professional": [
+        "If a form is incomplete, the office returns it.",
+        "If students pass the course, they receive a certificate."
+      ]
+    },
+    {
+      "id": "first",
+      "title": "First Conditional",
+      "motto": "Jeżeli to się wydarzy, zrobię to!",
+      "idea": "Rozważasz realną możliwość w przyszłości i jej prawdopodobny skutek. To nie jest gwarancja, lecz plan, obietnica, ostrzeżenie lub przewidywanie zależne od warunku.",
+      "life": "Umawianie się z kimś, plan awaryjny na deszcz, obietnica oddania pieniędzy lub groźba utraty ostatniego kawałka pizzy: If you eat that slice, I will order another pizza just for myself.",
+      "forms": [
+        "If + Present Simple, will + verb.",
+        "If it rains, we will stay at home.",
+        "We will stay at home if it rains.",
+        "Możliwe także may/can lub tryb rozkazujący w części skutku."
+      ],
+      "uses": [
+        "Plan: If I finish early, I will call you.",
+        "Obietnica: If you need help, I will help.",
+        "Ostrzeżenie: If you miss the last bus, you will have to walk."
+      ],
+      "tips": [
+        "Zwykle nie używamy will w części z if w podstawowym typie 1.",
+        "Po will używamy bezokolicznika bez to.",
+        "Zero opisuje regułę; First konkretną możliwość na przyszłość."
+      ],
+      "everyday": [
+        "If the parcel arrives today, I will send you a photo.",
+        "If you book now, we will sit together."
+      ],
+      "professional": [
+        "If the report arrives before noon, I will read it this afternoon.",
+        "If the session is cancelled, the university will notify students."
+      ]
+    },
+    {
+      "id": "second",
+      "title": "Second Conditional",
+      "motto": "A gdyby tak…?",
+      "idea": "Wyobrażasz sobie inną rzeczywistość teraz lub w przyszłości. Past Simple nie oznacza tu zwykłej przeszłości, tylko dystans od rzeczywistości.",
+      "life": "Możesz marzyć o wygranej na loterii, dać delikatną radę albo zastanowić się, co zrobiłbyś w innym życiu. If I were you, I would ask for a refund.",
+      "forms": [
+        "If + Past Simple, would + verb.",
+        "If I had more time, I would travel.",
+        "If I were you, I would ask.",
+        "Could/might zamiast would może zmienić znaczenie na możliwość."
+      ],
+      "uses": [
+        "Marzenie: If I won the lottery, I would buy a house.",
+        "Rada: If I were you, I would apologise.",
+        "Hipotetyczna sytuacja: If we had a bigger room, we could invite more people."
+      ],
+      "tips": [
+        "W standardowym wzorze nie wstawiaj would po if.",
+        "W hipotetycznym If I were you używaj were; was też występuje potocznie w innych podmiotach I/he/she.",
+        "Nie myl z Third Conditional, który dotyczy nierealnej przeszłości."
+      ],
+      "everyday": [
+        "If I lived near the sea, I would swim every morning.",
+        "If I were you, I would check the delivery date."
+      ],
+      "professional": [
+        "If the classroom were larger, we could hold the meeting there.",
+        "If I had more experience, I would apply for that role."
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "Passive Voice",
+      "motto": "Nie kto, tylko co się stało!",
+      "idea": "Przesuwasz uwagę na obiekt lub osobę, której dotyczy czynność. W zdaniu The parcel was damaged najważniejsza jest uszkodzona przesyłka, nie sprawca. Możesz go podać przez by, jeśli jest istotny.",
+      "life": "Reklamacja hotelowa, zagubione zamówienie albo skarga na usługę: My room was not cleaned. The wrong item was delivered. Możesz rzeczowo opisać problem, nawet gdy nie wiesz, kto zawinił.",
+      "forms": [
+        "be w odpowiednim czasie + past participle (III forma).",
+        "Present Simple: The forms are checked.",
+        "Past Simple: The door was repaired.",
+        "Present Perfect: The order has been cancelled.",
+        "Future: The report will be sent."
+      ],
+      "uses": [
+        "Sprawca nieznany: My phone was stolen.",
+        "Ważniejszy wynik: The goods were delivered late.",
+        "Dokumentacja: The records are kept in a secure folder."
+      ],
+      "tips": [
+        "Zachowaj czas i zgodność liczby: was repaired / were repaired.",
+        "Nie zapomnij o be: The report was written, nie The report written.",
+        "Strona bierna zwykle wymaga czasownika przechodniego: The accident happened, nie was happened.",
+        "By wskazuje wykonawcę, with może wskazywać narzędzie."
+      ],
+      "everyday": [
+        "The wrong size was sent.",
+        "My hotel room has not been cleaned."
+      ],
+      "professional": [
+        "The report was signed yesterday.",
+        "The equipment is inspected regularly."
+      ]
+    },
+    {
+      "id": "past-perfect",
+      "title": "Past Perfect",
+      "motto": "Zanim to się stało, coś już było za nami!",
+      "idea": "Opowiadasz o przeszłości i cofasz się jeszcze o krok. Past Perfect wskazuje zdarzenie wcześniejsze od innego momentu w przeszłości. Nie trzeba go używać przy każdym zdarzeniu, jeśli kolejność jest oczywista.",
+      "life": "Spóźniasz się na pociąg, a on już odjechał. Wyjaśniasz, dlaczego na spotkaniu nie było dokumentów. W obu przypadkach przydaje się wcześniejsza przeszłość.",
+      "forms": [
+        "+ She had left before I arrived.",
+        "− She had not left when I called.",
+        "? Had she left before noon?",
+        "had + III forma dla każdej osoby."
+      ],
+      "uses": [
+        "Przyczyna wcześniejszego problemu: I had forgotten my password.",
+        "Stan do pewnego momentu w przeszłości: I had known him for years before we worked together.",
+        "Kolejność zdarzeń: By the time we arrived, the meeting had started."
+      ],
+      "tips": [
+        "Nie używaj had + II forma: had gone, nie had went.",
+        "Past Perfect potrzebuje punktu odniesienia w przeszłości, nawet gdy wynika on z wcześniejszego zdania.",
+        "Nie dodawaj go automatycznie do każdej czynności wykonanej dawniej."
+      ],
+      "everyday": [
+        "When I got to the station, the train had already left.",
+        "I could not pay because I had left my wallet at home."
+      ],
+      "professional": [
+        "By the time the meeting began, the team had reviewed the records.",
+        "The inspector discovered that someone had changed the date."
+      ]
+    },
+    {
+      "id": "present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "motto": "Od jakiegoś czasu jestem w akcji!",
+      "idea": "Liczy się trwanie albo niedawny przebieg czynności, który ma związek z teraz. Możesz nadal coś robić albo właśnie przestać. Wynik nie musi być skończony.",
+      "life": "Ktoś pyta, czemu masz mokre włosy albo dlaczego tak długo nie odpisujesz. I have been running. I have been studying. Wyjaśniasz, co zajmowało Twój czas.",
+      "forms": [
+        "+ I have been working; she has been working.",
+        "− He has not been sleeping well.",
+        "? How long have you been waiting?",
+        "have/has + been + -ing."
+      ],
+      "uses": [
+        "Czynność trwająca do teraz: I have been waiting for an hour.",
+        "Świeży ślad czynności: Your hands are dirty. Have you been painting?",
+        "Nacisk na proces: We have been reviewing the records all morning."
+      ],
+      "tips": [
+        "Since podaje początek, for długość.",
+        "Z czasownikami stanowymi, np. know, zwykle wybieramy Present Perfect Simple: I have known her for years.",
+        "Present Perfect Simple często podkreśla liczbę lub rezultat: I have written three emails; Continuous podkreśla zajęcie: I have been writing emails."
+      ],
+      "everyday": [
+        "I have been looking for my glasses all morning.",
+        "Have you been learning Spanish for long?"
+      ],
+      "professional": [
+        "The students have been preparing for the examination since Monday.",
+        "We have been reviewing the training records all afternoon."
+      ]
+    },
+    {
+      "id": "past-perfect-continuous",
+      "title": "Past Perfect Continuous",
+      "motto": "Ile czasu to trwało, zanim coś się stało?",
+      "idea": "Patrzysz na moment w przeszłości i opisujesz proces, który trwał wcześniej. Czas ten może wyjaśniać ówczesny stan, zmęczenie lub inny efekt.",
+      "life": "Wczoraj ktoś wyglądał na zmęczonego, bo długo pracował. Na spotkaniu byłeś zirytowany, bo godzinę czekałeś. Nie mierzysz czasu do dziś, tylko do tamtego momentu.",
+      "forms": [
+        "+ I had been waiting.",
+        "− I had not been sleeping well.",
+        "? Had you been working all day?",
+        "had + been + -ing."
+      ],
+      "uses": [
+        "Czas trwania przed wydarzeniem: We had been waiting for an hour when the taxi arrived.",
+        "Przyczyna stanu w przeszłości: He was tired because he had been studying.",
+        "Proces do konkretnego punktu: By noon, the group had been discussing the topic for two hours."
+      ],
+      "tips": [
+        "Nie myl punktów odniesienia: have been = do teraz, had been = do wtedy.",
+        "Past Perfect Simple podkreśla zakończony rezultat, Continuous wcześniejszy proces.",
+        "Stanowe know czy own zwykle pozostają w formie simple."
+      ],
+      "everyday": [
+        "I was soaked because I had been walking in the rain.",
+        "We had been looking for a flat for months before we found one."
+      ],
+      "professional": [
+        "The team had been reviewing the documents for two hours when the meeting ended.",
+        "The trainee was tired because she had been preparing for the assessment."
+      ]
+    },
+    {
+      "id": "future-continuous",
+      "title": "Future Continuous",
+      "motto": "Zajrzyj do przyszłości w trakcie akcji!",
+      "idea": "Wyobrażasz sobie konkretną chwilę w przyszłości i patrzysz, co będzie wtedy w toku. Nie chodzi o zakończenie czynności.",
+      "life": "Umawiasz telefon, ale o 18 będziesz prowadzić zajęcia. Możesz też uprzejmie zapytać o czyjeś plany: Will you be using the car tomorrow?",
+      "forms": [
+        "+ I will be working.",
+        "− She will not be working.",
+        "? Will you be working at six?",
+        "will + be + -ing."
+      ],
+      "uses": [
+        "Czynność w toku o przyszłej porze: At eight, I will be travelling.",
+        "Uprzejme pytanie o plan: Will you be using the meeting room?",
+        "Przewidywana rutyna: This time tomorrow, we will be attending a seminar."
+      ],
+      "tips": [
+        "Nie pomijaj be: will be working, nie will working.",
+        "Jeśli mówisz o zakończeniu do terminu, rozważ Future Perfect.",
+        "Po will nie ma to."
+      ],
+      "everyday": [
+        "This time tomorrow, I will be relaxing on the beach.",
+        "Will you be using the kitchen at seven?"
+      ],
+      "professional": [
+        "At ten tomorrow, the trainees will be attending a lecture.",
+        "I will be reviewing the documents during the afternoon."
+      ]
+    },
+    {
+      "id": "future-perfect",
+      "title": "Future Perfect",
+      "motto": "Do tego czasu będzie już zrobione!",
+      "idea": "Mówisz o rezultacie, który ma być osiągnięty najpóźniej w danym momencie w przyszłości. Przenosisz punkt widzenia w przyszłość i spoglądasz wstecz.",
+      "life": "Masz termin oddania pracy, pociąg albo gości na kolacji. Chcesz powiedzieć, że przed ich przyjazdem skończysz przygotowania.",
+      "forms": [
+        "+ I will have finished.",
+        "− She will not have finished.",
+        "? Will you have finished by Friday?",
+        "will + have + III forma."
+      ],
+      "uses": [
+        "Rezultat do terminu: By Friday, I will have sent the application.",
+        "Przewidywane doświadczenie do przyszłej daty: By July, she will have completed the course.",
+        "Stan trwający do przyszłego punktu: By June, we will have lived here for ten years."
+      ],
+      "tips": [
+        "By = do danego terminu; until = aż do danego momentu, zwykle z trwaniem.",
+        "Will have + III forma: written, nie wrote.",
+        "Future Continuous mówi o czynności w toku, Future Perfect o osiągniętym stanie lub rezultacie."
+      ],
+      "everyday": [
+        "By the time you arrive, I will have cooked dinner.",
+        "By next June, we will have paid off the loan."
+      ],
+      "professional": [
+        "By Friday, the team will have submitted the report.",
+        "By the end of the course, the students will have completed six assessments."
+      ]
+    },
+    {
+      "id": "future-perfect-continuous",
+      "title": "Future Perfect Continuous",
+      "motto": "Do tego czasu minie już tyle godzin!",
+      "idea": "Wyobrażasz sobie przyszły moment i liczysz, jak długo będzie do niego trwała dana czynność. Najważniejszy jest czas trwania, nie liczba ukończonych rzeczy.",
+      "life": "Zbliża się koniec zmiany, długa podróż albo rocznica nauki języka. Możesz powiedzieć, ile czasu będzie już za Tobą do określonej godziny lub daty.",
+      "forms": [
+        "+ I will have been working.",
+        "− I will not have been working long.",
+        "? How long will you have been working by noon?",
+        "will + have + been + -ing."
+      ],
+      "uses": [
+        "Czas do przyszłego momentu: By six, I will have been studying for three hours.",
+        "Przewidywany długi proces: By July, she will have been training for a year.",
+        "Nacisk na trwanie, nie efekt końcowy."
+      ],
+      "tips": [
+        "To rzadziej potrzebna konstrukcja; prostsza forma często wystarcza w rozmowie.",
+        "Nie myl will have been working z will be working (tylko czynność w danym momencie).",
+        "Z know użyj zwykle will have known, nie will have been knowing."
+      ],
+      "everyday": [
+        "By midnight, we will have been travelling for ten hours.",
+        "By May, I will have been learning English for five years."
+      ],
+      "professional": [
+        "By noon, the group will have been discussing the case for three hours.",
+        "By July, she will have been teaching at the university for a decade."
+      ]
+    },
+    {
+      "id": "third",
+      "title": "Third Conditional",
+      "motto": "Gdybym wtedy wiedział…!",
+      "idea": "Rozważasz inną wersję przeszłości. Coś już się stało lub nie stało, a Ty wyobrażasz sobie alternatywną konsekwencję. To świat żalu, refleksji i wniosków, nie przewidywań.",
+      "life": "Nie zarezerwowałeś biletów, a koncert się wyprzedał. Wyobrażasz sobie, co by było, gdybyś zrobił to wcześniej. W pracy możesz rozmawiać o lekcjach wyciągniętych z przeszłych decyzji bez przypisywania winy.",
+      "forms": [
+        "If + Past Perfect, would have + III forma.",
+        "If I had booked earlier, I would have got a ticket.",
+        "If we had not missed the bus, we would have arrived on time.",
+        "Could/might have wyrażają możliwość, nie pewność skutku."
+      ],
+      "uses": [
+        "Żal: If I had listened, I would have understood.",
+        "Alternatywny rezultat w przeszłości: If she had called, I would have answered.",
+        "Ostrożne wnioskowanie: If we had known, we might have chosen differently."
+      ],
+      "tips": [
+        "Nie wstawiaj automatycznie would have po if: If I had known, nie If I would have known.",
+        "Had + III forma; would have + III forma.",
+        "Nie myl z Second Conditional, który zwykle dotyczy hipotetycznego teraz lub przyszłości."
+      ],
+      "everyday": [
+        "If I had charged my phone, I would have been able to call you.",
+        "If we had booked a table, we would not have waited outside."
+      ],
+      "professional": [
+        "If the team had received the documents earlier, it might have reviewed them before the meeting.",
+        "If I had read the instructions, I would have understood the question."
+      ]
+    },
+    {
+      "id": "mixed-conditionals",
+      "title": "Mixed Conditionals",
+      "motto": "Wczoraj zmienia dziś. A dziś tłumaczy wczoraj!",
+      "idea": "Czasem warunek i skutek należą do różnych okresów. Dawna decyzja może wpływać na obecny stan, a obecna stała cecha może wyjaśniać hipotetyczną przeszłość.",
+      "life": "Gdybyś wcześniej nauczył się jeździć samochodem, nie musiałbyś dziś prosić o podwózkę. Gdybyś był bardziej zorganizowany, nie zapomniałbyś wczoraj o urodzinach. W obu zdaniach czas warunku i skutku jest różny.",
+      "forms": [
+        "Past → now: If + Past Perfect, would + bezokolicznik bez to.",
+        "If I had saved more, I would be less worried now.",
+        "Now (stała cecha) → past: If + Past Simple, would have + III forma.",
+        "If I were more patient, I would not have interrupted you yesterday."
+      ],
+      "uses": [
+        "Dawna decyzja, obecna konsekwencja.",
+        "Stała cecha wpływająca na dawne zdarzenie.",
+        "Porównanie własnych decyzji i aktualnych możliwości."
+      ],
+      "tips": [
+        "Najpierw ustal kiedy dotyczy warunek, a kiedy skutek.",
+        "Now i yesterday to wskazówki, ale rozumienie sensu jest ważniejsze niż mechaniczne dopasowanie.",
+        "Would have wskazuje hipotetyczny skutek w przeszłości, would + forma podstawowa skutek teraz lub później."
+      ],
+      "everyday": [
+        "If I had bought a bike, I would cycle to work now.",
+        "If I were better at remembering names, I would not have forgotten hers yesterday."
+      ],
+      "professional": [
+        "If I had taken that language course, I would feel more confident now.",
+        "If she were more familiar with the software, she would have completed the form yesterday."
+      ]
+    },
+    {
+      "id": "passive-tenses",
+      "title": "Passive Voice across tenses",
+      "motto": "Zmieniasz czas, ale nie zgub be!",
+      "idea": "Strona bierna zachowuje czas oryginalnego zdania. Zmienia się forma be, a III forma czasownika głównego pozostaje. W ten sposób odróżnisz to, co zrobiono, robi się i będzie zrobione.",
+      "life": "W sklepie internetowym status zamówienia może brzmieć is being packed, has been dispatched albo will be delivered. Każdy z nich oznacza coś innego. To samo dotyczy reklamacji i dokumentacji.",
+      "forms": [
+        "Present Continuous: The order is being processed.",
+        "Past Continuous: The room was being cleaned.",
+        "Past Perfect: The form had been signed.",
+        "Present Perfect: The parcel has been delivered.",
+        "Future Perfect: The work will have been completed."
+      ],
+      "uses": [
+        "Proces: The application is being reviewed.",
+        "Rezultat: The application has been approved.",
+        "Wcześniejszy rezultat: The form had been signed before the meeting."
+      ],
+      "tips": [
+        "Being występuje w konstrukcjach continuous passive; been w perfect passive.",
+        "Zachowuj zgodność z liczbą podmiotu: is/are, was/were, has/have.",
+        "Nie twórz na siłę rzadkich i ciężkich konstrukcji typu has been being repaired; często naturalniej brzmi active."
+      ],
+      "everyday": [
+        "My order is being processed.",
+        "The refund has been issued."
+      ],
+      "professional": [
+        "The records were being reviewed when I arrived.",
+        "The documents had been checked before the meeting."
+      ]
+    },
+    {
+      "id": "passive-modals",
+      "title": "Passive Voice with modals",
+      "motto": "Ma być zrobione. Ale przez kogo? Nieważne!",
+      "idea": "Łączysz możliwość, obowiązek, radę lub pozwolenie ze stroną bierną. Skupiasz się na tym, co może, powinno lub musi zostać wykonane.",
+      "life": "Chcesz oddać zakup albo zapytać, czy rezerwację da się zmienić. Can the booking be changed? Możesz też opisać warunki umowy lub poprosić o rozwiązanie problemu.",
+      "forms": [
+        "can/could + be + III forma: It can be changed.",
+        "must/should + be + III forma: The form must be signed.",
+        "may/might + be + III forma: It might be delayed.",
+        "? Can it be repaired?"
+      ],
+      "uses": [
+        "Możliwość: The date can be changed.",
+        "Obowiązek wynikający z zasad: The form must be signed.",
+        "Rada: The wording should be revised."
+      ],
+      "tips": [
+        "Po modalnym użyj be, nie is ani to be.",
+        "Must not be oznacza zakaz; does not have to be oznacza brak obowiązku.",
+        "Modalne nie otrzymują końcówki -s."
+      ],
+      "everyday": [
+        "Can my reservation be changed?",
+        "The item should be replaced."
+      ],
+      "professional": [
+        "The application must be submitted by Friday.",
+        "The statement may be revised after the meeting."
+      ]
+    },
+    {
+      "id": "modals-obligation",
+      "title": "Must, have to, should & need to",
+      "motto": "Muszę, mam obowiązek czy po prostu warto?",
+      "idea": "Wybierasz siłę wypowiedzi: obowiązek, potrzebę lub radę. Must i have to często się pokrywają, choć must może podkreślać stanowczość mówiącego, a have to wymóg sytuacji. Should jest zwykle łagodniejszą radą.",
+      "life": "Ktoś prosi o poradę, musisz zapłacić rachunek albo tłumaczysz, że nie trzeba rezerwować stolika. Szczególnie ważna jest różnica między nie wolno a nie trzeba.",
+      "forms": [
+        "must + forma podstawowa: I must go.",
+        "have/has to: She has to go.",
+        "should + forma podstawowa: You should call.",
+        "need to: I need to check.",
+        "must not = zakaz; do not have to = brak obowiązku."
+      ],
+      "uses": [
+        "Rada: You should read the reviews.",
+        "Obowiązek: I have to renew my passport.",
+        "Brak obowiązku: You do not have to come early.",
+        "Zakaz: You must not share this password."
+      ],
+      "tips": [
+        "Nie pisz must to ani should to.",
+        "Przeszły obowiązek: had to, nie musted.",
+        "Must not i do not have to mają zupełnie inne znaczenie."
+      ],
+      "everyday": [
+        "You should compare prices before booking a hotel.",
+        "I have to collect the parcel before Friday."
+      ],
+      "professional": [
+        "We have to submit the essay by Monday.",
+        "Visitors must not enter this restricted area."
+      ]
+    },
+    {
+      "id": "modals-possibility",
+      "title": "Can, could, may & might",
+      "motto": "Potrafię, mogę, a może…?",
+      "idea": "Te formy pomagają mówić o umiejętności, pozwoleniu, prośbie i możliwości. Znaczenie wynika z kontekstu: can może oznaczać umiejętność lub pozwolenie; could bywa przeszłością can lub uprzejmą prośbą; may i might sygnalizują możliwość.",
+      "life": "Prosisz o pomoc w hotelu, pytasz o miejsce na parkingu albo nie jesteś pewien, czy autobus przyjedzie. Nie musisz udawać pewności, jeśli jej nie masz.",
+      "forms": [
+        "can/could/may/might + forma podstawowa.",
+        "Can you help me? / Could you help me?",
+        "May I sit here?",
+        "It might rain later.",
+        "cannot / could not / may not / might not."
+      ],
+      "uses": [
+        "Umiejętność: I can swim.",
+        "Uprzejma prośba: Could you open the window?",
+        "Formalne pozwolenie: May I ask a question?",
+        "Możliwość: The train might be delayed."
+      ],
+      "tips": [
+        "Po modalnych nie dodawaj to ani -s.",
+        "Could może oznaczać ogólną zdolność w przeszłości; pojedynczy osiągnięty sukces często opisujemy was able to.",
+        "May i might nie mają sztywnej hierarchii procentowej pewności."
+      ],
+      "everyday": [
+        "Could you send me the booking confirmation?",
+        "It might snow tomorrow."
+      ],
+      "professional": [
+        "The delay may affect the timetable.",
+        "Could you explain the last point in the report?"
+      ]
+    },
+    {
+      "id": "reported-statements",
+      "title": "Reported Speech: statements",
+      "motto": "Ktoś coś powiedział. Opowiedz to po swojemu!",
+      "idea": "Przekazujesz czyjąś wypowiedź bez cytowania każdego słowa. Dostosowujesz osoby, czas i określenia miejsca lub czasu do swojej perspektywy. Gdy czasownik relacjonujący jest w przeszłości, często cofamy czas gramatyczny, ale nie zawsze musimy, np. gdy informacja nadal jest aktualna.",
+      "life": "Znajomy powiedział, że nie przyjdzie. Recepcja obiecała zwrot pieniędzy. Przekazujesz wiadomość koledze albo relacjonujesz spotkanie w raporcie.",
+      "forms": [
+        "Direct: She said, “I am tired.”",
+        "Reported: She said (that) she was tired.",
+        "“I will call.” → He said he would call.",
+        "“I have finished.” → She said she had finished.",
+        "Tell + osoba: She told me that she was tired."
+      ],
+      "uses": [
+        "Przekazywanie wiadomości: He said he was busy.",
+        "Relacja z rozmowy: The receptionist said the refund would be issued.",
+        "Przekazanie nadal aktualnej informacji: She says she lives nearby."
+      ],
+      "tips": [
+        "Say something; tell someone something. Nie say me ani told that bez odbiorcy w tym znaczeniu.",
+        "Nie zmieniaj zaimków mechanicznie; ustal kto mówi i do kogo.",
+        "Today → that day tylko gdy wymaga tego zmiana perspektywy czasowej.",
+        "Backshift bywa opcjonalny, gdy nadal aktualna informacja jest relacjonowana."
+      ],
+      "everyday": [
+        "She said she would call me the next day.",
+        "The receptionist told us the room was ready."
+      ],
+      "professional": [
+        "The lecturer said that the deadline had changed.",
+        "The colleague told me that the documents were ready."
+      ]
+    },
+    {
+      "id": "reported-questions",
+      "title": "Reported Speech: questions",
+      "motto": "Pytanie wędruje dalej, ale szyk wraca do normy!",
+      "idea": "Przekazujesz pytanie, zamiast cytować je słowo w słowo. W relacji ustawiasz podmiot przed czasownikiem. Pytania o tak lub nie wprowadzasz przez if lub whether, a pytania szczegółowe zachowują słowo pytające.",
+      "life": "Koleżanka pytała, o której jest koncert. Recepcjonista chciał wiedzieć, czy masz rezerwację. Możesz potem dokładnie opowiedzieć o tej rozmowie.",
+      "forms": [
+        "Direct: “Where do you live?” → She asked where I lived.",
+        "Direct: “Are you ready?” → He asked if I was ready.",
+        "asked + question word + subject + verb",
+        "asked + if/whether + subject + verb"
+      ],
+      "uses": [
+        "Przekazywanie pytań o informacje: She asked when the shop closed.",
+        "Relacjonowanie pytań zamkniętych: He asked whether the lift was working."
+      ],
+      "tips": [
+        "W pytaniu zależnym nie odwracaj szyku: where I lived, nie where did I live.",
+        "Nie zostawiaj do/does/did, jeżeli służyły tylko do zbudowania pytania.",
+        "Cofnięcie czasu zależy od perspektywy; nie jest bezwzględnym obowiązkiem."
+      ],
+      "everyday": [
+        "My friend asked where I had bought my coat.",
+        "The receptionist asked whether I needed a taxi."
+      ],
+      "professional": [
+        "The lecturer asked why the figures differed.",
+        "The inspector asked whether the records were available."
+      ]
+    },
+    {
+      "id": "reported-requests",
+      "title": "Reported Speech: requests and instructions",
+      "motto": "Ktoś Cię o coś prosił? Przekaż to dalej!",
+      "idea": "Kiedy relacjonujesz prośbę lub polecenie, często wystarczy ask lub tell, osoba oraz to z czasownikiem. Zakaz lub prośbę o zaniechanie przekazujesz przez not to.",
+      "life": "Możesz powiedzieć współlokatorowi, o co prosił właściciel mieszkania, albo przypomnieć grupie polecenie prowadzącego.",
+      "forms": [
+        "asked + person + to + verb",
+        "told + person + to + verb",
+        "asked/told + person + not to + verb",
+        "“Please wait.” → She asked me to wait."
+      ],
+      "uses": [
+        "Prośba: He asked us to send a copy.",
+        "Polecenie: The supervisor told us to attend the briefing.",
+        "Zakaz: She told me not to open the parcel."
+      ],
+      "tips": [
+        "Nie pomijaj odbiorcy po tell w tej konstrukcji.",
+        "Nie pisz to not jako domyślnej formy; not to jest neutralnym szykiem.",
+        "Ask może też wprowadzać pytanie; ask me to wait to prośba, ask me if I can wait to pytanie."
+      ],
+      "everyday": [
+        "My neighbour asked me to turn the music down.",
+        "The dentist told me not to cancel the appointment."
+      ],
+      "professional": [
+        "The lecturer asked us to submit the report online.",
+        "The coordinator told the team to check the revised schedule."
+      ]
+    },
+    {
+      "id": "modals-deduction",
+      "title": "Modal deduction: present",
+      "motto": "Detektyw gramatyczny: co wynika z poszlak?",
+      "idea": "Must, might, may, could i can't pozwalają ocenić, co prawdopodobnie dzieje się teraz. Must oznacza mocny wniosek, might/may/could możliwość, a can't mocne przekonanie, że coś nie jest prawdą. To nie dowód ani liczby procentowe.",
+      "life": "Ktoś nie odbiera telefonu, światło w mieszkaniu się pali, a zamówienie zniknęło z listy. Zamiast udawać pewność, wyrażasz stopień przekonania.",
+      "forms": [
+        "must + base verb (strong inference)",
+        "may/might/could + base verb (possibility)",
+        "can't + base verb (strong negative inference)",
+        "must be / might be / can't be"
+      ],
+      "uses": [
+        "Silny wniosek: The lights are on; someone must be inside.",
+        "Możliwość: The shop might be closed.",
+        "Wykluczenie: This can't be my ticket; my name is different."
+      ],
+      "tips": [
+        "Must w dedukcji nie oznacza obowiązku.",
+        "Mustn't oznacza zwykle zakaz, a nie przeciwieństwo dedukcyjnego must.",
+        "Might, may i could często są zamienne przy możliwości; kontekst decyduje."
+      ],
+      "everyday": [
+        "That can't be my parcel; mine is much smaller.",
+        "She might be at the cinema."
+      ],
+      "professional": [
+        "The discrepancy could be a recording error.",
+        "The two entries can't be identical; their reference numbers differ."
+      ]
+    },
+    {
+      "id": "modals-past",
+      "title": "Modals about the past",
+      "motto": "Detektyw cofa się w czasie!",
+      "idea": "Kiedy oceniasz przeszłość, używasz modalnego z have i III formą. Możesz wyrazić przypuszczenie, mocny wniosek, żal z powodu niewłaściwego działania albo niewykorzystaną możliwość.",
+      "life": "Zgubiłeś klucze, przegapiłeś pociąg, kupiłeś coś niepotrzebnie. Możesz zastanowić się, co się stało, i powiedzieć, co należało zrobić inaczej.",
+      "forms": [
+        "must have + past participle (strong inference)",
+        "might/may/could have + past participle (possibility)",
+        "can't/couldn't have + past participle (negative inference)",
+        "should have + past participle (retrospective advice)"
+      ],
+      "uses": [
+        "Wniosek: He must have forgotten the appointment.",
+        "Możliwość: She might have taken the wrong train.",
+        "Żal lub krytyka: I should have read the description."
+      ],
+      "tips": [
+        "Have po modalnym nie zmienia się na has ani had.",
+        "Should have nie oznacza, że czynność na pewno została wykonana.",
+        "Could have może oznaczać możliwość zdarzenia albo niewykorzystaną szansę; kontekst rozstrzyga."
+      ],
+      "everyday": [
+        "I should have kept the receipt.",
+        "They might have left their keys at home."
+      ],
+      "professional": [
+        "The date could have been entered incorrectly.",
+        "We should have included the attachment in the report."
+      ]
+    },
+    {
+      "id": "used-to",
+      "title": "Used to",
+      "motto": "Kiedyś tak było. Dziś już niekoniecznie!",
+      "idea": "Used to opisuje dawny zwyczaj lub stan, który już nie jest aktualny. Nie służy do pojedynczego zdarzenia. To krótki sposób na pokazanie, że życie się zmieniło.",
+      "life": "Opowiesz o dawnych zainteresowaniach, dzieciństwie, starej pracy lub o tym, że kiedyś dojeżdżałeś do szkoły rowerem.",
+      "forms": [
+        "+ subject + used to + base verb",
+        "- subject + didn't use to + base verb",
+        "? Did + subject + use to + base verb?",
+        "I used to live in a small flat."
+      ],
+      "uses": [
+        "Dawne nawyki: We used to play volleyball every weekend.",
+        "Dawne stany: I used to dislike coffee."
+      ],
+      "tips": [
+        "Po did/didn't w neutralnym standardowym zapisie używaj use to.",
+        "Nie myl used to do z be used to doing.",
+        "Pojedyncza wizyta wczoraj to Past Simple, nie used to."
+      ],
+      "everyday": [
+        "I used to collect comics, but I sold them all.",
+        "Did you use to walk to school?"
+      ],
+      "professional": [
+        "We used to keep the records on paper.",
+        "The old timetable used to include evening lectures."
+      ]
+    },
+    {
+      "id": "be-get-used-to",
+      "title": "Be used to & get used to",
+      "motto": "Przyzwyczajenie to nie to samo co przyzwyczajanie!",
+      "idea": "Be used to mówi, że coś jest już dla Ciebie normalne. Get used to opisuje proces przyzwyczajania się. Tutaj to jest przyimkiem, więc po nim dajesz rzeczownik lub formę -ing.",
+      "life": "Nowe mieszkanie, nocne zmiany, mieszkanie za granicą albo głośni sąsiedzi. Możesz powiedzieć, czy nadal się przyzwyczajasz, czy już jest to dla Ciebie codziennością.",
+      "forms": [
+        "be used to + noun / -ing",
+        "get used to + noun / -ing",
+        "I am used to waking up early.",
+        "I am getting used to the new schedule."
+      ],
+      "uses": [
+        "Obecne przyzwyczajenie: She is used to travelling alone.",
+        "Proces adaptacji: He is getting used to working remotely."
+      ],
+      "tips": [
+        "Po be/get used to nie używaj podstawowej formy czasownika.",
+        "Used to work to dawny zwyczaj; be used to working to przyzwyczajenie.",
+        "Czas zmieniasz w be lub get, nie w wyrażeniu po to."
+      ],
+      "everyday": [
+        "I am used to cooking for one person.",
+        "We are getting used to our noisy neighbours."
+      ],
+      "professional": [
+        "The team is used to working in shifts.",
+        "The students are getting used to the new reporting system."
+      ]
+    },
+    {
+      "id": "wish-if-only",
+      "title": "Wish & if only",
+      "motto": "Szkoda, że świat nie działa tak, jak chcę!",
+      "idea": "Wish i if only pozwalają mówić o rzeczach, których brakuje, o żalu za przeszłością lub irytacji związanej z zachowaniem. Forma przeszła po wish może dotyczyć teraźniejszości, a Past Perfect wyraża żal o przeszłość.",
+      "life": "Chcesz mieć więcej czasu, żałujesz zakupu, marzysz o ciszy albo denerwujesz się na sąsiada. Zamiast tylko powiedzieć, że jest źle, pokazujesz, jak chciałbyś, żeby było.",
+      "forms": [
+        "wish/if only + Past Simple (unreal now)",
+        "wish/if only + Past Perfect (regret about past)",
+        "wish + would + base verb (desired change)",
+        "I wish I had more time."
+      ],
+      "uses": [
+        "Niespełnione życzenie teraz: If only I knew the answer.",
+        "Żal: I wish I had saved the file.",
+        "Irytacja: I wish they would stop shouting."
+      ],
+      "tips": [
+        "Wish I had money mówi o teraźniejszości; wish I had saved money o przeszłości.",
+        "Wish + would zwykle dotyczy pożądanej zmiany zachowania lub sytuacji, nie własnej stałej cechy.",
+        "Hope stosujemy przy realnej nadziei: I hope it stops raining."
+      ],
+      "everyday": [
+        "I wish I had a bigger kitchen.",
+        "If only I had read the reviews before buying it."
+      ],
+      "professional": [
+        "I wish we had more time for the presentation.",
+        "If only I had checked the figures before the meeting."
+      ]
+    },
+    {
+      "id": "gerunds-infinitives",
+      "title": "Gerunds & infinitives",
+      "motto": "Lubię robić, chcę zrobić: czasownik wybiera partnera!",
+      "idea": "Niektóre czasowniki łączą się z formą -ing, inne z to + czasownik, a niektóre dopuszczają oba, ale zmieniają znaczenie. Warto zapamiętywać całe połączenia, nie same słówka.",
+      "life": "Przydaje się, kiedy opowiadasz o hobby, proponujesz spotkanie, planujesz wakacje lub wyjaśniasz, dlaczego czegoś nie zrobiłeś.",
+      "forms": [
+        "enjoy / avoid / suggest + -ing",
+        "want / decide / plan + to + base verb",
+        "stop doing = przestać coś robić",
+        "stop to do = zatrzymać się, żeby coś zrobić",
+        "remember doing = pamiętać czynność; remember to do = pamiętać o wykonaniu"
+      ],
+      "uses": [
+        "Upodobania: I enjoy reading.",
+        "Plany: We decided to leave early.",
+        "Różnica znaczeń: I stopped to buy coffee; I stopped drinking coffee."
+      ],
+      "tips": [
+        "Nie każdy czasownik ma tę samą zasadę.",
+        "Suggest doing, a nie suggest to do w tej konstrukcji.",
+        "Po przyimku typowo używamy -ing: interested in learning."
+      ],
+      "everyday": [
+        "I enjoy baking bread at weekends.",
+        "We stopped to buy some milk on the way home."
+      ],
+      "professional": [
+        "The team decided to review the records.",
+        "The lecturer suggested discussing the findings in pairs."
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "title": "Relative clauses",
+      "motto": "Który? Która? Co dokładnie masz na myśli?",
+      "idea": "Zdania względne pomagają wskazać osobę, rzecz lub miejsce oraz dodać informacje. Jeśli informacja identyfikuje obiekt, zwykle nie oddzielasz jej przecinkami. Jeśli tylko dopowiadasz coś o znanym obiekcie, stosujesz przecinki.",
+      "life": "Możesz opisać osobę, której imienia nie pamiętasz, szukać konkretnego produktu albo wyjaśnić, którego dokumentu dotyczy rozmowa.",
+      "forms": [
+        "who / that: people (defining)",
+        "which / that: things (defining)",
+        "where: places in suitable contexts",
+        "whose: possession",
+        "non-defining: commas + who/which/whose (not that)"
+      ],
+      "uses": [
+        "Identyfikacja: The woman who called me is my neighbour.",
+        "Dodatkowa informacja: My bike, which is ten years old, still works.",
+        "Posiadanie: The student whose bag is here has left."
+      ],
+      "tips": [
+        "Nie używaj that w non-defining relative clauses.",
+        "Możesz pominąć zaimek będący dopełnieniem w defining clause: the book (that) I bought.",
+        "Nie pomijaj zaimka będącego podmiotem: the person who called."
+      ],
+      "everyday": [
+        "This is the café where we first met.",
+        "The jacket that I ordered is too small."
+      ],
+      "professional": [
+        "The document which contains the figures is on the desk.",
+        "The lecturer, whose office is upstairs, will reply later."
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Articles: a, an, the & no article",
+      "motto": "Jakiś, ten konkretny, czy w ogóle?",
+      "idea": "A/an wprowadza jeden nieokreślony rzeczownik policzalny. The wskazuje coś rozpoznawalnego w danym kontekście. Gdy mówisz ogólnie o liczbie mnogiej lub rzeczowniku niepoliczalnym, często nie używasz przedimka.",
+      "life": "Zamawiasz jedzenie, opisujesz problem w hotelu albo piszesz raport. Przedimek pomaga odbiorcy zrozumieć, czy chodzi o dowolny obiekt, czy o konkretny.",
+      "forms": [
+        "a + consonant sound: a university",
+        "an + vowel sound: an hour",
+        "the + identifiable noun: the room we booked",
+        "no article + general plural/uncountable noun: Books are useful. / Water is essential."
+      ],
+      "uses": [
+        "Pierwsze wspomnienie: I bought a book.",
+        "Konkret: The book was expensive.",
+        "Ogólne stwierdzenie: Books can be expensive."
+      ],
+      "tips": [
+        "A/an zależy od dźwięku, nie litery.",
+        "Nie używaj a/an z niepoliczalnym information ani advice.",
+        "The nie zawsze znaczy, że rzecz była wcześniej wymieniona; może być oczywista z kontekstu."
+      ],
+      "everyday": [
+        "I need an umbrella.",
+        "The umbrella you lent me is broken."
+      ],
+      "professional": [
+        "The report contains useful information.",
+        "We booked a room near the university."
+      ]
+    },
+    {
+      "id": "causative",
+      "title": "Have / get something done",
+      "motto": "Nie robię sam. Zlecam komuś!",
+      "idea": "Have lub get z dopełnieniem i III formą pozwala opowiedzieć o zleceniu usługi. Nie musisz mówić, kto wykonał pracę. Czas wyrażasz przez formę have/get.",
+      "life": "Fryzjer, mechanik, naprawa telefonu, szycie ubrania lub serwis sprzętu. To zdanie powie, że ktoś wykonał usługę dla Ciebie, nie że zrobiłeś to własnoręcznie.",
+      "forms": [
+        "have/get + object + past participle",
+        "I have my hair cut every month.",
+        "I had my phone repaired yesterday.",
+        "I will have my bike serviced tomorrow."
+      ],
+      "uses": [
+        "Regularna usługa: She has her nails done every month.",
+        "Przeszłość: We got the boiler repaired.",
+        "Plan: I am having my glasses repaired tomorrow."
+      ],
+      "tips": [
+        "Nie myl I cut my hair (samodzielnie) z I had my hair cut (ktoś obciął).",
+        "Get jest często bardziej potoczne.",
+        "Have something done może też opisywać niechciane zdarzenie: He had his wallet stolen; nie oznacza wtedy zlecenia kradzieży."
+      ],
+      "everyday": [
+        "I had my coat cleaned before the wedding.",
+        "We are getting the kitchen painted next week."
+      ],
+      "professional": [
+        "The department had the equipment inspected.",
+        "We will have the documents translated by a specialist."
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Comparatives & superlatives",
+      "motto": "Lepsze, większe, najtańsze: porównuj z sensem!",
+      "idea": "Stopniowanie pozwala porównać cechy i wybrać opcję. Krótsze przymiotniki często dostają -er/-est, dłuższe more/most. Są wyjątki i formy nieregularne. As ... as pokazuje równość.",
+      "life": "Porównasz ceny telefonów, hotele, dojazdy, wyniki sportowe oraz różne propozycje na zajęciach.",
+      "forms": [
+        "cheap → cheaper → the cheapest",
+        "reliable → more reliable → the most reliable",
+        "good → better → the best; bad → worse → the worst",
+        "as + adjective + as; not as + adjective + as",
+        "comparative + than"
+      ],
+      "uses": [
+        "Porównanie dwóch opcji: This room is cheaper than that one.",
+        "Najwyższy stopień w grupie: This is the cheapest room in the hotel.",
+        "Równość: The two routes are as long as each other."
+      ],
+      "tips": [
+        "Nie łącz more z -er: more cheaper jest błędne.",
+        "Than służy do porównań; then dotyczy kolejności lub czasu.",
+        "W typowym superlative z rzeczownikiem używamy the."
+      ],
+      "everyday": [
+        "This jacket is more comfortable than my old one.",
+        "That is the best pizza I have ever tasted."
+      ],
+      "professional": [
+        "The revised form is clearer than the previous one.",
+        "This is the most reliable source in our bibliography."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g-1",
+      "group": "simple",
+      "prompt": "She usually ___ the roster.",
+      "answer": "checks",
+      "options": [
+        "checks",
+        "check",
+        "is check"
+      ],
+      "feedback": "She: dodaj -s."
+    },
+    {
+      "id": "g-2",
+      "group": "simple",
+      "prompt": "They ___ on Sundays.",
+      "answer": "do not work",
+      "options": [
+        "do not work",
+        "does not work",
+        "not work"
+      ],
+      "feedback": "They łączy się z do not."
+    },
+    {
+      "id": "g-3",
+      "group": "simple",
+      "prompt": "___ he live in Warsaw?",
+      "answer": "Does",
+      "options": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "feedback": "Pytanie z he: Does + bezokolicznik."
+    },
+    {
+      "id": "g-4",
+      "group": "simple",
+      "prompt": "The train ___ at seven every day.",
+      "answer": "leaves",
+      "options": [
+        "leaves",
+        "leave",
+        "is leave"
+      ],
+      "feedback": "Rozkład: Present Simple."
+    },
+    {
+      "id": "g-5",
+      "group": "simple",
+      "prompt": "I ___ the answer.",
+      "answer": "know",
+      "options": [
+        "know",
+        "knows",
+        "am knowing"
+      ],
+      "feedback": "Know opisuje stan."
+    },
+    {
+      "id": "g-6",
+      "group": "simple",
+      "prompt": "He ___ English every evening.",
+      "answer": "studies",
+      "options": [
+        "studies",
+        "study",
+        "studys"
+      ],
+      "feedback": "Spółgłoska + y zmienia się na -ies."
+    },
+    {
+      "id": "g-7",
+      "group": "continuous",
+      "prompt": "Look! The crew ___ the equipment.",
+      "answer": "is checking",
+      "options": [
+        "is checking",
+        "checks",
+        "are check"
+      ],
+      "feedback": "Czynność w toku; crew tutaj jako jedna grupa."
+    },
+    {
+      "id": "g-8",
+      "group": "continuous",
+      "prompt": "I ___ a report right now.",
+      "answer": "am writing",
+      "options": [
+        "am writing",
+        "write",
+        "is writing"
+      ],
+      "feedback": "I + am + writing."
+    },
+    {
+      "id": "g-9",
+      "group": "continuous",
+      "prompt": "They ___ today; they are resting.",
+      "answer": "are not training",
+      "options": [
+        "are not training",
+        "is not training",
+        "not training"
+      ],
+      "feedback": "They + are not + -ing."
+    },
+    {
+      "id": "g-10",
+      "group": "continuous",
+      "prompt": "___ you listening to me?",
+      "answer": "Are",
+      "options": [
+        "Are",
+        "Do",
+        "Is"
+      ],
+      "feedback": "Pytanie: Are you + -ing?"
+    },
+    {
+      "id": "g-11",
+      "group": "continuous",
+      "prompt": "She ___ with friends this week.",
+      "answer": "is staying",
+      "options": [
+        "is staying",
+        "stay",
+        "are staying"
+      ],
+      "feedback": "Tymczasowa sytuacja."
+    },
+    {
+      "id": "g-12",
+      "group": "continuous",
+      "prompt": "The children ___ in the park right now.",
+      "answer": "are running",
+      "options": [
+        "are running",
+        "is running",
+        "are runing"
+      ],
+      "feedback": "They + are; run → running."
+    },
+    {
+      "id": "g-13",
+      "group": "mixed",
+      "prompt": "Every Monday, he ___ the equipment.",
+      "answer": "checks",
+      "options": [
+        "checks",
+        "is checking",
+        "check"
+      ],
+      "feedback": "Regularna czynność."
+    },
+    {
+      "id": "g-14",
+      "group": "mixed",
+      "prompt": "Listen! Someone ___ at the door.",
+      "answer": "is knocking",
+      "options": [
+        "is knocking",
+        "knock",
+        "are knocking"
+      ],
+      "feedback": "Czynność właśnie trwa."
+    },
+    {
+      "id": "g-15",
+      "group": "mixed",
+      "prompt": "I ___ this word.",
+      "answer": "understand",
+      "options": [
+        "understand",
+        "am understanding",
+        "understands"
+      ],
+      "feedback": "Understand zwykle opisuje stan."
+    },
+    {
+      "id": "g-16",
+      "group": "mixed",
+      "prompt": "This month we ___ in a different classroom.",
+      "answer": "are studying",
+      "options": [
+        "are studying",
+        "studies",
+        "is studying"
+      ],
+      "feedback": "Tymczasowa sytuacja."
+    },
+    {
+      "id": "g-17",
+      "group": "mixed",
+      "prompt": "The instructor usually ___ at eight.",
+      "answer": "starts",
+      "options": [
+        "starts",
+        "is start",
+        "start"
+      ],
+      "feedback": "Rutyna, trzecia osoba."
+    },
+    {
+      "id": "g-18",
+      "group": "mixed",
+      "prompt": "Please be quiet. I ___ to concentrate.",
+      "answer": "am trying",
+      "options": [
+        "am trying",
+        "tries",
+        "is trying"
+      ],
+      "feedback": "Czynność w toku."
+    },
+    {
+      "id": "g-19",
+      "group": "mixed",
+      "prompt": "___ she normally travel by bus?",
+      "answer": "Does",
+      "options": [
+        "Does",
+        "Is",
+        "Do"
+      ],
+      "feedback": "Normally: pytanie o zwyczaj."
+    },
+    {
+      "id": "g-20",
+      "group": "mixed",
+      "prompt": "Why ___ you wearing a helmet indoors right now?",
+      "answer": "are",
+      "options": [
+        "are",
+        "do",
+        "is"
+      ],
+      "feedback": "Are + you + wearing."
+    },
+    {
+      "id": "g-21",
+      "group": "mixed",
+      "prompt": "He ___ coffee; he prefers tea.",
+      "answer": "does not drink",
+      "options": [
+        "does not drink",
+        "is not drink",
+        "do not drink"
+      ],
+      "feedback": "Stała preferencja; does not + drink."
+    },
+    {
+      "id": "g-22",
+      "group": "mixed",
+      "prompt": "The weather ___ colder at the moment.",
+      "answer": "is getting",
+      "options": [
+        "is getting",
+        "get",
+        "are getting"
+      ],
+      "feedback": "Zmiana w toku."
+    },
+    {
+      "id": "g-past-simple-1",
+      "group": "past-simple",
+      "prompt": "Yesterday, I ___ a new pair of shoes online.",
+      "answer": "ordered",
+      "options": [
+        "ordered",
+        "order",
+        "have ordered"
+      ],
+      "feedback": "Yesterday wskazuje zamknięty czas przeszły."
+    },
+    {
+      "id": "g-past-simple-2",
+      "group": "past-simple",
+      "prompt": "Did you ___ the email last night?",
+      "answer": "read",
+      "options": [
+        "read",
+        "readed",
+        "reads"
+      ],
+      "feedback": "Po did używamy formy podstawowej."
+    },
+    {
+      "id": "g-past-simple-3",
+      "group": "past-simple",
+      "prompt": "The inspector ___ the report on Monday last week.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "written",
+        "writes"
+      ],
+      "feedback": "II forma write to wrote."
+    },
+    {
+      "id": "g-past-simple-4",
+      "group": "past-simple",
+      "prompt": "They ___ at the meeting yesterday because they were ill.",
+      "answer": "were not",
+      "options": [
+        "were not",
+        "was not",
+        "did not be"
+      ],
+      "feedback": "They + were not."
+    },
+    {
+      "id": "g-past-simple-5",
+      "group": "past-simple",
+      "prompt": "She ___ go to the gym last Friday.",
+      "answer": "did not",
+      "options": [
+        "did not",
+        "does not",
+        "was not"
+      ],
+      "feedback": "Did not + forma podstawowa."
+    },
+    {
+      "id": "g-past-simple-6",
+      "group": "past-simple",
+      "prompt": "___ the bus late yesterday?",
+      "answer": "Was",
+      "options": [
+        "Was",
+        "Did",
+        "Were"
+      ],
+      "feedback": "Bus w liczbie pojedynczej: was."
+    },
+    {
+      "id": "g-past-simple-7",
+      "group": "past-simple",
+      "prompt": "Use Past Simple: We ___ (visit) our friends last Saturday.",
+      "answer": "visited",
+      "options": [
+        "visited",
+        "visit",
+        "have visited"
+      ],
+      "feedback": "Regularna forma -ed.",
+      "typed": true,
+      "answers": [
+        "visited"
+      ]
+    },
+    {
+      "id": "g-past-simple-8",
+      "group": "past-simple",
+      "prompt": "Use Past Simple: He ___ (take) the train yesterday.",
+      "answer": "took",
+      "options": [
+        "took",
+        "taken",
+        "takes"
+      ],
+      "feedback": "Take → took → taken.",
+      "typed": true,
+      "answers": [
+        "took"
+      ]
+    },
+    {
+      "id": "g-past-continuous-1",
+      "group": "past-continuous",
+      "prompt": "When you rang, I ___ dinner.",
+      "answer": "was cooking",
+      "options": [
+        "was cooking",
+        "am cooking",
+        "were cooking"
+      ],
+      "feedback": "Tło dla telefonu: was + -ing."
+    },
+    {
+      "id": "g-past-continuous-2",
+      "group": "past-continuous",
+      "prompt": "At eight yesterday, the students ___ for their exam.",
+      "answer": "were revising",
+      "options": [
+        "were revising",
+        "was revising",
+        "are revising"
+      ],
+      "feedback": "Students to liczba mnoga, stąd were."
+    },
+    {
+      "id": "g-past-continuous-3",
+      "group": "past-continuous",
+      "prompt": "___ she waiting for you when you arrived?",
+      "answer": "Was",
+      "options": [
+        "Was",
+        "Did",
+        "Were"
+      ],
+      "feedback": "Was + she + -ing."
+    },
+    {
+      "id": "g-past-continuous-4",
+      "group": "past-continuous",
+      "prompt": "They ___ when the teacher entered; they were listening to music.",
+      "answer": "were not studying",
+      "options": [
+        "were not studying",
+        "was not studying",
+        "do not study"
+      ],
+      "feedback": "They + were not + -ing."
+    },
+    {
+      "id": "g-past-continuous-5",
+      "group": "past-continuous",
+      "prompt": "While the inspector was reading, her colleague ___ notes.",
+      "answer": "was taking",
+      "options": [
+        "was taking",
+        "is taking",
+        "were taking"
+      ],
+      "feedback": "Dwie czynności w toku w przeszłości."
+    },
+    {
+      "id": "g-past-continuous-6",
+      "group": "past-continuous",
+      "prompt": "At the time of the call, I ___ on the bus.",
+      "answer": "was sitting",
+      "options": [
+        "was sitting",
+        "am sitting",
+        "were sitting"
+      ],
+      "feedback": "Wybrany moment przeszłości; I was."
+    },
+    {
+      "id": "g-past-continuous-7",
+      "group": "past-continuous",
+      "prompt": "Use Past Continuous: At ten last night, we ___ (watch) a film.",
+      "answer": "were watching",
+      "options": [
+        "were watching",
+        "was watching",
+        "watched"
+      ],
+      "feedback": "We + were + watching.",
+      "typed": true,
+      "answers": [
+        "were watching"
+      ]
+    },
+    {
+      "id": "g-past-continuous-8",
+      "group": "past-continuous",
+      "prompt": "Use Past Continuous: She ___ (write) a message when I arrived.",
+      "answer": "was writing",
+      "options": [
+        "was writing",
+        "is writing",
+        "was write"
+      ],
+      "feedback": "Was + writing (bez e).",
+      "typed": true,
+      "answers": [
+        "was writing"
+      ]
+    },
+    {
+      "id": "g-present-perfect-1",
+      "group": "present-perfect",
+      "prompt": "I cannot find my wallet. I ___ it.",
+      "answer": "have lost",
+      "options": [
+        "have lost",
+        "lose",
+        "have lose"
+      ],
+      "feedback": "Skutek teraz: have + lost."
+    },
+    {
+      "id": "g-present-perfect-2",
+      "group": "present-perfect",
+      "prompt": "___ you ever visited Scotland?",
+      "answer": "Have",
+      "options": [
+        "Have",
+        "Did",
+        "Has"
+      ],
+      "feedback": "Ever w pytaniu o doświadczenie do teraz: Have you visited?"
+    },
+    {
+      "id": "g-present-perfect-3",
+      "group": "present-perfect",
+      "prompt": "She ___ received her parcel yet.",
+      "answer": "has not",
+      "options": [
+        "has not",
+        "have not",
+        "does not"
+      ],
+      "feedback": "She + has not + III forma."
+    },
+    {
+      "id": "g-present-perfect-4",
+      "group": "present-perfect",
+      "prompt": "We have lived here ___ 2020.",
+      "answer": "since",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ],
+      "feedback": "Since wprowadza punkt początkowy."
+    },
+    {
+      "id": "g-present-perfect-5",
+      "group": "present-perfect",
+      "prompt": "He has worked here ___ three years and still works here.",
+      "answer": "for",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "feedback": "For wprowadza długość okresu."
+    },
+    {
+      "id": "g-present-perfect-6",
+      "group": "present-perfect",
+      "prompt": "I ___ the report yesterday.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "have written",
+        "has written"
+      ],
+      "feedback": "Yesterday to zamknięta przeszłość, więc Past Simple."
+    },
+    {
+      "id": "g-present-perfect-7",
+      "group": "present-perfect",
+      "prompt": "Use Present Perfect: We ___ (finish) the task already.",
+      "answer": "have finished",
+      "options": [
+        "have finished",
+        "finished",
+        "has finished"
+      ],
+      "feedback": "We + have + III forma.",
+      "typed": true,
+      "answers": [
+        "have finished"
+      ]
+    },
+    {
+      "id": "g-present-perfect-8",
+      "group": "present-perfect",
+      "prompt": "Use Present Perfect: She ___ (see) this film twice so far.",
+      "answer": "has seen",
+      "options": [
+        "has seen",
+        "has saw",
+        "have seen"
+      ],
+      "feedback": "She + has + seen.",
+      "typed": true,
+      "answers": [
+        "has seen"
+      ]
+    },
+    {
+      "id": "g-future-1",
+      "group": "future",
+      "prompt": "Use will for a spontaneous offer: That bag looks heavy. I ___ you.",
+      "answer": "will help",
+      "options": [
+        "will help",
+        "will to help",
+        "will helping"
+      ],
+      "feedback": "Will + forma podstawowa."
+    },
+    {
+      "id": "g-future-2",
+      "group": "future",
+      "prompt": "Use going to: Look at those dark clouds! It ___ rain.",
+      "answer": "is going to",
+      "options": [
+        "is going to",
+        "going to",
+        "will to"
+      ],
+      "feedback": "It is going to + verb."
+    },
+    {
+      "id": "g-future-3",
+      "group": "future",
+      "prompt": "Use Present Continuous for an arrangement: We ___ the dentist tomorrow at nine.",
+      "answer": "are seeing",
+      "options": [
+        "are seeing",
+        "is seeing",
+        "are see"
+      ],
+      "feedback": "Ustalenie: we are seeing."
+    },
+    {
+      "id": "g-future-4",
+      "group": "future",
+      "prompt": "Which is grammatically correct after will? She will ___ you later.",
+      "answer": "call",
+      "options": [
+        "call",
+        "to call",
+        "calling"
+      ],
+      "feedback": "Po will bez to i bez -ing."
+    },
+    {
+      "id": "g-future-5",
+      "group": "future",
+      "prompt": "Use going to: He ___ study abroad next year.",
+      "answer": "is going to",
+      "options": [
+        "is going to",
+        "are going to",
+        "going to"
+      ],
+      "feedback": "He is going to."
+    },
+    {
+      "id": "g-future-6",
+      "group": "future",
+      "prompt": "Use Present Continuous for a fixed arrangement: I ___ my tutor tomorrow; we agreed on a time.",
+      "answer": "am meeting",
+      "options": [
+        "am meeting",
+        "meeting",
+        "is meeting"
+      ],
+      "feedback": "I am meeting."
+    },
+    {
+      "id": "g-future-7",
+      "group": "future",
+      "prompt": "Use will: I promise I ___ (send) it tonight.",
+      "answer": "will send",
+      "options": [
+        "will send",
+        "will to send",
+        "will sending"
+      ],
+      "feedback": "Will + send.",
+      "typed": true,
+      "answers": [
+        "will send"
+      ]
+    },
+    {
+      "id": "g-future-8",
+      "group": "future",
+      "prompt": "Use going to: They ___ (move) next year; that is their intention.",
+      "answer": "are going to move",
+      "options": [
+        "are going to move",
+        "is going to move",
+        "going to move"
+      ],
+      "feedback": "They are going to move.",
+      "typed": true,
+      "answers": [
+        "are going to move"
+      ]
+    },
+    {
+      "id": "g-zero-1",
+      "group": "zero",
+      "prompt": "As a general rule: If the form is incomplete, the office ___ it.",
+      "answer": "returns",
+      "options": [
+        "returns",
+        "return",
+        "is return"
+      ],
+      "feedback": "Stały skutek: office returns."
+    },
+    {
+      "id": "g-zero-2",
+      "group": "zero",
+      "prompt": "If you ___ a password incorrectly three times, this app locks the account.",
+      "answer": "enter",
+      "options": [
+        "enter",
+        "enters",
+        "entered"
+      ],
+      "feedback": "You enter: reguła w Present Simple."
+    },
+    {
+      "id": "g-zero-3",
+      "group": "zero",
+      "prompt": "For a regular habit: If I drink coffee late, I ___ badly.",
+      "answer": "sleep",
+      "options": [
+        "sleep",
+        "slept",
+        "sleeps"
+      ],
+      "feedback": "Ogólna zależność: I sleep."
+    },
+    {
+      "id": "g-zero-4",
+      "group": "zero",
+      "prompt": "Under standard atmospheric pressure, pure water boils if it ___ 100°C.",
+      "answer": "reaches",
+      "options": [
+        "reaches",
+        "reach",
+        "reached"
+      ],
+      "feedback": "It reaches."
+    },
+    {
+      "id": "g-zero-5",
+      "group": "zero",
+      "prompt": "Which describes a standing rule?",
+      "answer": "If you arrive late, you lose points.",
+      "options": [
+        "If you arrive late, you lose points.",
+        "If you arrive late tomorrow, I will call you.",
+        "If I were you, I would leave."
+      ],
+      "feedback": "Pierwsze zdanie opisuje regułę, nie konkretną przyszłość ani hipotezę."
+    },
+    {
+      "id": "g-zero-6",
+      "group": "zero",
+      "prompt": "If the light is red, the machine ___ automatically, according to its design.",
+      "answer": "stops",
+      "options": [
+        "stops",
+        "stop",
+        "stopped"
+      ],
+      "feedback": "Machine stops w zwykłej regule."
+    },
+    {
+      "id": "g-zero-7",
+      "group": "zero",
+      "prompt": "Use Zero Conditional: If I skip breakfast, I usually ___ (feel) hungry at ten.",
+      "answer": "feel",
+      "options": [
+        "feel",
+        "felt",
+        "feels"
+      ],
+      "feedback": "I feel: rutynowy skutek.",
+      "typed": true,
+      "answers": [
+        "feel"
+      ]
+    },
+    {
+      "id": "g-zero-8",
+      "group": "zero",
+      "prompt": "Use Zero Conditional: If she misses a class, she ___ (ask) for notes.",
+      "answer": "asks",
+      "options": [
+        "asks",
+        "asked",
+        "ask"
+      ],
+      "feedback": "She asks: powtarzalne zachowanie.",
+      "typed": true,
+      "answers": [
+        "asks"
+      ]
+    },
+    {
+      "id": "g-first-1",
+      "group": "first",
+      "prompt": "Use First Conditional: If the parcel arrives tomorrow, I ___ you.",
+      "answer": "will call",
+      "options": [
+        "will call",
+        "called",
+        "would call"
+      ],
+      "feedback": "Konkretny możliwy skutek: will call."
+    },
+    {
+      "id": "g-first-2",
+      "group": "first",
+      "prompt": "If you ___ the exam next week, we will celebrate.",
+      "answer": "pass",
+      "options": [
+        "pass",
+        "will pass",
+        "passed"
+      ],
+      "feedback": "Podstawowy First Conditional: if + Present Simple."
+    },
+    {
+      "id": "g-first-3",
+      "group": "first",
+      "prompt": "We will go to the park if it ___ tomorrow.",
+      "answer": "does not rain",
+      "options": [
+        "does not rain",
+        "will not rain",
+        "did not rain"
+      ],
+      "feedback": "Po if Present Simple; it does not rain."
+    },
+    {
+      "id": "g-first-4",
+      "group": "first",
+      "prompt": "If she finishes early, she will ___ us.",
+      "answer": "join",
+      "options": [
+        "join",
+        "joins",
+        "to join"
+      ],
+      "feedback": "Will + join."
+    },
+    {
+      "id": "g-first-5",
+      "group": "first",
+      "prompt": "Which is a real possibility tomorrow, rather than a standing rule?",
+      "answer": "If it rains tomorrow, we will stay in.",
+      "options": [
+        "If it rains tomorrow, we will stay in.",
+        "If it rains, the ground gets wet.",
+        "If I lived abroad, I would learn the language."
+      ],
+      "feedback": "Tomorrow + will w konkretnej sytuacji."
+    },
+    {
+      "id": "g-first-6",
+      "group": "first",
+      "prompt": "If the university cancels the lesson, it ___ send a message.",
+      "answer": "will",
+      "options": [
+        "will",
+        "would to",
+        "will to"
+      ],
+      "feedback": "Will send, bez to."
+    },
+    {
+      "id": "g-first-7",
+      "group": "first",
+      "prompt": "Use First Conditional: If you need the notes, I ___ (email) them to you tonight.",
+      "answer": "will email",
+      "options": [
+        "will email",
+        "would email",
+        "emailed"
+      ],
+      "feedback": "Obietnica w przyszłości: will email.",
+      "typed": true,
+      "answers": [
+        "will email"
+      ]
+    },
+    {
+      "id": "g-first-8",
+      "group": "first",
+      "prompt": "Use First Conditional: If the bus ___ (be) late tomorrow, I will text you.",
+      "answer": "is",
+      "options": [
+        "is",
+        "will be",
+        "were"
+      ],
+      "feedback": "If + Present Simple: is.",
+      "typed": true,
+      "answers": [
+        "is"
+      ]
+    },
+    {
+      "id": "g-second-1",
+      "group": "second",
+      "prompt": "If I had a million pounds, I ___ a house by the sea.",
+      "answer": "would buy",
+      "options": [
+        "would buy",
+        "will buy",
+        "would to buy"
+      ],
+      "feedback": "Hipoteza: would + buy."
+    },
+    {
+      "id": "g-second-2",
+      "group": "second",
+      "prompt": "If she ___ more time, she would learn Japanese.",
+      "answer": "had",
+      "options": [
+        "had",
+        "has",
+        "would have"
+      ],
+      "feedback": "If + Past Simple."
+    },
+    {
+      "id": "g-second-3",
+      "group": "second",
+      "prompt": "For conventional advice: If I ___ you, I would complain.",
+      "answer": "were",
+      "options": [
+        "were",
+        "am",
+        "will be"
+      ],
+      "feedback": "Utrwalone If I were you."
+    },
+    {
+      "id": "g-second-4",
+      "group": "second",
+      "prompt": "If we lived closer, we would ___ more often.",
+      "answer": "meet",
+      "options": [
+        "meet",
+        "met",
+        "to meet"
+      ],
+      "feedback": "Would + meet."
+    },
+    {
+      "id": "g-second-5",
+      "group": "second",
+      "prompt": "Which describes an imaginary present situation?",
+      "answer": "If I had wings, I would fly.",
+      "options": [
+        "If I had wings, I would fly.",
+        "If I finish early, I will call.",
+        "If I drink coffee late, I sleep badly."
+      ],
+      "feedback": "Wings: nierealny warunek teraz."
+    },
+    {
+      "id": "g-second-6",
+      "group": "second",
+      "prompt": "I would take the job if the salary ___ higher (imagine a different offer).",
+      "answer": "were",
+      "options": [
+        "were",
+        "will be",
+        "would be"
+      ],
+      "feedback": "Hipotetyczne were."
+    },
+    {
+      "id": "g-second-7",
+      "group": "second",
+      "prompt": "Use Second Conditional: If I knew the answer, I ___ (tell) you.",
+      "answer": "would tell",
+      "options": [
+        "would tell",
+        "will tell",
+        "told"
+      ],
+      "feedback": "Would + tell.",
+      "typed": true,
+      "answers": [
+        "would tell"
+      ]
+    },
+    {
+      "id": "g-second-8",
+      "group": "second",
+      "prompt": "Use Second Conditional: If they ___ (have) a larger office, they would hire more people.",
+      "answer": "had",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "feedback": "If + Past Simple: had.",
+      "typed": true,
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "g-passive-1",
+      "group": "passive",
+      "prompt": "Use Past Simple passive: The wrong parcel ___ yesterday.",
+      "answer": "was delivered",
+      "options": [
+        "was delivered",
+        "is delivered",
+        "delivered"
+      ],
+      "feedback": "Was + III forma."
+    },
+    {
+      "id": "g-passive-2",
+      "group": "passive",
+      "prompt": "Use Present Simple passive: The forms ___ every Monday.",
+      "answer": "are checked",
+      "options": [
+        "are checked",
+        "is checked",
+        "check"
+      ],
+      "feedback": "Forms: are + checked."
+    },
+    {
+      "id": "g-passive-3",
+      "group": "passive",
+      "prompt": "Use Present Perfect passive: My order ___ already.",
+      "answer": "has been cancelled",
+      "options": [
+        "has been cancelled",
+        "was cancel",
+        "have been cancelled"
+      ],
+      "feedback": "Order w liczbie pojedynczej: has been cancelled."
+    },
+    {
+      "id": "g-passive-4",
+      "group": "passive",
+      "prompt": "Use Future passive: The report ___ tomorrow.",
+      "answer": "will be sent",
+      "options": [
+        "will be sent",
+        "will sent",
+        "will be send"
+      ],
+      "feedback": "Will be + sent."
+    },
+    {
+      "id": "g-passive-5",
+      "group": "passive",
+      "prompt": "Which sentence is grammatical?",
+      "answer": "The report was written by Anna.",
+      "options": [
+        "The report was written by Anna.",
+        "The report was wrote by Anna.",
+        "The report written by Anna."
+      ],
+      "feedback": "Was written, nie was wrote."
+    },
+    {
+      "id": "g-passive-6",
+      "group": "passive",
+      "prompt": "The accident ___ yesterday.",
+      "answer": "happened",
+      "options": [
+        "happened",
+        "was happened",
+        "has happened yesterday"
+      ],
+      "feedback": "Happen nie tworzy zwykłej strony biernej."
+    },
+    {
+      "id": "g-passive-7",
+      "group": "passive",
+      "prompt": "Use Past Simple passive: The hotel room ___ (clean) yesterday.",
+      "answer": "was cleaned",
+      "options": [
+        "was cleaned",
+        "cleaned",
+        "was clean"
+      ],
+      "feedback": "Was + cleaned.",
+      "typed": true,
+      "answers": [
+        "was cleaned"
+      ]
+    },
+    {
+      "id": "g-passive-8",
+      "group": "passive",
+      "prompt": "Use Present Simple passive: These documents ___ (store) electronically.",
+      "answer": "are stored",
+      "options": [
+        "are stored",
+        "stored",
+        "is stored"
+      ],
+      "feedback": "These documents: are stored.",
+      "typed": true,
+      "answers": [
+        "are stored"
+      ]
+    },
+    {
+      "id": "g-tenses-review-1",
+      "group": "tenses-review",
+      "prompt": "I ___ the film yesterday.",
+      "answer": "saw",
+      "options": [
+        "saw",
+        "have seen",
+        "has seen"
+      ],
+      "feedback": "Yesterday: zamknięta przeszłość."
+    },
+    {
+      "id": "g-tenses-review-2",
+      "group": "tenses-review",
+      "prompt": "I cannot unlock the door: I ___ my keys.",
+      "answer": "have lost",
+      "options": [
+        "have lost",
+        "have lose",
+        "has lost"
+      ],
+      "feedback": "Skutek teraz: have lost."
+    },
+    {
+      "id": "g-tenses-review-3",
+      "group": "tenses-review",
+      "prompt": "At eight yesterday, I ___ dinner (action in progress).",
+      "answer": "was cooking",
+      "options": [
+        "was cooking",
+        "am cooking",
+        "were cooking"
+      ],
+      "feedback": "Czynność w toku w przeszłości."
+    },
+    {
+      "id": "g-tenses-review-4",
+      "group": "tenses-review",
+      "prompt": "The meeting ___ at nine every Monday.",
+      "answer": "starts",
+      "options": [
+        "starts",
+        "start",
+        "is start"
+      ],
+      "feedback": "Stały harmonogram."
+    },
+    {
+      "id": "g-tenses-review-5",
+      "group": "tenses-review",
+      "prompt": "Listen! The phone ___.",
+      "answer": "is ringing",
+      "options": [
+        "is ringing",
+        "ring",
+        "are ringing"
+      ],
+      "feedback": "Czynność właśnie trwa."
+    },
+    {
+      "id": "g-tenses-review-6",
+      "group": "tenses-review",
+      "prompt": "Use will for an offer: I ___ you with those boxes.",
+      "answer": "will help",
+      "options": [
+        "will help",
+        "will to help",
+        "will helping"
+      ],
+      "feedback": "Will + forma podstawowa."
+    },
+    {
+      "id": "g-tenses-review-7",
+      "group": "tenses-review",
+      "prompt": "She ___ in Warsaw since 2021 and still lives there.",
+      "answer": "has lived",
+      "options": [
+        "has lived",
+        "lived",
+        "have lived"
+      ],
+      "feedback": "Okres do teraz."
+    },
+    {
+      "id": "g-tenses-review-8",
+      "group": "tenses-review",
+      "prompt": "Last week we ___ a new computer.",
+      "answer": "bought",
+      "options": [
+        "bought",
+        "have bought",
+        "buy"
+      ],
+      "feedback": "Zamknięty okres."
+    },
+    {
+      "id": "g-tenses-review-9",
+      "group": "tenses-review",
+      "prompt": "The teacher ___ notes when the bell rang (action in progress).",
+      "answer": "was writing",
+      "options": [
+        "was writing",
+        "were writing",
+        "is writing"
+      ],
+      "feedback": "Past Continuous jako tło."
+    },
+    {
+      "id": "g-tenses-review-10",
+      "group": "tenses-review",
+      "prompt": "Use going to: We ___ visit our grandparents; that is our plan.",
+      "answer": "are going to",
+      "options": [
+        "are going to",
+        "is going to",
+        "going to"
+      ],
+      "feedback": "We are going to."
+    },
+    {
+      "id": "g-conditionals-review-1",
+      "group": "conditionals-review",
+      "prompt": "As a standing rule: If you miss a class, you ___ for notes.",
+      "answer": "ask",
+      "options": [
+        "ask",
+        "will to ask",
+        "would ask"
+      ],
+      "feedback": "Zero: Present Simple w obu częściach."
+    },
+    {
+      "id": "g-conditionals-review-2",
+      "group": "conditionals-review",
+      "prompt": "If I finish early tomorrow, I ___ you. (real promise)",
+      "answer": "will call",
+      "options": [
+        "will call",
+        "called",
+        "would called"
+      ],
+      "feedback": "First: możliwy skutek w przyszłości."
+    },
+    {
+      "id": "g-conditionals-review-3",
+      "group": "conditionals-review",
+      "prompt": "If I were you, I ___ a refund.",
+      "answer": "would request",
+      "options": [
+        "would request",
+        "will to request",
+        "request yesterday"
+      ],
+      "feedback": "Second: hipotetyczna rada."
+    },
+    {
+      "id": "g-conditionals-review-4",
+      "group": "conditionals-review",
+      "prompt": "If the parcel ___ tomorrow, I will text you.",
+      "answer": "arrives",
+      "options": [
+        "arrives",
+        "will arrive",
+        "arrived"
+      ],
+      "feedback": "First: if + Present Simple."
+    },
+    {
+      "id": "g-conditionals-review-5",
+      "group": "conditionals-review",
+      "prompt": "If we ___ a bigger flat, we would invite more guests.",
+      "answer": "had",
+      "options": [
+        "had",
+        "will have",
+        "would have"
+      ],
+      "feedback": "Second: if + Past Simple."
+    },
+    {
+      "id": "g-conditionals-review-6",
+      "group": "conditionals-review",
+      "prompt": "As a rule: If the battery is empty, the device ___ on.",
+      "answer": "does not turn",
+      "options": [
+        "does not turn",
+        "did not turn",
+        "would turned"
+      ],
+      "feedback": "Zero: stały skutek."
+    },
+    {
+      "id": "g-conditionals-review-7",
+      "group": "conditionals-review",
+      "prompt": "If the weather improves tomorrow, we ___ a picnic. (real plan)",
+      "answer": "will have",
+      "options": [
+        "will have",
+        "had",
+        "would had"
+      ],
+      "feedback": "First: realna możliwość."
+    },
+    {
+      "id": "g-conditionals-review-8",
+      "group": "conditionals-review",
+      "prompt": "If I spoke Italian fluently, I ___ for that job. (imaginary situation)",
+      "answer": "would apply",
+      "options": [
+        "would apply",
+        "will applied",
+        "apply yesterday"
+      ],
+      "feedback": "Second: wyobrażona sytuacja."
+    },
+    {
+      "id": "g-past-perfect-1",
+      "group": "past-perfect",
+      "prompt": "By the time we arrived, the last train ___ already left.",
+      "answer": "had",
+      "options": [
+        "had",
+        "has",
+        "is"
+      ],
+      "feedback": "Punkt odniesienia to przyjazd w przeszłości; pociąg odjechał wcześniej."
+    },
+    {
+      "id": "g-past-perfect-2",
+      "group": "past-perfect",
+      "prompt": "I did not recognise her because she ___ her hair before the reunion.",
+      "answer": "had cut",
+      "options": [
+        "had cut",
+        "has cut",
+        "had cutted"
+      ],
+      "feedback": "Had + cut (III forma)."
+    },
+    {
+      "id": "g-past-perfect-3",
+      "group": "past-perfect",
+      "prompt": "Which sentence places the booking before the arrival?",
+      "answer": "We had booked a room before we arrived.",
+      "options": [
+        "We had booked a room before we arrived.",
+        "We will book a room when we arrive.",
+        "We are booking a room now."
+      ],
+      "feedback": "Had booked wskazuje wcześniejszy etap."
+    },
+    {
+      "id": "g-past-perfect-4",
+      "group": "past-perfect",
+      "prompt": "The report was late because the author ___ finished it by the deadline.",
+      "answer": "had not",
+      "options": [
+        "had not",
+        "has not",
+        "does not"
+      ],
+      "feedback": "Deadline jest punktem odniesienia w przeszłości."
+    },
+    {
+      "id": "g-past-perfect-5",
+      "group": "past-perfect",
+      "prompt": "Use Past Perfect: Before I moved out, I ___ (sell) my old desk.",
+      "answer": "had sold",
+      "options": [
+        "had sold",
+        "have sold",
+        "had sell"
+      ],
+      "feedback": "Had + sold.",
+      "typed": true,
+      "answers": [
+        "had sold"
+      ]
+    },
+    {
+      "id": "g-past-perfect-6",
+      "group": "past-perfect",
+      "prompt": "Use Past Perfect: The doors were locked because the caretaker ___ (leave).",
+      "answer": "had left",
+      "options": [
+        "had left",
+        "has left",
+        "had leaved"
+      ],
+      "feedback": "Wcześniejsza czynność: had left.",
+      "typed": true,
+      "answers": [
+        "had left"
+      ]
+    },
+    {
+      "id": "g-present-perfect-continuous-1",
+      "group": "present-perfect-continuous",
+      "prompt": "Emphasise the ongoing activity: I ___ for the bus for forty minutes and it still has not arrived.",
+      "answer": "have been waiting",
+      "options": [
+        "have been waiting",
+        "had been waiting",
+        "am waited"
+      ],
+      "feedback": "Proces od przeszłości do teraz: have been waiting."
+    },
+    {
+      "id": "g-present-perfect-continuous-2",
+      "group": "present-perfect-continuous",
+      "prompt": "Your shoes are muddy. ___ you been walking in the rain?",
+      "answer": "Have",
+      "options": [
+        "Have",
+        "Did",
+        "Are"
+      ],
+      "feedback": "Pytanie: have + podmiot + been + -ing."
+    },
+    {
+      "id": "g-present-perfect-continuous-3",
+      "group": "present-perfect-continuous",
+      "prompt": "Which sentence focuses on a completed quantity?",
+      "answer": "I have read three articles.",
+      "options": [
+        "I have read three articles.",
+        "I have been reading articles.",
+        "I am reading an article now."
+      ],
+      "feedback": "Trzy przeczytane artykuły to rezultat."
+    },
+    {
+      "id": "g-present-perfect-continuous-4",
+      "group": "present-perfect-continuous",
+      "prompt": "I have ___ this colleague since 2020. (state verb)",
+      "answer": "known",
+      "options": [
+        "known",
+        "been knowing",
+        "know"
+      ],
+      "feedback": "Know zwykle nie występuje w formie continuous."
+    },
+    {
+      "id": "g-present-perfect-continuous-5",
+      "group": "present-perfect-continuous",
+      "prompt": "Use Present Perfect Continuous: She ___ (revise) all morning and is still at her desk.",
+      "answer": "has been revising",
+      "options": [
+        "has been revising",
+        "has revised",
+        "had been revising"
+      ],
+      "feedback": "Has been + revising.",
+      "typed": true,
+      "answers": [
+        "has been revising"
+      ]
+    },
+    {
+      "id": "g-present-perfect-continuous-6",
+      "group": "present-perfect-continuous",
+      "prompt": "Use Present Perfect Continuous: We ___ (look) for a flat since May.",
+      "answer": "have been looking",
+      "options": [
+        "have been looking",
+        "had looked",
+        "are looked"
+      ],
+      "feedback": "Have been + looking.",
+      "typed": true,
+      "answers": [
+        "have been looking"
+      ]
+    },
+    {
+      "id": "g-past-perfect-continuous-1",
+      "group": "past-perfect-continuous",
+      "prompt": "Emphasise duration before a past event: When the taxi arrived, we ___ for an hour.",
+      "answer": "had been waiting",
+      "options": [
+        "had been waiting",
+        "have been waiting",
+        "will be waiting"
+      ],
+      "feedback": "Czekanie trwało przed przyjazdem taksówki."
+    },
+    {
+      "id": "g-past-perfect-continuous-2",
+      "group": "past-perfect-continuous",
+      "prompt": "He was exhausted yesterday because he ___ all night. (focus on the activity)",
+      "answer": "had been working",
+      "options": [
+        "had been working",
+        "has been working",
+        "works"
+      ],
+      "feedback": "Wcześniejszy proces wyjaśnia dawny stan."
+    },
+    {
+      "id": "g-past-perfect-continuous-3",
+      "group": "past-perfect-continuous",
+      "prompt": "Which form describes duration up to a past reference point?",
+      "answer": "had been studying",
+      "options": [
+        "had been studying",
+        "have been studying",
+        "will be studying"
+      ],
+      "feedback": "Had been + -ing."
+    },
+    {
+      "id": "g-past-perfect-continuous-4",
+      "group": "past-perfect-continuous",
+      "prompt": "Choose the state-verb form: Before the move, she ___ the owner for years.",
+      "answer": "had known",
+      "options": [
+        "had known",
+        "had been knowing",
+        "has known"
+      ],
+      "feedback": "Know używamy zwykle w formie simple."
+    },
+    {
+      "id": "g-past-perfect-continuous-5",
+      "group": "past-perfect-continuous",
+      "prompt": "Use Past Perfect Continuous: Before the interview began, I ___ (wait) for forty minutes.",
+      "answer": "had been waiting",
+      "options": [
+        "had been waiting",
+        "have been waiting",
+        "had waited"
+      ],
+      "feedback": "Had been waiting.",
+      "typed": true,
+      "answers": [
+        "had been waiting"
+      ]
+    },
+    {
+      "id": "g-past-perfect-continuous-6",
+      "group": "past-perfect-continuous",
+      "prompt": "Use Past Perfect Continuous: They were tired because they ___ (travel) all night.",
+      "answer": "had been travelling",
+      "options": [
+        "had been travelling",
+        "have been travelling",
+        "had travelled"
+      ],
+      "feedback": "Brytyjska pisownia travelling; proces wcześniejszy.",
+      "typed": true,
+      "answers": [
+        "had been travelling",
+        "had been traveling"
+      ]
+    },
+    {
+      "id": "g-future-continuous-1",
+      "group": "future-continuous",
+      "prompt": "At 9 tomorrow, I ___ a lecture, so please call later. (in progress)",
+      "answer": "will be attending",
+      "options": [
+        "will be attending",
+        "will have attended",
+        "attended"
+      ],
+      "feedback": "Czynność będzie wtedy w toku."
+    },
+    {
+      "id": "g-future-continuous-2",
+      "group": "future-continuous",
+      "prompt": "Will you ___ using the car at six?",
+      "answer": "be",
+      "options": [
+        "be",
+        "have",
+        "to be"
+      ],
+      "feedback": "Will + be + -ing."
+    },
+    {
+      "id": "g-future-continuous-3",
+      "group": "future-continuous",
+      "prompt": "Which form asks about a planned activity in progress?",
+      "answer": "Will you be working at noon?",
+      "options": [
+        "Will you be working at noon?",
+        "Did you work at noon?",
+        "Have you worked at noon?"
+      ],
+      "feedback": "Future Continuous pozwala zapytać o przebieg planu."
+    },
+    {
+      "id": "g-future-continuous-4",
+      "group": "future-continuous",
+      "prompt": "This time next week we ___ on the train. (in progress)",
+      "answer": "will be travelling",
+      "options": [
+        "will be travelling",
+        "will have travelled",
+        "had travelled"
+      ],
+      "feedback": "Punkt w przyszłości, czynność w toku."
+    },
+    {
+      "id": "g-future-continuous-5",
+      "group": "future-continuous",
+      "prompt": "Use Future Continuous: At 8 tomorrow, she ___ (teach).",
+      "answer": "will be teaching",
+      "options": [
+        "will be teaching",
+        "will teach",
+        "will teaching"
+      ],
+      "feedback": "Will be + teaching.",
+      "typed": true,
+      "answers": [
+        "will be teaching"
+      ]
+    },
+    {
+      "id": "g-future-continuous-6",
+      "group": "future-continuous",
+      "prompt": "Use Future Continuous: At noon, I ___ (not work).",
+      "answer": "will not be working",
+      "options": [
+        "will not be working",
+        "will not work",
+        "will be not work"
+      ],
+      "feedback": "Will not be + -ing.",
+      "typed": true,
+      "answers": [
+        "will not be working",
+        "won't be working"
+      ]
+    },
+    {
+      "id": "g-future-perfect-1",
+      "group": "future-perfect",
+      "prompt": "By Friday, I ___ all three chapters. (completed quantity)",
+      "answer": "will have read",
+      "options": [
+        "will have read",
+        "will be reading",
+        "had read"
+      ],
+      "feedback": "Rezultat do piątku: will have + III forma."
+    },
+    {
+      "id": "g-future-perfect-2",
+      "group": "future-perfect",
+      "prompt": "The committee will have ___ its decision by noon.",
+      "answer": "made",
+      "options": [
+        "made",
+        "make",
+        "making"
+      ],
+      "feedback": "III forma make to made."
+    },
+    {
+      "id": "g-future-perfect-3",
+      "group": "future-perfect",
+      "prompt": "Which sentence says the work will be complete by six?",
+      "answer": "I will have finished by six.",
+      "options": [
+        "I will have finished by six.",
+        "I will be working at six.",
+        "I was working at six."
+      ],
+      "feedback": "By six oznacza termin osiągnięcia rezultatu."
+    },
+    {
+      "id": "g-future-perfect-4",
+      "group": "future-perfect",
+      "prompt": "Choose the deadline marker: We will have delivered it ___ Monday.",
+      "answer": "by",
+      "options": [
+        "by",
+        "since",
+        "for"
+      ],
+      "feedback": "By wskazuje najpóźniejszy termin."
+    },
+    {
+      "id": "g-future-perfect-5",
+      "group": "future-perfect",
+      "prompt": "Use Future Perfect: By tomorrow, we ___ (send) the documents.",
+      "answer": "will have sent",
+      "options": [
+        "will have sent",
+        "will be sending",
+        "will have send"
+      ],
+      "feedback": "Will have + sent.",
+      "typed": true,
+      "answers": [
+        "will have sent"
+      ]
+    },
+    {
+      "id": "g-future-perfect-6",
+      "group": "future-perfect",
+      "prompt": "Use Future Perfect: By noon, she ___ (write) the final report.",
+      "answer": "will have written",
+      "options": [
+        "will have written",
+        "will have wrote",
+        "will be writing"
+      ],
+      "feedback": "Write – wrote – written.",
+      "typed": true,
+      "answers": [
+        "will have written"
+      ]
+    },
+    {
+      "id": "g-future-perfect-continuous-1",
+      "group": "future-perfect-continuous",
+      "prompt": "By six tomorrow, I ___ for five hours. (emphasise duration)",
+      "answer": "will have been studying",
+      "options": [
+        "will have been studying",
+        "had been studying",
+        "will been studying"
+      ],
+      "feedback": "Liczymy czas do punktu w przyszłości."
+    },
+    {
+      "id": "g-future-perfect-continuous-2",
+      "group": "future-perfect-continuous",
+      "prompt": "Complete the structure: will have ___ working.",
+      "answer": "been",
+      "options": [
+        "been",
+        "be",
+        "being"
+      ],
+      "feedback": "Will have been + -ing."
+    },
+    {
+      "id": "g-future-perfect-continuous-3",
+      "group": "future-perfect-continuous",
+      "prompt": "Which sentence emphasises how long, not how many?",
+      "answer": "By noon, I will have been writing for three hours.",
+      "options": [
+        "By noon, I will have been writing for three hours.",
+        "By noon, I will have written three pages.",
+        "At noon, I will start writing."
+      ],
+      "feedback": "For three hours wskazuje czas trwania procesu."
+    },
+    {
+      "id": "g-future-perfect-continuous-4",
+      "group": "future-perfect-continuous",
+      "prompt": "By June, I will have ___ her for ten years. (state verb)",
+      "answer": "known",
+      "options": [
+        "known",
+        "been knowing",
+        "knowing"
+      ],
+      "feedback": "Know w formie simple."
+    },
+    {
+      "id": "g-future-perfect-continuous-5",
+      "group": "future-perfect-continuous",
+      "prompt": "Use Future Perfect Continuous: By midnight, we ___ (travel) for ten hours.",
+      "answer": "will have been travelling",
+      "options": [
+        "will have been travelling",
+        "will be travelling",
+        "will have travelling"
+      ],
+      "feedback": "Will have been + travelling.",
+      "typed": true,
+      "answers": [
+        "will have been travelling",
+        "will have been traveling"
+      ]
+    },
+    {
+      "id": "g-future-perfect-continuous-6",
+      "group": "future-perfect-continuous",
+      "prompt": "Use Future Perfect Continuous: By Friday, she ___ (prepare) for a month.",
+      "answer": "will have been preparing",
+      "options": [
+        "will have been preparing",
+        "will have prepared",
+        "will be preparing"
+      ],
+      "feedback": "Forma podkreśla czas trwania do piątku.",
+      "typed": true,
+      "answers": [
+        "will have been preparing"
+      ]
+    },
+    {
+      "id": "g-third-1",
+      "group": "third",
+      "prompt": "I missed the concert. If I had bought a ticket earlier, I ___ it.",
+      "answer": "would have attended",
+      "options": [
+        "would have attended",
+        "would attend",
+        "will attend"
+      ],
+      "feedback": "Obie części odnoszą się do nieodwracalnej przeszłości."
+    },
+    {
+      "id": "g-third-2",
+      "group": "third",
+      "prompt": "If she ___ the address, she would have found the building. (past hypothetical)",
+      "answer": "had checked",
+      "options": [
+        "had checked",
+        "checks",
+        "would have checked"
+      ],
+      "feedback": "If + Past Perfect."
+    },
+    {
+      "id": "g-third-3",
+      "group": "third",
+      "prompt": "Which sentence describes an alternative past?",
+      "answer": "If I had studied, I would have passed.",
+      "options": [
+        "If I had studied, I would have passed.",
+        "If I study, I will pass.",
+        "If I studied more, I would improve."
+      ],
+      "feedback": "Third Conditional: alternatywa dla przeszłości."
+    },
+    {
+      "id": "g-third-4",
+      "group": "third",
+      "prompt": "If we had known about the delay, we might ___ a different train.",
+      "answer": "have taken",
+      "options": [
+        "have taken",
+        "take",
+        "had taken"
+      ],
+      "feedback": "Might have + III forma: możliwość w przeszłości."
+    },
+    {
+      "id": "g-third-5",
+      "group": "third",
+      "prompt": "Use Third Conditional: If I ___ (read) the email, I would have replied.",
+      "answer": "had read",
+      "options": [
+        "had read",
+        "have read",
+        "would have read"
+      ],
+      "feedback": "If + had + read.",
+      "typed": true,
+      "answers": [
+        "had read"
+      ]
+    },
+    {
+      "id": "g-third-6",
+      "group": "third",
+      "prompt": "Use Third Conditional: If you had called, I ___ (answer).",
+      "answer": "would have answered",
+      "options": [
+        "would have answered",
+        "would answer",
+        "will answer"
+      ],
+      "feedback": "Would have + answered.",
+      "typed": true,
+      "answers": [
+        "would have answered"
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-1",
+      "group": "mixed-conditionals",
+      "prompt": "I did not learn to drive. If I had learnt, I ___ a car now.",
+      "answer": "could drive",
+      "options": [
+        "could drive",
+        "could have driven yesterday",
+        "will drive"
+      ],
+      "feedback": "Dawny warunek, obecna możliwość."
+    },
+    {
+      "id": "g-mixed-conditionals-2",
+      "group": "mixed-conditionals",
+      "prompt": "If I were more organised, I ___ the appointment yesterday.",
+      "answer": "would not have missed",
+      "options": [
+        "would not have missed",
+        "would not miss tomorrow",
+        "will not miss"
+      ],
+      "feedback": "Stała cecha, hipotetyczny skutek w przeszłości."
+    },
+    {
+      "id": "g-mixed-conditionals-3",
+      "group": "mixed-conditionals",
+      "prompt": "Which sentence links past to now?",
+      "answer": "If I had slept better, I would feel better now.",
+      "options": [
+        "If I had slept better, I would feel better now.",
+        "If I sleep well, I feel better.",
+        "If I had slept better, I would have felt better yesterday."
+      ],
+      "feedback": "Had slept → would feel now."
+    },
+    {
+      "id": "g-mixed-conditionals-4",
+      "group": "mixed-conditionals",
+      "prompt": "If she had saved the file, we ___ it now. (present access)",
+      "answer": "could open",
+      "options": [
+        "could open",
+        "could have opened yesterday",
+        "will open"
+      ],
+      "feedback": "Obecna możliwość wynikająca z wcześniejszego działania."
+    },
+    {
+      "id": "g-mixed-conditionals-5",
+      "group": "mixed-conditionals",
+      "prompt": "Use Mixed Conditional (past → now): If I had studied more, I ___ (be) more confident now.",
+      "answer": "would be",
+      "options": [
+        "would be",
+        "would have been",
+        "will be"
+      ],
+      "feedback": "Skutek teraz: would be.",
+      "typed": true,
+      "answers": [
+        "would be"
+      ]
+    },
+    {
+      "id": "g-mixed-conditionals-6",
+      "group": "mixed-conditionals",
+      "prompt": "Use Mixed Conditional (present trait → past): If I were less forgetful, I ___ (not lose) my keys yesterday.",
+      "answer": "would not have lost",
+      "options": [
+        "would not have lost",
+        "would not lose",
+        "will not lose"
+      ],
+      "feedback": "Skutek w przeszłości: would not have lost.",
+      "typed": true,
+      "answers": [
+        "would not have lost",
+        "wouldn't have lost"
+      ]
+    },
+    {
+      "id": "g-passive-tenses-1",
+      "group": "passive-tenses",
+      "prompt": "Choose Present Continuous passive: The parcel ___ right now.",
+      "answer": "is being packed",
+      "options": [
+        "is being packed",
+        "has been packed",
+        "is packed yesterday"
+      ],
+      "feedback": "Is being + III forma."
+    },
+    {
+      "id": "g-passive-tenses-2",
+      "group": "passive-tenses",
+      "prompt": "Choose Present Perfect passive: The refund ___.",
+      "answer": "has been issued",
+      "options": [
+        "has been issued",
+        "is being issued",
+        "has issued"
+      ],
+      "feedback": "Has been + issued, rezultat teraz."
+    },
+    {
+      "id": "g-passive-tenses-3",
+      "group": "passive-tenses",
+      "prompt": "The file had ___ signed before the meeting.",
+      "answer": "been",
+      "options": [
+        "been",
+        "being",
+        "be"
+      ],
+      "feedback": "Past Perfect passive: had been + III forma."
+    },
+    {
+      "id": "g-passive-tenses-4",
+      "group": "passive-tenses",
+      "prompt": "Choose Past Continuous passive: The rooms ___ when the guests arrived.",
+      "answer": "were being cleaned",
+      "options": [
+        "were being cleaned",
+        "have been cleaned",
+        "were cleaning"
+      ],
+      "feedback": "Were being + III forma."
+    },
+    {
+      "id": "g-passive-tenses-5",
+      "group": "passive-tenses",
+      "prompt": "Use Future Perfect passive: By Friday, the report ___ (complete).",
+      "answer": "will have been completed",
+      "options": [
+        "will have been completed",
+        "will be completing",
+        "will have completed"
+      ],
+      "feedback": "Will have been + III forma.",
+      "typed": true,
+      "answers": [
+        "will have been completed"
+      ]
+    },
+    {
+      "id": "g-passive-tenses-6",
+      "group": "passive-tenses",
+      "prompt": "Use Present Perfect passive: The tickets ___ (cancel).",
+      "answer": "have been cancelled",
+      "options": [
+        "have been cancelled",
+        "have cancelled",
+        "are cancelling"
+      ],
+      "feedback": "Liczba mnoga: have been cancelled.",
+      "typed": true,
+      "answers": [
+        "have been cancelled",
+        "have been canceled"
+      ]
+    },
+    {
+      "id": "g-passive-modals-1",
+      "group": "passive-modals",
+      "prompt": "The receipt ___ before a refund can be issued. (obligation)",
+      "answer": "must be checked",
+      "options": [
+        "must be checked",
+        "must checked",
+        "must is checked"
+      ],
+      "feedback": "Modal + be + III forma."
+    },
+    {
+      "id": "g-passive-modals-2",
+      "group": "passive-modals",
+      "prompt": "Can the reservation ___ changed?",
+      "answer": "be",
+      "options": [
+        "be",
+        "is",
+        "been"
+      ],
+      "feedback": "Can + be + changed."
+    },
+    {
+      "id": "g-passive-modals-3",
+      "group": "passive-modals",
+      "prompt": "Which means there is no obligation to print the form?",
+      "answer": "The form does not have to be printed.",
+      "options": [
+        "The form does not have to be printed.",
+        "The form must not be printed.",
+        "The form must be printed."
+      ],
+      "feedback": "Does not have to = nie ma obowiązku."
+    },
+    {
+      "id": "g-passive-modals-4",
+      "group": "passive-modals",
+      "prompt": "The statement might ___ misunderstood.",
+      "answer": "be",
+      "options": [
+        "be",
+        "is",
+        "being"
+      ],
+      "feedback": "Might be + III forma."
+    },
+    {
+      "id": "g-passive-modals-5",
+      "group": "passive-modals",
+      "prompt": "Use passive with should: The broken item ___ (replace).",
+      "answer": "should be replaced",
+      "options": [
+        "should be replaced",
+        "should replace",
+        "should been replaced"
+      ],
+      "feedback": "Should + be + replaced.",
+      "typed": true,
+      "answers": [
+        "should be replaced"
+      ]
+    },
+    {
+      "id": "g-passive-modals-6",
+      "group": "passive-modals",
+      "prompt": "Use passive with must: The application ___ (sign).",
+      "answer": "must be signed",
+      "options": [
+        "must be signed",
+        "must sign",
+        "must is signed"
+      ],
+      "feedback": "Must + be + signed.",
+      "typed": true,
+      "answers": [
+        "must be signed"
+      ]
+    },
+    {
+      "id": "g-modals-obligation-1",
+      "group": "modals-obligation",
+      "prompt": "The sign says entry is forbidden. You ___ enter.",
+      "answer": "must not",
+      "options": [
+        "must not",
+        "do not have to",
+        "should to"
+      ],
+      "feedback": "Must not = zakaz."
+    },
+    {
+      "id": "g-modals-obligation-2",
+      "group": "modals-obligation",
+      "prompt": "Attendance is optional. You ___ attend.",
+      "answer": "do not have to",
+      "options": [
+        "do not have to",
+        "must not",
+        "have to"
+      ],
+      "feedback": "Brak obowiązku, nie zakaz."
+    },
+    {
+      "id": "g-modals-obligation-3",
+      "group": "modals-obligation",
+      "prompt": "Yesterday I ___ work late because of a deadline.",
+      "answer": "had to",
+      "options": [
+        "had to",
+        "musted",
+        "have to yesterday"
+      ],
+      "feedback": "Przeszły obowiązek: had to."
+    },
+    {
+      "id": "g-modals-obligation-4",
+      "group": "modals-obligation",
+      "prompt": "Choose the usual advice form: You ___ compare the prices first.",
+      "answer": "should",
+      "options": [
+        "should",
+        "must to",
+        "should to"
+      ],
+      "feedback": "Should + forma podstawowa."
+    },
+    {
+      "id": "g-modals-obligation-5",
+      "group": "modals-obligation",
+      "prompt": "Use have to: She ___ (have to) submit the form today.",
+      "answer": "has to",
+      "options": [
+        "has to",
+        "have to",
+        "must to"
+      ],
+      "feedback": "Trzecia osoba: has to.",
+      "typed": true,
+      "answers": [
+        "has to"
+      ]
+    },
+    {
+      "id": "g-modals-obligation-6",
+      "group": "modals-obligation",
+      "prompt": "Use should: You ___ (check) the date before booking. (advice)",
+      "answer": "should check",
+      "options": [
+        "should check",
+        "should to check",
+        "should checked"
+      ],
+      "feedback": "Should + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "should check"
+      ]
+    },
+    {
+      "id": "g-modals-possibility-1",
+      "group": "modals-possibility",
+      "prompt": "I am not sure whether the train is late. It ___ be delayed.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Might wyraża możliwość, bez pewności."
+    },
+    {
+      "id": "g-modals-possibility-2",
+      "group": "modals-possibility",
+      "prompt": "Choose a polite request: ___ you send me the invoice, please?",
+      "answer": "Could",
+      "options": [
+        "Could",
+        "Could to",
+        "Do could"
+      ],
+      "feedback": "Could you + forma podstawowa."
+    },
+    {
+      "id": "g-modals-possibility-3",
+      "group": "modals-possibility",
+      "prompt": "At the age of six, she ___ swim. (general past ability)",
+      "answer": "could",
+      "options": [
+        "could",
+        "can",
+        "may to"
+      ],
+      "feedback": "Could może wyrażać dawną ogólną umiejętność."
+    },
+    {
+      "id": "g-modals-possibility-4",
+      "group": "modals-possibility",
+      "prompt": "Which sentence asks for formal permission?",
+      "answer": "May I leave early?",
+      "options": [
+        "May I leave early?",
+        "I might leave early.",
+        "I can swim."
+      ],
+      "feedback": "May I…? to pytanie o pozwolenie."
+    },
+    {
+      "id": "g-modals-possibility-5",
+      "group": "modals-possibility",
+      "prompt": "Use can: My brother ___ (speak) three languages.",
+      "answer": "can speak",
+      "options": [
+        "can speak",
+        "can speaks",
+        "can to speak"
+      ],
+      "feedback": "Can + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "can speak"
+      ]
+    },
+    {
+      "id": "g-modals-possibility-6",
+      "group": "modals-possibility",
+      "prompt": "Use might: The delivery ___ (arrive) late.",
+      "answer": "might arrive",
+      "options": [
+        "might arrive",
+        "might arrives",
+        "might to arrive"
+      ],
+      "feedback": "Might + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "might arrive"
+      ]
+    },
+    {
+      "id": "g-reported-statements-1",
+      "group": "reported-statements",
+      "prompt": "Use standard backshift: Anna said, “I am tired.” Anna said she ___ tired.",
+      "answer": "was",
+      "options": [
+        "was",
+        "were",
+        "be"
+      ],
+      "feedback": "Present Simple am → was po said.",
+      "typed": true,
+      "answers": [
+        "was"
+      ]
+    },
+    {
+      "id": "g-reported-statements-2",
+      "group": "reported-statements",
+      "prompt": "He ___ me that the meeting was cancelled.",
+      "answer": "told",
+      "options": [
+        "told",
+        "said",
+        "told to"
+      ],
+      "feedback": "Tell + osoba."
+    },
+    {
+      "id": "g-reported-statements-3",
+      "group": "reported-statements",
+      "prompt": "Use standard backshift: “I will call,” she said. She said she ___ call.",
+      "answer": "would",
+      "options": [
+        "would",
+        "will to",
+        "had"
+      ],
+      "feedback": "Will → would.",
+      "typed": true,
+      "answers": [
+        "would"
+      ]
+    },
+    {
+      "id": "g-reported-statements-4",
+      "group": "reported-statements",
+      "prompt": "Which sentence has correct word order and reporting verb?",
+      "answer": "She told me that she was busy.",
+      "options": [
+        "She told me that she was busy.",
+        "She said me she was busy.",
+        "She told that me was busy."
+      ],
+      "feedback": "Tell + odbiorca + treść."
+    },
+    {
+      "id": "g-reported-statements-5",
+      "group": "reported-statements",
+      "prompt": "Rewrite: Use standard backshift for “I have finished.” He said he ___.",
+      "answer": "had finished",
+      "options": [
+        "had finished",
+        "has finish",
+        "had finish"
+      ],
+      "feedback": "Present Perfect → Past Perfect w typowej relacji.",
+      "typed": true,
+      "answers": [
+        "had finished"
+      ]
+    },
+    {
+      "id": "g-reported-statements-6",
+      "group": "reported-statements",
+      "prompt": "Rewrite: Use standard backshift for “I can help.” She said she ___.",
+      "answer": "could help",
+      "options": [
+        "could help",
+        "could to help",
+        "can helped"
+      ],
+      "feedback": "Can → could w typowej relacji.",
+      "typed": true,
+      "answers": [
+        "could help"
+      ]
+    },
+    {
+      "id": "g-expansion-tenses-review-1",
+      "group": "tenses-review",
+      "prompt": "By the time I arrived, the lecture ___ already started.",
+      "answer": "had",
+      "options": [
+        "had",
+        "has",
+        "will have"
+      ],
+      "feedback": "Wcześniej niż moment w przeszłości."
+    },
+    {
+      "id": "g-expansion-tenses-review-2",
+      "group": "tenses-review",
+      "prompt": "Emphasise activity: She ___ for a job since March and is still looking.",
+      "answer": "has been looking",
+      "options": [
+        "has been looking",
+        "had looked",
+        "will look"
+      ],
+      "feedback": "Proces trwający do teraz."
+    },
+    {
+      "id": "g-expansion-tenses-review-3",
+      "group": "tenses-review",
+      "prompt": "At seven tomorrow, I ___ dinner. (in progress)",
+      "answer": "will be cooking",
+      "options": [
+        "will be cooking",
+        "will have cooked",
+        "had cooked"
+      ],
+      "feedback": "Czynność w toku w przyszłości."
+    },
+    {
+      "id": "g-expansion-tenses-review-4",
+      "group": "tenses-review",
+      "prompt": "By seven tomorrow, I ___ dinner. (finished)",
+      "answer": "will have cooked",
+      "options": [
+        "will have cooked",
+        "will be cooking",
+        "have been cooking"
+      ],
+      "feedback": "Rezultat do punktu w przyszłości."
+    },
+    {
+      "id": "g-expansion-tenses-review-5",
+      "group": "tenses-review",
+      "prompt": "Before the bus arrived, we ___ for an hour. (emphasise duration)",
+      "answer": "had been waiting",
+      "options": [
+        "had been waiting",
+        "have been waiting",
+        "will be waiting"
+      ],
+      "feedback": "Proces do momentu w przeszłości."
+    },
+    {
+      "id": "g-expansion-tenses-review-6",
+      "group": "tenses-review",
+      "prompt": "By July, I ___ for ten years. (emphasise duration up to then)",
+      "answer": "will have been teaching",
+      "options": [
+        "will have been teaching",
+        "had been teaching",
+        "will be teaching"
+      ],
+      "feedback": "Trwanie do przyszłego punktu."
+    },
+    {
+      "id": "g-expansion-conditionals-review-1",
+      "group": "conditionals-review",
+      "prompt": "If I had known the price, I ___ it yesterday. (alternative past)",
+      "answer": "would not have bought",
+      "options": [
+        "would not have bought",
+        "would not buy",
+        "will not buy"
+      ],
+      "feedback": "Third Conditional: skutek w przeszłości."
+    },
+    {
+      "id": "g-expansion-conditionals-review-2",
+      "group": "conditionals-review",
+      "prompt": "If I had taken the job, I ___ in Edinburgh now. (imaginary present)",
+      "answer": "would live",
+      "options": [
+        "would live",
+        "would have lived yesterday",
+        "will live"
+      ],
+      "feedback": "Mixed: przeszłość → teraz."
+    },
+    {
+      "id": "g-expansion-conditionals-review-3",
+      "group": "conditionals-review",
+      "prompt": "If he were more careful, he ___ the email yesterday. (alternative past)",
+      "answer": "would have checked",
+      "options": [
+        "would have checked",
+        "would check tomorrow",
+        "will check"
+      ],
+      "feedback": "Mixed: stała cecha → przeszłość."
+    },
+    {
+      "id": "g-expansion-passive-review-1",
+      "group": "passive-review",
+      "prompt": "The hotel room ___ right now. (process)",
+      "answer": "is being cleaned",
+      "options": [
+        "is being cleaned",
+        "has been cleaned",
+        "had been cleaned"
+      ],
+      "feedback": "Continuous passive."
+    },
+    {
+      "id": "g-expansion-passive-review-2",
+      "group": "passive-review",
+      "prompt": "The payment ___ already been refunded.",
+      "answer": "has",
+      "options": [
+        "has",
+        "is",
+        "was"
+      ],
+      "feedback": "Present Perfect passive."
+    },
+    {
+      "id": "g-expansion-passive-review-3",
+      "group": "passive-review",
+      "prompt": "Can the date ___ changed?",
+      "answer": "be",
+      "options": [
+        "be",
+        "been",
+        "is"
+      ],
+      "feedback": "Modal passive: can be + III forma."
+    },
+    {
+      "id": "g-expansion-modals-review-1",
+      "group": "modals-review",
+      "prompt": "The meeting is optional. You ___ attend.",
+      "answer": "do not have to",
+      "options": [
+        "do not have to",
+        "must not",
+        "must to"
+      ],
+      "feedback": "Nie ma obowiązku."
+    },
+    {
+      "id": "g-expansion-modals-review-2",
+      "group": "modals-review",
+      "prompt": "Choose a polite request: ___ you help me?",
+      "answer": "Could",
+      "options": [
+        "Could",
+        "Could to",
+        "Do could"
+      ],
+      "feedback": "Could + forma podstawowa."
+    },
+    {
+      "id": "g-expansion-modals-review-3",
+      "group": "modals-review",
+      "prompt": "I am not sure. It ___ be a mistake.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Możliwość, nie pewność."
+    },
+    {
+      "id": "g-universalis-reported-questions-1",
+      "group": "reported-questions",
+      "prompt": "She asked me where ___ (I / live). Use past reporting.",
+      "answer": "I lived",
+      "options": [
+        "I lived",
+        "did I live",
+        "I did live"
+      ],
+      "feedback": "Szyk zdania oznajmującego po where.",
+      "typed": true,
+      "answers": [
+        "I lived"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-questions-2",
+      "group": "reported-questions",
+      "prompt": "He asked if ___ (we / be) ready at that moment. Use Past Simple.",
+      "answer": "we were",
+      "options": [
+        "we were",
+        "were we",
+        "we was"
+      ],
+      "feedback": "If wprowadza pytanie zamknięte, a szyk pozostaje prosty.",
+      "typed": true,
+      "answers": [
+        "we were"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-questions-3",
+      "group": "reported-questions",
+      "prompt": "Report “What time does the shop close?” using past backshift: She asked ___.",
+      "answer": "what time the shop closed",
+      "options": [
+        "what time the shop closed",
+        "what time did the shop close",
+        "what time the shop closes?"
+      ],
+      "feedback": "Pytanie szczegółowe nie zachowuje szyku pytającego."
+    },
+    {
+      "id": "g-universalis-reported-questions-4",
+      "group": "reported-questions",
+      "prompt": "Report “Did you see the email?” with backshift: He asked whether I ___ the email.",
+      "answer": "had seen",
+      "options": [
+        "had seen",
+        "did see",
+        "have saw"
+      ],
+      "feedback": "Past Simple w cytacie przechodzi tu w Past Perfect."
+    },
+    {
+      "id": "g-universalis-reported-questions-5",
+      "group": "reported-questions",
+      "prompt": "Choose the natural reported question.",
+      "answer": "She asked why the meeting had ended.",
+      "options": [
+        "She asked why the meeting had ended.",
+        "She asked why had the meeting ended.",
+        "She asked why did the meeting end."
+      ],
+      "feedback": "Why + podmiot + czasownik."
+    },
+    {
+      "id": "g-universalis-reported-questions-6",
+      "group": "reported-questions",
+      "prompt": "Report “Is the lift working?” with backshift.",
+      "answer": "He asked if the lift was working.",
+      "options": [
+        "He asked if the lift was working.",
+        "He asked was the lift working.",
+        "He asked if was the lift working."
+      ],
+      "feedback": "If/whether i szyk oznajmujący."
+    },
+    {
+      "id": "g-universalis-reported-requests-1",
+      "group": "reported-requests",
+      "prompt": "She asked me ___ (wait) outside.",
+      "answer": "to wait",
+      "options": [
+        "to wait",
+        "waiting",
+        "wait"
+      ],
+      "feedback": "Ask + osoba + to + czasownik.",
+      "typed": true,
+      "answers": [
+        "to wait"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-requests-2",
+      "group": "reported-requests",
+      "prompt": "He told us ___ (not / delete) the file.",
+      "answer": "not to delete",
+      "options": [
+        "not to delete",
+        "do not delete",
+        "not deleting"
+      ],
+      "feedback": "Przeczenie: not to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "not to delete"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-requests-3",
+      "group": "reported-requests",
+      "prompt": "Report “Please send me a copy.”",
+      "answer": "She asked me to send her a copy.",
+      "options": [
+        "She asked me to send her a copy.",
+        "She asked me send her a copy.",
+        "She asked to me sending a copy."
+      ],
+      "feedback": "Ask me to send; zaimek zależy od osoby."
+    },
+    {
+      "id": "g-universalis-reported-requests-4",
+      "group": "reported-requests",
+      "prompt": "Report “Do not touch my cake!”",
+      "answer": "He told me not to touch his cake.",
+      "options": [
+        "He told me not to touch his cake.",
+        "He told me to don't touch his cake.",
+        "He told that not touch his cake."
+      ],
+      "feedback": "Tell + osoba + not to."
+    },
+    {
+      "id": "g-universalis-reported-requests-5",
+      "group": "reported-requests",
+      "prompt": "The tutor ___ us to read the instructions.",
+      "answer": "told",
+      "options": [
+        "told",
+        "said",
+        "spoke"
+      ],
+      "feedback": "Tell łączy się z odbiorcą i bezokolicznikiem."
+    },
+    {
+      "id": "g-universalis-reported-requests-6",
+      "group": "reported-requests",
+      "prompt": "Which sentence reports a request rather than a question?",
+      "answer": "She asked me to close the window.",
+      "options": [
+        "She asked me to close the window.",
+        "She asked whether the window was closed.",
+        "She asked who had closed the window."
+      ],
+      "feedback": "Ask someone to do something relacjonuje prośbę."
+    },
+    {
+      "id": "g-universalis-modals-deduction-1",
+      "group": "modals-deduction",
+      "prompt": "Use must for a strong deduction: The lights are on and I can hear voices. Someone ___ (be) inside.",
+      "answer": "must be",
+      "options": [
+        "must be",
+        "must to be",
+        "must being"
+      ],
+      "feedback": "Must + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "must be"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-deduction-2",
+      "group": "modals-deduction",
+      "prompt": "Use can't for a strong negative deduction: This ___ (be) my key; it is a completely different shape.",
+      "answer": "can't be",
+      "options": [
+        "can't be",
+        "mustn't to be",
+        "can't being"
+      ],
+      "feedback": "Can't be wyraża silne wykluczenie.",
+      "typed": true,
+      "answers": [
+        "can't be",
+        "cannot be"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-deduction-3",
+      "group": "modals-deduction",
+      "prompt": "I have no idea where Sam is. He ___ be at the library.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Might sygnalizuje możliwość."
+    },
+    {
+      "id": "g-universalis-modals-deduction-4",
+      "group": "modals-deduction",
+      "prompt": "Choose the sentence expressing a strong inference, not an obligation.",
+      "answer": "She must be tired after that long journey.",
+      "options": [
+        "She must be tired after that long journey.",
+        "She must submit the form by Friday.",
+        "She must not enter the room."
+      ],
+      "feedback": "Must be tired to wniosek z okoliczności."
+    },
+    {
+      "id": "g-universalis-modals-deduction-5",
+      "group": "modals-deduction",
+      "prompt": "Choose a strong negative inference.",
+      "answer": "That can't be the correct address.",
+      "options": [
+        "That can't be the correct address.",
+        "You mustn't park here.",
+        "You don't have to call."
+      ],
+      "feedback": "Can't be = to raczej niemożliwe."
+    },
+    {
+      "id": "g-universalis-modals-deduction-6",
+      "group": "modals-deduction",
+      "prompt": "The evidence is incomplete. Which wording expresses uncertainty?",
+      "answer": "It could be a duplicate entry.",
+      "options": [
+        "It could be a duplicate entry.",
+        "It is definitely a duplicate entry.",
+        "It must be deleted."
+      ],
+      "feedback": "Could be pozostawia możliwość."
+    },
+    {
+      "id": "g-universalis-modals-past-1",
+      "group": "modals-past",
+      "prompt": "Use should have: I regret not booking sooner. I ___ (book) sooner.",
+      "answer": "should have booked",
+      "options": [
+        "should have booked",
+        "should had booked",
+        "should have book"
+      ],
+      "feedback": "Should have + III forma.",
+      "typed": true,
+      "answers": [
+        "should have booked"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-past-2",
+      "group": "modals-past",
+      "prompt": "Use might have: I am unsure whether she received it. She ___ (receive) the email.",
+      "answer": "might have received",
+      "options": [
+        "might have received",
+        "might has received",
+        "might have receive"
+      ],
+      "feedback": "Might have + III forma.",
+      "typed": true,
+      "answers": [
+        "might have received"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-past-3",
+      "group": "modals-past",
+      "prompt": "The receipt is dated yesterday, so they ___ bought it yesterday. Choose a strong inference.",
+      "answer": "must have",
+      "options": [
+        "must have",
+        "must had",
+        "must to have"
+      ],
+      "feedback": "Must have + III forma oznacza mocny wniosek."
+    },
+    {
+      "id": "g-universalis-modals-past-4",
+      "group": "modals-past",
+      "prompt": "He was abroad all week. He ___ attended the local meeting in person. Choose a negative inference.",
+      "answer": "can't have",
+      "options": [
+        "can't have",
+        "mustn't to have",
+        "can't had"
+      ],
+      "feedback": "Can't have wyklucza przeszłe zdarzenie."
+    },
+    {
+      "id": "g-universalis-modals-past-5",
+      "group": "modals-past",
+      "prompt": "I had the opportunity but did not take it. I ___ applied for the course.",
+      "answer": "could have",
+      "options": [
+        "could have",
+        "could has",
+        "could to have"
+      ],
+      "feedback": "Could have może wyrażać niewykorzystaną możliwość."
+    },
+    {
+      "id": "g-universalis-modals-past-6",
+      "group": "modals-past",
+      "prompt": "Which sentence expresses retrospective criticism?",
+      "answer": "You should have checked the date.",
+      "options": [
+        "You should have checked the date.",
+        "You should check the date tomorrow.",
+        "You might check the date later."
+      ],
+      "feedback": "Should have wskazuje, co należało zrobić wcześniej."
+    },
+    {
+      "id": "g-universalis-used-to-1",
+      "group": "used-to",
+      "prompt": "I no longer live there. I ___ (live) in that flat. Use used to.",
+      "answer": "used to live",
+      "options": [
+        "used to live",
+        "use to live",
+        "used to living"
+      ],
+      "feedback": "Used to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "used to live"
+      ]
+    },
+    {
+      "id": "g-universalis-used-to-2",
+      "group": "used-to",
+      "prompt": "Use the negative: I ___ (not / enjoy) coffee, but now I love it.",
+      "answer": "didn't use to enjoy",
+      "options": [
+        "didn't use to enjoy",
+        "didn't used to enjoy",
+        "didn't use to enjoying"
+      ],
+      "feedback": "Po didn't używamy use to.",
+      "typed": true,
+      "answers": [
+        "didn't use to enjoy",
+        "did not use to enjoy"
+      ]
+    },
+    {
+      "id": "g-universalis-used-to-3",
+      "group": "used-to",
+      "prompt": "___ you use to play tennis as a child?",
+      "answer": "Did",
+      "options": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "feedback": "Pytanie o dawny zwyczaj: Did ... use to?"
+    },
+    {
+      "id": "g-universalis-used-to-4",
+      "group": "used-to",
+      "prompt": "Choose a sentence about a former state.",
+      "answer": "I used to be afraid of dogs.",
+      "options": [
+        "I used to be afraid of dogs.",
+        "I used to visit her yesterday once.",
+        "I am used to be afraid of dogs."
+      ],
+      "feedback": "Used to be opisuje dawny stan."
+    },
+    {
+      "id": "g-universalis-used-to-5",
+      "group": "used-to",
+      "prompt": "We used to ___ paper forms every day.",
+      "answer": "complete",
+      "options": [
+        "complete",
+        "completed",
+        "completing"
+      ],
+      "feedback": "Po used to forma podstawowa."
+    },
+    {
+      "id": "g-universalis-used-to-6",
+      "group": "used-to",
+      "prompt": "Choose the sentence that describes one completed visit.",
+      "answer": "I visited the museum yesterday.",
+      "options": [
+        "I visited the museum yesterday.",
+        "I used to visit the museum once yesterday.",
+        "I am used to visit the museum yesterday."
+      ],
+      "feedback": "Jednorazowe zdarzenie: Past Simple."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-1",
+      "group": "be-get-used-to",
+      "prompt": "I find early mornings normal now. I am used to ___ (get) up early.",
+      "answer": "getting",
+      "options": [
+        "getting",
+        "get",
+        "got"
+      ],
+      "feedback": "To jest tu przyimkiem, po nim -ing.",
+      "typed": true,
+      "answers": [
+        "getting"
+      ]
+    },
+    {
+      "id": "g-universalis-be-get-used-to-2",
+      "group": "be-get-used-to",
+      "prompt": "Use get used to in Present Continuous: I ___ (get used to) the new timetable.",
+      "answer": "am getting used to",
+      "options": [
+        "am getting used to",
+        "am get used to",
+        "get used to be"
+      ],
+      "feedback": "Proces adaptacji w toku.",
+      "typed": true,
+      "answers": [
+        "am getting used to",
+        "'m getting used to"
+      ]
+    },
+    {
+      "id": "g-universalis-be-get-used-to-3",
+      "group": "be-get-used-to",
+      "prompt": "She is used to ___ in small flats.",
+      "answer": "living",
+      "options": [
+        "living",
+        "live",
+        "lived"
+      ],
+      "feedback": "Be used to + -ing."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-4",
+      "group": "be-get-used-to",
+      "prompt": "I ___ work nights, but I no longer do. Choose the former habit.",
+      "answer": "used to",
+      "options": [
+        "used to",
+        "am used to",
+        "get used to"
+      ],
+      "feedback": "Used to + base verb = dawniej."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-5",
+      "group": "be-get-used-to",
+      "prompt": "Which sentence describes an adjustment in progress?",
+      "answer": "I am getting used to the noise.",
+      "options": [
+        "I am getting used to the noise.",
+        "I am used to the noise.",
+        "I used to hear the noise."
+      ],
+      "feedback": "Getting used to pokazuje proces."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-6",
+      "group": "be-get-used-to",
+      "prompt": "After several months, he is used to ___ schedule.",
+      "answer": "the new",
+      "options": [
+        "the new",
+        "work the new",
+        "worked the new"
+      ],
+      "feedback": "Po to może stać rzeczownik."
+    },
+    {
+      "id": "g-universalis-wish-if-only-1",
+      "group": "wish-if-only",
+      "prompt": "I do not have enough free time now. I wish I ___ (have) more.",
+      "answer": "had",
+      "options": [
+        "had",
+        "have",
+        "had had"
+      ],
+      "feedback": "Past Simple po wish opisuje nierealną teraźniejszość.",
+      "typed": true,
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "g-universalis-wish-if-only-2",
+      "group": "wish-if-only",
+      "prompt": "I forgot the deadline yesterday. I wish I ___ (remember) it.",
+      "answer": "had remembered",
+      "options": [
+        "had remembered",
+        "remembered",
+        "have remembered"
+      ],
+      "feedback": "Past Perfect wyraża żal za przeszłością.",
+      "typed": true,
+      "answers": [
+        "had remembered"
+      ]
+    },
+    {
+      "id": "g-universalis-wish-if-only-3",
+      "group": "wish-if-only",
+      "prompt": "The neighbours keep shouting. I wish they ___ stop.",
+      "answer": "would",
+      "options": [
+        "would",
+        "will",
+        "have"
+      ],
+      "feedback": "Wish + would wyraża życzenie zmiany."
+    },
+    {
+      "id": "g-universalis-wish-if-only-4",
+      "group": "wish-if-only",
+      "prompt": "I am not at the seaside now. If only I ___ there.",
+      "answer": "were",
+      "options": [
+        "were",
+        "am",
+        "will be"
+      ],
+      "feedback": "Were w hipotetycznym życzeniu."
+    },
+    {
+      "id": "g-universalis-wish-if-only-5",
+      "group": "wish-if-only",
+      "prompt": "Choose a real hope for tomorrow, not an unreal wish.",
+      "answer": "I hope the weather improves tomorrow.",
+      "options": [
+        "I hope the weather improves tomorrow.",
+        "I wish the weather had improved yesterday.",
+        "If only I lived somewhere warmer."
+      ],
+      "feedback": "Hope dotyczy realnej możliwości."
+    },
+    {
+      "id": "g-universalis-wish-if-only-6",
+      "group": "wish-if-only",
+      "prompt": "Choose the sentence expressing regret about a completed decision.",
+      "answer": "I wish I had kept the receipt.",
+      "options": [
+        "I wish I had kept the receipt.",
+        "I wish I had a receipt now.",
+        "I hope I find the receipt."
+      ],
+      "feedback": "Had kept = żal dotyczący przeszłości."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-1",
+      "group": "gerunds-infinitives",
+      "prompt": "I enjoy ___ (read) novels.",
+      "answer": "reading",
+      "options": [
+        "reading",
+        "to read",
+        "read"
+      ],
+      "feedback": "Enjoy + -ing.",
+      "typed": true,
+      "answers": [
+        "reading"
+      ]
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-2",
+      "group": "gerunds-infinitives",
+      "prompt": "We decided ___ (book) another hotel.",
+      "answer": "to book",
+      "options": [
+        "to book",
+        "booking",
+        "book"
+      ],
+      "feedback": "Decide + to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "to book"
+      ]
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-3",
+      "group": "gerunds-infinitives",
+      "prompt": "She stopped ___ coffee because she could not sleep. She no longer drinks it.",
+      "answer": "drinking",
+      "options": [
+        "drinking",
+        "to drink",
+        "drink"
+      ],
+      "feedback": "Stop doing = przestać wykonywać czynność."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-4",
+      "group": "gerunds-infinitives",
+      "prompt": "We paused our walk in order to have coffee. We stopped ___ coffee.",
+      "answer": "to have",
+      "options": [
+        "to have",
+        "having",
+        "have"
+      ],
+      "feedback": "Stop to do = zatrzymać się w jakimś celu."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-5",
+      "group": "gerunds-infinitives",
+      "prompt": "The teacher suggested ___ the report together.",
+      "answer": "reading",
+      "options": [
+        "reading",
+        "to read",
+        "read"
+      ],
+      "feedback": "Suggest + -ing."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-6",
+      "group": "gerunds-infinitives",
+      "prompt": "Do not forget your key when leaving. Remember ___ it.",
+      "answer": "to take",
+      "options": [
+        "to take",
+        "taking",
+        "take"
+      ],
+      "feedback": "Remember to do = pamiętać o wykonaniu."
+    },
+    {
+      "id": "g-universalis-relative-clauses-1",
+      "group": "relative-clauses",
+      "prompt": "Use whose: The person ___ (possessive relative pronoun) bicycle is outside has left.",
+      "answer": "whose",
+      "options": [
+        "whose",
+        "who",
+        "which"
+      ],
+      "feedback": "Whose wskazuje posiadanie.",
+      "typed": true,
+      "answers": [
+        "whose"
+      ]
+    },
+    {
+      "id": "g-universalis-relative-clauses-2",
+      "group": "relative-clauses",
+      "prompt": "Use where: This is the room ___ (place relative word) we met yesterday.",
+      "answer": "where",
+      "options": [
+        "where",
+        "who",
+        "whose"
+      ],
+      "feedback": "Where określa miejsce spotkania.",
+      "typed": true,
+      "answers": [
+        "where"
+      ]
+    },
+    {
+      "id": "g-universalis-relative-clauses-3",
+      "group": "relative-clauses",
+      "prompt": "My laptop, ___ I bought last year, has stopped working.",
+      "answer": "which",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "feedback": "Po przecinku w zdaniu dopowiadającym nie używamy that."
+    },
+    {
+      "id": "g-universalis-relative-clauses-4",
+      "group": "relative-clauses",
+      "prompt": "The person ___ wrote the report is here.",
+      "answer": "who",
+      "options": [
+        "who",
+        "where",
+        "whose"
+      ],
+      "feedback": "Who odnosi się do osoby będącej podmiotem."
+    },
+    {
+      "id": "g-universalis-relative-clauses-5",
+      "group": "relative-clauses",
+      "prompt": "Which sentence correctly omits the object relative pronoun?",
+      "answer": "The book I bought was expensive.",
+      "options": [
+        "The book I bought was expensive.",
+        "The person called me is here.",
+        "The room is upstairs I met him."
+      ],
+      "feedback": "W the book I bought zaimek that jest dopełnieniem i można go pominąć."
+    },
+    {
+      "id": "g-universalis-relative-clauses-6",
+      "group": "relative-clauses",
+      "prompt": "Which sentence adds extra information about an already identified person?",
+      "answer": "My sister, who lives in Leeds, is visiting.",
+      "options": [
+        "My sister, who lives in Leeds, is visiting.",
+        "The person who lives next door is visiting.",
+        "The person whose car is outside is visiting."
+      ],
+      "feedback": "Przecinki sygnalizują informację dodatkową."
+    },
+    {
+      "id": "g-universalis-articles-1",
+      "group": "articles",
+      "prompt": "Complete with a or an: I waited for ___ hour.",
+      "answer": "an",
+      "options": [
+        "an",
+        "a",
+        "the"
+      ],
+      "feedback": "Hour zaczyna się dźwiękiem samogłoskowym.",
+      "typed": true,
+      "answers": [
+        "an"
+      ]
+    },
+    {
+      "id": "g-universalis-articles-2",
+      "group": "articles",
+      "prompt": "Complete with a or an: She works at ___ university.",
+      "answer": "a",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "feedback": "University zaczyna się dźwiękiem /j/.",
+      "typed": true,
+      "answers": [
+        "a"
+      ]
+    },
+    {
+      "id": "g-universalis-articles-3",
+      "group": "articles",
+      "prompt": "I bought a lamp yesterday. ___ lamp is already broken.",
+      "answer": "The",
+      "options": [
+        "The",
+        "A",
+        "An"
+      ],
+      "feedback": "Mowa o tej samej, zidentyfikowanej lampie."
+    },
+    {
+      "id": "g-universalis-articles-4",
+      "group": "articles",
+      "prompt": "Choose the general statement about books.",
+      "answer": "Books are useful.",
+      "options": [
+        "Books are useful.",
+        "A books are useful.",
+        "An books are useful."
+      ],
+      "feedback": "Ogólna liczba mnoga bez przedimka."
+    },
+    {
+      "id": "g-universalis-articles-5",
+      "group": "articles",
+      "prompt": "Choose the correct expression.",
+      "answer": "some useful advice",
+      "options": [
+        "some useful advice",
+        "an useful advice",
+        "a useful advice"
+      ],
+      "feedback": "Advice jest niepoliczalne."
+    },
+    {
+      "id": "g-universalis-articles-6",
+      "group": "articles",
+      "prompt": "We booked one room yesterday. ___ room we booked has a balcony.",
+      "answer": "The",
+      "options": [
+        "The",
+        "A",
+        "An"
+      ],
+      "feedback": "Zdanie względne identyfikuje konkretny pokój."
+    },
+    {
+      "id": "g-universalis-causative-1",
+      "group": "causative",
+      "prompt": "A technician repaired my phone. I had my phone ___ (repair).",
+      "answer": "repaired",
+      "options": [
+        "repaired",
+        "repair",
+        "repairing"
+      ],
+      "feedback": "Dopełnienie + III forma.",
+      "typed": true,
+      "answers": [
+        "repaired"
+      ]
+    },
+    {
+      "id": "g-universalis-causative-2",
+      "group": "causative",
+      "prompt": "Use Past Simple of have: Yesterday I ___ (have) my hair cut.",
+      "answer": "had",
+      "options": [
+        "had",
+        "have",
+        "has"
+      ],
+      "feedback": "Have zmienia się zgodnie z czasem.",
+      "typed": true,
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "g-universalis-causative-3",
+      "group": "causative",
+      "prompt": "I paid a mechanic to service my car. Choose the equivalent.",
+      "answer": "I had my car serviced.",
+      "options": [
+        "I had my car serviced.",
+        "I serviced my car myself.",
+        "I had serviced my car myself."
+      ],
+      "feedback": "Have + object + III forma opisuje usługę."
+    },
+    {
+      "id": "g-universalis-causative-4",
+      "group": "causative",
+      "prompt": "We will have the windows ___ next week.",
+      "answer": "cleaned",
+      "options": [
+        "cleaned",
+        "clean",
+        "cleaning"
+      ],
+      "feedback": "Po dopełnieniu III forma."
+    },
+    {
+      "id": "g-universalis-causative-5",
+      "group": "causative",
+      "prompt": "Choose the informal equivalent of “I had my laptop repaired”.",
+      "answer": "I got my laptop repaired.",
+      "options": [
+        "I got my laptop repaired.",
+        "I got repaired my laptop.",
+        "I got my laptop repair."
+      ],
+      "feedback": "Get + object + past participle."
+    },
+    {
+      "id": "g-universalis-causative-6",
+      "group": "causative",
+      "prompt": "Which sentence describes an unwanted event rather than an arranged service?",
+      "answer": "He had his wallet stolen on the train.",
+      "options": [
+        "He had his wallet stolen on the train.",
+        "He had his shoes repaired.",
+        "He had his suit cleaned."
+      ],
+      "feedback": "Kontekst wskazuje zdarzenie niechciane."
+    },
+    {
+      "id": "g-universalis-comparisons-1",
+      "group": "comparisons",
+      "prompt": "This ticket costs less. It is ___ (cheap) than the other one.",
+      "answer": "cheaper",
+      "options": [
+        "cheaper",
+        "more cheaper",
+        "cheapest"
+      ],
+      "feedback": "Cheap + -er.",
+      "typed": true,
+      "answers": [
+        "cheaper"
+      ]
+    },
+    {
+      "id": "g-universalis-comparisons-2",
+      "group": "comparisons",
+      "prompt": "Of all three options, this is the ___ (reliable).",
+      "answer": "most reliable",
+      "options": [
+        "most reliable",
+        "more reliable",
+        "reliablest"
+      ],
+      "feedback": "Dłuższy przymiotnik: most reliable.",
+      "typed": true,
+      "answers": [
+        "most reliable"
+      ]
+    },
+    {
+      "id": "g-universalis-comparisons-3",
+      "group": "comparisons",
+      "prompt": "My new phone is ___ than my old one. Use the comparative of good.",
+      "answer": "better",
+      "options": [
+        "better",
+        "gooder",
+        "best"
+      ],
+      "feedback": "Good → better."
+    },
+    {
+      "id": "g-universalis-comparisons-4",
+      "group": "comparisons",
+      "prompt": "The two rooms are equally large. They are ___ each other.",
+      "answer": "as large as",
+      "options": [
+        "as large as",
+        "larger as",
+        "as larger than"
+      ],
+      "feedback": "As + adjective + as."
+    },
+    {
+      "id": "g-universalis-comparisons-5",
+      "group": "comparisons",
+      "prompt": "Which sentence compares exactly two options?",
+      "answer": "The train is faster than the bus.",
+      "options": [
+        "The train is faster than the bus.",
+        "The train is the fastest in the country.",
+        "The train is fast."
+      ],
+      "feedback": "Comparative + than."
+    },
+    {
+      "id": "g-universalis-comparisons-6",
+      "group": "comparisons",
+      "prompt": "Choose the correct superlative of bad.",
+      "answer": "the worst",
+      "options": [
+        "the worst",
+        "the baddest",
+        "the most worse"
+      ],
+      "feedback": "Bad → worse → worst."
+    },
+    {
+      "id": "g-universalis-review-1",
+      "group": "reported-review",
+      "prompt": "Use backshift: “Where are you going?” She asked where I ___.",
+      "answer": "was going",
+      "options": [
+        "was going",
+        "am going",
+        "was I going"
+      ],
+      "feedback": "Pytanie zależne ma szyk oznajmujący."
+    },
+    {
+      "id": "g-universalis-review-2",
+      "group": "reported-review",
+      "prompt": "“Please do not call me tonight.” He asked me ___ him that night.",
+      "answer": "not to call",
+      "options": [
+        "not to call",
+        "to not calling",
+        "not call"
+      ],
+      "feedback": "Ask + osoba + not to."
+    },
+    {
+      "id": "g-universalis-review-3",
+      "group": "reported-review",
+      "prompt": "“I have paid.” She said she ___ paid. Use backshift.",
+      "answer": "had",
+      "options": [
+        "had",
+        "has",
+        "have"
+      ],
+      "feedback": "Present Perfect w cytacie zmienia się tutaj na Past Perfect."
+    },
+    {
+      "id": "g-universalis-review-4",
+      "group": "reported-review",
+      "prompt": "“Are you busy?” He asked ___ I was busy.",
+      "answer": "whether",
+      "options": [
+        "whether",
+        "what",
+        "where"
+      ],
+      "feedback": "Whether wprowadza pytanie zamknięte."
+    },
+    {
+      "id": "g-universalis-review-5",
+      "group": "modals-review",
+      "prompt": "I regret missing the appointment. Use should have: I ___ (attend).",
+      "answer": "should have attended",
+      "options": [
+        "should have attended",
+        "should attend",
+        "should had attended"
+      ],
+      "feedback": "Żal dotyczący przeszłości.",
+      "typed": true,
+      "answers": [
+        "should have attended"
+      ]
+    },
+    {
+      "id": "g-universalis-review-6",
+      "group": "modals-review",
+      "prompt": "Use can't for a strong negative deduction: That ___ (be) my bag; mine is red.",
+      "answer": "can't be",
+      "options": [
+        "can't be",
+        "mustn't to be",
+        "can't being"
+      ],
+      "feedback": "Can't be wyraża wykluczenie.",
+      "typed": true,
+      "answers": [
+        "can't be",
+        "cannot be"
+      ]
+    },
+    {
+      "id": "g-universalis-review-7",
+      "group": "modals-review",
+      "prompt": "The cause is not certain. The figures ___ have been copied incorrectly.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Might have + III forma wyraża możliwość w przeszłości."
+    },
+    {
+      "id": "g-universalis-review-8",
+      "group": "modals-review",
+      "prompt": "Choose a sentence expressing an obligation, not a deduction.",
+      "answer": "You must complete the form.",
+      "options": [
+        "You must complete the form.",
+        "You must be tired.",
+        "You must have forgotten."
+      ],
+      "feedback": "Must complete to obowiązek w kontekście polecenia."
+    },
+    {
+      "id": "g-universalis-review-9",
+      "group": "structures-review",
+      "prompt": "I no longer ride to work. Use used to: I ___ (cycle) every day.",
+      "answer": "used to cycle",
+      "options": [
+        "used to cycle",
+        "am used to cycling",
+        "used to cycling"
+      ],
+      "feedback": "Used to + forma podstawowa opisuje dawny zwyczaj.",
+      "typed": true,
+      "answers": [
+        "used to cycle"
+      ]
+    },
+    {
+      "id": "g-universalis-review-10",
+      "group": "structures-review",
+      "prompt": "My new job is becoming familiar. I am getting used to ___ (work) here.",
+      "answer": "working",
+      "options": [
+        "working",
+        "work",
+        "worked"
+      ],
+      "feedback": "Po przyimku to użyj -ing.",
+      "typed": true,
+      "answers": [
+        "working"
+      ]
+    },
+    {
+      "id": "g-universalis-review-11",
+      "group": "structures-review",
+      "prompt": "I regret buying this coat. I wish I ___ bought it.",
+      "answer": "had not",
+      "options": [
+        "had not",
+        "have not",
+        "did not"
+      ],
+      "feedback": "Past Perfect dla żalu o przeszłość."
+    },
+    {
+      "id": "g-universalis-review-12",
+      "group": "structures-review",
+      "prompt": "We stopped walking because we wanted a snack. We stopped ___ a snack.",
+      "answer": "to buy",
+      "options": [
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "feedback": "Stop to do oznacza zatrzymać się w celu."
+    },
+    {
+      "id": "g-universalis-review-13",
+      "group": "structures-review",
+      "prompt": "My car, ___ is ten years old, still runs well.",
+      "answer": "which",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "feedback": "Non-defining: which, nie that."
+    },
+    {
+      "id": "g-universalis-review-14",
+      "group": "structures-review",
+      "prompt": "Choose the phrase with the correct article.",
+      "answer": "an honest mistake",
+      "options": [
+        "an honest mistake",
+        "a honest mistake",
+        "an university"
+      ],
+      "feedback": "Liczy się dźwięk, nie litera."
+    },
+    {
+      "id": "g-universalis-review-15",
+      "group": "structures-review",
+      "prompt": "A mechanic fixed my bike. I had my bike ___.",
+      "answer": "fixed",
+      "options": [
+        "fixed",
+        "fixing",
+        "fix"
+      ],
+      "feedback": "Have + object + III forma."
+    },
+    {
+      "id": "g-universalis-review-16",
+      "group": "structures-review",
+      "prompt": "This is ___ option of the three. Use the superlative of good.",
+      "answer": "the best",
+      "options": [
+        "the best",
+        "the better",
+        "the goodest"
+      ],
+      "feedback": "Good → better → the best."
+    }
+  ],
+  "worlds": [
+    {
+      "id": "tenses",
+      "title": "World of Tenses",
+      "description": "Tell stories, talk about now and plan ahead.",
+      "topics": [
+        "simple",
+        "continuous",
+        "past-simple",
+        "past-continuous",
+        "present-perfect",
+        "future",
+        "past-perfect",
+        "present-perfect-continuous",
+        "past-perfect-continuous",
+        "future-continuous",
+        "future-perfect",
+        "future-perfect-continuous"
+      ]
+    },
+    {
+      "id": "conditionals",
+      "title": "World of Conditionals",
+      "description": "Rules, promises, warnings and imaginary situations.",
+      "topics": [
+        "zero",
+        "first",
+        "second",
+        "third",
+        "mixed-conditionals"
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "World of Passive Voice",
+      "description": "Reports, complaints and what happened to things.",
+      "topics": [
+        "passive",
+        "passive-tenses",
+        "passive-modals"
+      ]
+    },
+    {
+      "id": "modals",
+      "title": "World of Modals",
+      "description": "Advice, permission, obligations and possibility.",
+      "topics": [
+        "modals-obligation",
+        "modals-possibility",
+        "modals-deduction",
+        "modals-past"
+      ]
+    },
+    {
+      "id": "reported",
+      "title": "World of Reported Speech",
+      "description": "Pass on what someone said.",
+      "topics": [
+        "reported-statements",
+        "reported-questions",
+        "reported-requests"
+      ]
+    },
+    {
+      "id": "structures",
+      "title": "World of Structures",
+      "description": "Build more natural and precise sentences.",
+      "topics": [
+        "used-to",
+        "be-get-used-to",
+        "wish-if-only",
+        "gerunds-infinitives",
+        "relative-clauses",
+        "articles",
+        "causative",
+        "comparisons"
+      ]
+    }
+  ]
+}
