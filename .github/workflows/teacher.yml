@@ -1,0 +1,77 @@
+name: Teacher panel — Publish Prezi
+
+"on":
+  workflow_dispatch:
+    inputs:
+      group:
+        description: Grupa studentów
+        required: true
+        type: choice
+        options:
+          - BW1
+          - BW3
+          - IB1
+          - IB3
+          - NPBHP1
+          - SPBW1
+          - SPBW3
+          - SPIB
+          - BHP
+      semester:
+        description: Semestr (np. 1 lub 2026/27 zimowy)
+        required: true
+        default: '1'
+        type: string
+      lesson_number:
+        description: Numer zajęć (np. 10)
+        required: true
+        type: string
+      title:
+        description: Tytuł prezentacji
+        required: true
+        type: string
+      prezi_url:
+        description: Publiczny link Prezi (https://prezi.com/...)
+        required: true
+        type: string
+
+concurrency:
+  group: ingnition-teacher-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Validate and publish presentation
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Require main branch
+        run: test "$GITHUB_REF" = 'refs/heads/main'
+      - name: Check out INGNITION
+        uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Validate and update the presentation catalogue
+        run: python3 scripts/publish_prezi.py
+      - name: Save updated catalogue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/lessons.json
+          if git diff --cached --quiet; then
+            echo 'The presentation is already up to date.'
+          else
+            git commit -m 'Update student presentation catalogue'
+            git push origin HEAD:main
+          fi
+          echo 'Presentation saved. Deployment follows.' >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    name: Publish updated INGNITION website
+    needs: publish
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

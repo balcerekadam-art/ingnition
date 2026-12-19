@@ -12,6 +12,7 @@ const remote = (url) => {
 };
 let data, quiz;
 const sections = {
+  classroom: ["Presentations", "Prezentacje Prezi według grupy i semestru.", "presentation"],
   grammar: ["World of Grammar", "Wyjaśnienia po polsku, struktury i przykłady z LEXICON.", "book"],
   videos: ["Video library", "Wybrane filmy Rock Your English.", "play"],
   revision: ["Revision", "Sprawdź swoją znajomość gramatyki w krótkich ćwiczeniach.", "quiz"]
@@ -62,18 +63,19 @@ function topicTile(t) {
 function videoTile(v) {
   return '<a class="tile" href="'+h(videoURL(v))+'" target="_blank" rel="noopener noreferrer"><div class="video-icon">'+icon("play")+'</div><span class="tile-label">ROCK YOUR ENGLISH · #'+h(v.episode)+'</span><h3>'+h(v.title)+'</h3><span class="tile-link">Obejrzyj na YouTube ↗</span></a>';
 }
+function hasPresentations() { return data.lessons.lessons.length > 0; }
 function home() {
-  const tiles = Object.entries(sections).map(([id,[title,desc,ico]]) =>
+  const tiles = Object.entries(sections).filter(([id])=>id!=="classroom"||hasPresentations()).map(([id,[title,desc,ico]]) =>
     '<a class="tile" href="#'+id+'">'+icon(ico)+'<h3>'+h(title)+'</h3><p>'+h(desc)+'</p><span class="tile-link">Otwórz →</span></a>').join("");
   const worldTiles = data.grammar.worlds.map(w=>'<a class="tile" href="#grammar?world='+h(w.id)+'"><span class="tile-label">'+w.topics.length+' zagadnień</span><h3>'+h(w.title)+'</h3><p>'+h(w.description)+'</p><span class="tile-link">Przejdź do gramatyki →</span></a>').join("");
-  view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions"><a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a></div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section>'+
-    sectionHead("Explore INGNITION")+'<div class="grid">'+tiles+'</div>'+
+  view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions">'+(hasPresentations()?'<a class="btn primary" href="#classroom">Moje prezentacje →</a><a class="btn" href="#grammar">Zacznij od gramatyki</a>':'<a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a>')+'</div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section>'+
+    sectionHead("Explore INGNITION")+'<div class="grid'+(hasPresentations()?' four':'')+'">'+tiles+'</div>'+
     sectionHead("World of Grammar", data.grammar.topics.length+" zagadnień · "+data.grammar.questions.length+" ćwiczeń","#grammar","Wszystkie zagadnienia")+'<div class="grid">'+worldTiles+'</div>'+
     sectionHead("Rock Your English","Wybrane materiały wideo","#videos","Zobacz bibliotekę")+'<div class="grid">'+data.videos.videos.slice(0,3).map(videoTile).join("")+'</div>';
 }
 function classroom(initialGroup="") {
   const groups = data.lessons.groups;
-  view.innerHTML = pageTitle("Classroom","Wybierz swoją grupę i znajdź materiały z zajęć.","INGNITION")+
+  view.innerHTML = pageTitle("Presentations","Wybierz swoją grupę i znajdź prezentacje z zajęć.","INGNITION")+
     '<div class="controls"><label>Grupa<select id="group-filter"><option value="">Wszystkie grupy</option>'+groups.map(g=>'<option value="'+h(g.id)+'">'+h(g.label)+'</option>').join("")+'</select></label><label>Semestr<select id="semester-filter"><option value="">Wszystkie semestry</option></select></label><label class="grow">Szukaj<input type="search" id="lesson-search" placeholder="Temat lub numer zajęć"></label></div><div id="classroom-results"></div>';
   const group = $("#group-filter"), semester = $("#semester-filter"), search = $("#lesson-search");
   group.value = groups.some(g=>g.id===initialGroup) ? initialGroup : "";
@@ -201,14 +203,15 @@ function route() {
   const raw=location.hash.slice(1)||"home", [path,query=""]=raw.split("?"), [page,...rest]=path.split("/");
   let id="";try{id=decodeURIComponent(rest.join("/"));}catch{}
   const params=new URLSearchParams(query);
-  const active=Object.prototype.hasOwnProperty.call(sections,page)?page:"home";
+  const active=Object.prototype.hasOwnProperty.call(sections,page)&&(page!=="classroom"||hasPresentations())?page:"home";
   navLinks.forEach(a=>a.dataset.nav===active?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   quiz=null;
-  if(page==="grammar") id?topic(id):grammar(params.get("world")||"");
+  if(page==="classroom"&&hasPresentations()) classroom(id);
+  else if(page==="grammar") id?topic(id):grammar(params.get("world")||"");
   else if(page==="videos") videos();
   else if(page==="revision") revision(id||"all");
   else home();
-  document.title=(sections[page]?.[0]||"Home")+" — INGNITION";
+  document.title=(sections[active]?.[0]||"Home")+" — INGNITION";
   scrollTo({top:0,behavior:"instant"});
 }
 async function loadJSON(file) {
@@ -217,6 +220,9 @@ async function loadJSON(file) {
   return response.json();
 }
 Promise.all([loadJSON("data/grammar.json"),loadJSON("data/lessons.json"),loadJSON("data/videos.json")]).then(([grammar,lessons,videos])=>{
-  data={grammar,lessons,videos};route();
+  data={grammar,lessons,videos};
+  const presentationNav=document.querySelector('[data-nav="classroom"]');
+  if(presentationNav) presentationNav.hidden=!hasPresentations();
+  route();
   window.addEventListener("hashchange",route);
 }).catch(error=>{console.error(error);view.innerHTML=notice("Nie udało się załadować materiałów. Spróbuj odświeżyć stronę.");});

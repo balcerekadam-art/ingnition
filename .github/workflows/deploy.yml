@@ -1,0 +1,52 @@
+name: Deploy INGNITION
+
+"on":
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+concurrency:
+  group: ingnition-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Prepare student portal
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepare only student-facing assets
+        run: |
+          mkdir -p _site/data
+          cp index.html style.css app.js icon.svg .nojekyll _site/
+          cp data/grammar.json data/lessons.json data/videos.json _site/data/
+          if [ -d materials ]; then cp -r materials _site/; fi
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy student portal
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
