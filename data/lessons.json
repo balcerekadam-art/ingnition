@@ -1,10 +1,54 @@
 {
   "groups": [
-    {"id":"BW1","label":"BW1"},{"id":"BW3","label":"BW3"},
-    {"id":"IB1","label":"IB1"},{"id":"IB3","label":"IB3"},
-    {"id":"NPBHP1","label":"NPBHP1 / NPBHP26"},
-    {"id":"SPBW1","label":"SPBW1"},{"id":"SPBW3","label":"SPBW3"},
-    {"id":"SPIB","label":"SPIB"},{"id":"BHP","label":"BHP"}
+    {
+      "id": "BW1",
+      "label": "BW1"
+    },
+    {
+      "id": "BW3",
+      "label": "BW3"
+    },
+    {
+      "id": "IB1",
+      "label": "IB1"
+    },
+    {
+      "id": "IB3",
+      "label": "IB3"
+    },
+    {
+      "id": "NPBHP1",
+      "label": "NPBHP1 / NPBHP26"
+    },
+    {
+      "id": "SPBW1",
+      "label": "SPBW1"
+    },
+    {
+      "id": "SPBW3",
+      "label": "SPBW3"
+    },
+    {
+      "id": "SPIB",
+      "label": "SPIB"
+    },
+    {
+      "id": "BHP",
+      "label": "BHP"
+    }
   ],
-  "lessons": []
+  "lessons": [
+    {
+      "group": "BW1",
+      "semester": "1",
+      "number": "1–2",
+      "title": "Safety and Rescue",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/page/iLvSaBKE3bzgae5ivjf3hT/spbw1-one-and-two?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    }
+  ]
 }
