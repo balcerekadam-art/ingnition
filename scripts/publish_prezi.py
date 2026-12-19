@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LESSONS = ROOT / "data" / "lessons.json"
 
 def clean_text(value, field, max_length):
-    value = str(value).strip()
+    value = str(value or "").strip()
     if not value or len(value) > max_length or any(ord(c) < 32 or ord(c) == 127 for c in value):
         raise ValueError(f"{field}: enter a non-empty value of at most {max_length} characters.")
     return value
@@ -36,15 +36,27 @@ def publish(catalogue, inputs):
     group = clean_text(inputs.get("group", ""), "Group", 40)
     valid = {g["id"] for g in catalogue["groups"]}
     if group not in valid:
-        raise ValueError("Unknown group.")
-    semester = clean_text(inputs.get("semester", ""), "Semester", 80)
-    raw_number = clean_text(inputs.get("lesson_number", ""), "Lesson number", 4)
-    if re.fullmatch(r"[0-9]{1,3}", raw_number) is None or int(raw_number) < 1:
-        raise ValueError("Lesson number must be a whole number between 1 and 999.")
-    number = int(raw_number)
-    title = clean_text(inputs.get("title", ""), "Title", 160)
+        raise ValueError("Wybierz grupę studentów z listy.")
+    semester = clean_text(str(inputs.get("semester") or "").strip() or "1", "Semestr", 80)
+    title = clean_text(inputs.get("title", ""), "Tytuł", 160)
     url = clean_prezi(inputs.get("prezi_url", ""))
     lessons = catalogue["lessons"]
+    raw_number = str(inputs.get("lesson_number") or "").strip()
+    if raw_number:
+        if re.fullmatch(r"[0-9]{1,3}", raw_number) is None or int(raw_number) < 1:
+            raise ValueError("Numer zajęć musi być liczbą całkowitą od 1 do 999.")
+        number = int(raw_number)
+    else:
+        same_group = [l for l in lessons if l.get("group") == group and str(l.get("semester")) == semester]
+        # An accidental retry with the same Prezi URL updates the existing item.
+        identical = next((l for l in same_group if any(r.get("url") == url and str(r.get("label", "")).casefold() == "prezi"
+            for r in l.get("resources", [])) and str(l.get("number", "")).isdecimal()), None)
+        if identical is not None:
+            number = int(identical["number"])
+        else:
+            number = max((int(l["number"]) for l in same_group if str(l.get("number", "")).isdecimal()), default=0) + 1
+        if number > 999:
+            raise ValueError("Brak wolnych numerów zajęć w tym semestrze.")
     existing = next((l for l in lessons if l.get("group") == group
         and str(l.get("semester")) == semester and str(l.get("number")) == str(number)), None)
     if existing is None:

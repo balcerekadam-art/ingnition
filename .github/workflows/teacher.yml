@@ -4,10 +4,12 @@ name: Teacher panel — Publish Prezi
   workflow_dispatch:
     inputs:
       group:
-        description: Grupa studentów
-        required: true
+        description: Wybierz grupę studentów
+        required: false
+        default: "Wybierz grupę"
         type: choice
         options:
+          - "Wybierz grupę"
           - BW1
           - BW3
           - IB1
@@ -17,22 +19,22 @@ name: Teacher panel — Publish Prezi
           - SPBW3
           - SPIB
           - BHP
-      semester:
-        description: Semestr (np. 1 lub 2026/27 zimowy)
-        required: true
-        default: '1'
-        type: string
-      lesson_number:
-        description: Numer zajęć (np. 10)
-        required: true
-        type: string
       title:
-        description: Tytuł prezentacji
-        required: true
+        description: Tytuł prezentacji (wymagany)
+        required: false
         type: string
       prezi_url:
-        description: Publiczny link Prezi (https://prezi.com/...)
-        required: true
+        description: Publiczny link Prezi (wymagany)
+        required: false
+        type: string
+      semester:
+        description: Semestr (domyślnie 1)
+        required: false
+        default: "1"
+        type: string
+      lesson_number:
+        description: Numer zajęć (pusty = automatyczny następny)
+        required: false
         type: string
 
 concurrency:
