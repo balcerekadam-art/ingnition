@@ -79,6 +79,12 @@ function presentationCount(n) {
   return n+" "+(n===1?"prezentacja":n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?"prezentacje":"prezentacji");
 }
 function programmeLessons(id) { return data.lessons.lessons.filter(l=>l.group===id); }
+function lessonLabel(l) {
+  const title=String(l.title||"").trim();
+  const number=String(l.number??"").trim();
+  const prefix=number?(/^\d+$/.test(number)?"Lesson ":"Lessons ")+number:"";
+  return title?(prefix?prefix+": "+title:title):(prefix||"Presentation");
+}
 function programmePath(id,semester="") {
   return "#classroom/"+encodeURIComponent(id)+(semester?"/"+encodeURIComponent(semester):"");
 }
@@ -87,7 +93,7 @@ function programmeTile(programme,showPreview=false) {
   const years=lessons.map(l=>l.academic_year||"").sort();
   const newest=years[years.length-1]||"";
   const recent=lessons.filter(l=>(l.academic_year||"")===newest).slice(-2).reverse();
-  const preview=showPreview&&recent.length?'<p>'+recent.map(l=>h("Semestr "+l.semester+" · "+l.title)).join("<br>")+'</p>':"";
+  const preview=showPreview&&recent.length?'<p>'+recent.map(l=>h("Semestr "+l.semester+" · "+lessonLabel(l))).join("<br>")+'</p>':"";
   return '<a class="tile" href="'+h(programmePath(programme.id))+'">'+icon("presentation")+'<span class="tile-label">'+h(programme.id)+'</span><h3>'+h(programme.label)+'</h3><p>'+h(programme.mode||"")+'</p>'+preview+'<span class="tile-link">'+h(presentationCount(lessons.length))+' · Wybierz semestr →</span></a>';
 }
 function homePresentations() {
@@ -149,8 +155,8 @@ function classroom(initialPath="",initialYear="") {
   year.value=years.includes(initialYear)?initialYear:years[0]||"";
   function draw(){
     const term=search.value.toLowerCase().trim();
-    const results=items.filter(l=>(!year.value||l.academic_year===year.value)&&(!term||[l.title,l.number,l.academic_year].join(" ").toLowerCase().includes(term)));
-    const list=results.map(l=>'<article class="lesson-item"><div><span class="tile-label">'+h(l.academic_year||"")+'</span><h3>'+h(l.number ? (/^\d+$/.test(String(l.number)) ? "Lesson " : "Lessons ")+l.number+": " : "")+h(l.title)+'</h3>'+(l.description?'<p>'+h(l.description)+'</p>':'')+'</div><div class="actions">'+(l.resources??[]).map(r=>{const url=remote(r.url)||(String(r.url).startsWith("materials/")&&!String(r.url).includes("..")?r.url:null);return url?'<a class="btn" href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(r.label)+' ↗</a>':""}).join("")+'</div></article>').join("");
+    const results=items.filter(l=>(!year.value||l.academic_year===year.value)&&(!term||[lessonLabel(l),l.number,l.academic_year].join(" ").toLowerCase().includes(term)));
+    const list=results.map(l=>'<article class="lesson-item"><div><span class="tile-label">'+h(l.academic_year||"")+'</span><h3>'+h(lessonLabel(l))+'</h3>'+(l.description?'<p>'+h(l.description)+'</p>':'')+'</div><div class="actions">'+(l.resources??[]).map(r=>{const url=remote(r.url)||(String(r.url).startsWith("materials/")&&!String(r.url).includes("..")?r.url:null);return url?'<a class="btn" href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(r.label)+' ↗</a>':""}).join("")+'</div></article>').join("");
     $("#classroom-results").innerHTML='<p class="search-results">'+h(presentationCount(results.length))+'</p>'+(list?'<div class="lesson-list">'+list+'</div>':notice("Nie znaleziono prezentacji odpowiadających filtrom."));
   }
   year.addEventListener("change",draw);

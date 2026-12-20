@@ -12,6 +12,16 @@
       "mode": "Studia stacjonarne I stopnia"
     },
     {
+      "id": "NPBW",
+      "label": "Bezpieczeństwo Wewnętrzne",
+      "mode": "Studia niestacjonarne I stopnia"
+    },
+    {
+      "id": "NPIB",
+      "label": "Inżynieria Bezpieczeństwa",
+      "mode": "Studia niestacjonarne I stopnia"
+    },
+    {
       "id": "NPBHP",
       "label": "Bezpieczeństwo i Higiena Pracy",
       "mode": "Studia niestacjonarne I stopnia"
@@ -52,6 +62,34 @@
     },
     "BHP": {
       "group": "NPBHP"
+    },
+    "SPIB1": {
+      "group": "SPIB",
+      "semester": "1"
+    },
+    "SPIB3": {
+      "group": "SPIB",
+      "semester": "3"
+    },
+    "NPBW1": {
+      "group": "NPBW",
+      "semester": "1"
+    },
+    "NPBW3": {
+      "group": "NPBW",
+      "semester": "3"
+    },
+    "NPIB1": {
+      "group": "NPIB",
+      "semester": "1"
+    },
+    "NPIB3": {
+      "group": "NPIB",
+      "semester": "3"
+    },
+    "NPBHP5": {
+      "group": "NPBHP",
+      "semester": "5"
     }
   },
   "lessons": [
@@ -67,6 +105,578 @@
         }
       ],
       "academic_year": "2026/2027"
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/BruaGiqdYQMRgVtzf5v3/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 4,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/PKODTxlDuOiT1uNc1B8l/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 5,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/BXXnqsj72V7Y7NWSaVrv/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 6,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/Kf1wZkTxqLotTSABgted/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 7,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/BPaTtoozxI7yYRaVpsId/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 8,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/lcGAmi67meheEx9kNTSY/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 9,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/lbFkNGMw1BZEb4cy1yPD/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 10,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/SVOLcP4FeFOMLIuWzgBn/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/uNt8OJKb0tTZWDASeqey/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/ZSP1kCofL0mRvqqKgfNX/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 4,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/ND6zXQ3f0ggCFHRQd4ja/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 5,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/fL9aPPSiipTfiCrc7Uv1/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 6,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/xMG0GdBddfBuIwl5tXr5/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 7,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/nWt6OMWmcUwc5LX7lHsR/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 1,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/ARlydnnoMtGnW22QefxR/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 2,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/S5fHVCQw3BkDU1fvWWKb/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/wxbUa0ePDGUTBhrtSYpC/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 4,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/Rt94SNnJ1laguwS997KB/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 5,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/h2bbdL78zwEPson60gFs/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 6,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/I8t6GBc06vdnTm5mNB9v/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 7,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/I5ZkXOur0m6m2PW09Hc5/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 8,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/w7dhHQ8KusS7C4eruTx9/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 9,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/yYax9nOYBeC9P9yMesaR/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "SPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 10,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/UzBJm4Z8DjySJSN98Mgt/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/noP43ti8qgvp9EuN2qdq/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "3–4",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/5j1xuFN6sgOOjDFr4Ada/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 5,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/KaotbQB2bszpXELRHwT1/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "6–7",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/kGm6bTpQ6xezKAdZwNYZ/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/Mh2EpR1GJW21N0ZUmcu0/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/oK3gvyE8hokbtIsmoQK4/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": "4–5",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/02MtaxjRFLvEdzOT53bM/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBW",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": "6–7",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/1ZXbAjTUnwy3WB9CaLMY/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/E3BxpvTMxINXmZNAffIT/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/Hai4zzuk2p4rkvllgIJe/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "4–5",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/icLbUQjBaURa53MID5X4/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 6,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/XTBMvNAvossJfjI1Cl9I/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/r3suAR3YzHdX48CNy9cS/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPIB",
+      "semester": "3",
+      "academic_year": "2026/2027",
+      "number": 3,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/yndtAT50lOlJ2Dmo5qlR/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/pNu4d4ZJ1N5PBiRLcDhJ/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "3–4",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/koiHOsK9OKWmSHh6pMkr/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": "5–6",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/uWgPaABCQ0oIPfrsx66A/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "1",
+      "academic_year": "2026/2027",
+      "number": 7,
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/TwfoVZLyjkBzTqJUCYXI/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "5",
+      "academic_year": "2026/2027",
+      "number": "1–2",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/mFketyb0I6Dc0v6FojwI/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
+    },
+    {
+      "group": "NPBHP",
+      "semester": "5",
+      "academic_year": "2026/2027",
+      "number": "3–5",
+      "title": "",
+      "resources": [
+        {
+          "label": "Prezi",
+          "url": "https://prezi.com/view/fHQrhW5Gl8NhdQbG4fIE/?referral_token=I9vwYOlnB3FN"
+        }
+      ]
     }
   ]
 }

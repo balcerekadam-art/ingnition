@@ -4,7 +4,7 @@ name: Teacher panel — Publish Prezi
   workflow_dispatch:
     inputs:
       group:
-        description: Kierunek (SPBW · SPIB · NPBHP)
+        description: Kierunek (SPBW · SPIB · NPBW · NPIB · NPBHP)
         required: false
         default: "Wybierz kierunek"
         type: choice
@@ -12,6 +12,8 @@ name: Teacher panel — Publish Prezi
           - "Wybierz kierunek"
           - SPBW
           - SPIB
+          - NPBW
+          - NPIB
           - NPBHP
       title:
         description: Tytuł prezentacji (wymagany)
