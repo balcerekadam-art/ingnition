@@ -1,45 +1,62 @@
 {
+  "schema_version": 2,
   "groups": [
     {
-      "id": "BW1",
-      "label": "BW1"
-    },
-    {
-      "id": "BW3",
-      "label": "BW3"
-    },
-    {
-      "id": "IB1",
-      "label": "IB1"
-    },
-    {
-      "id": "IB3",
-      "label": "IB3"
-    },
-    {
-      "id": "NPBHP1",
-      "label": "NPBHP1 / NPBHP26"
-    },
-    {
-      "id": "SPBW1",
-      "label": "SPBW1"
-    },
-    {
-      "id": "SPBW3",
-      "label": "SPBW3"
+      "id": "SPBW",
+      "label": "Bezpieczeństwo Wewnętrzne",
+      "mode": "Studia stacjonarne I stopnia"
     },
     {
       "id": "SPIB",
-      "label": "SPIB"
+      "label": "Inżynieria Bezpieczeństwa",
+      "mode": "Studia stacjonarne I stopnia"
     },
     {
-      "id": "BHP",
-      "label": "BHP"
+      "id": "NPBHP",
+      "label": "Bezpieczeństwo i Higiena Pracy",
+      "mode": "Studia niestacjonarne I stopnia"
     }
   ],
+  "aliases": {
+    "BW1": {
+      "group": "SPBW",
+      "semester": "1"
+    },
+    "BW3": {
+      "group": "SPBW",
+      "semester": "3"
+    },
+    "SPBW1": {
+      "group": "SPBW",
+      "semester": "1"
+    },
+    "SPBW3": {
+      "group": "SPBW",
+      "semester": "3"
+    },
+    "IB1": {
+      "group": "SPIB",
+      "semester": "1"
+    },
+    "IB3": {
+      "group": "SPIB",
+      "semester": "3"
+    },
+    "NPBHP1": {
+      "group": "NPBHP",
+      "semester": "1"
+    },
+    "NPBHP26": {
+      "group": "NPBHP",
+      "semester": "1"
+    },
+    "BHP": {
+      "group": "NPBHP"
+    }
+  },
   "lessons": [
     {
-      "group": "BW1",
+      "group": "SPBW",
       "semester": "1",
       "number": "1–2",
       "title": "Safety and Rescue",
@@ -48,7 +65,8 @@
           "label": "Prezi",
           "url": "https://prezi.com/page/iLvSaBKE3bzgae5ivjf3hT/spbw1-one-and-two?referral_token=I9vwYOlnB3FN"
         }
-      ]
+      ],
+      "academic_year": "2026/2027"
     }
   ]
 }

@@ -4,6 +4,8 @@ import json
 import os
 import re
 from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,16 +75,44 @@ def format_lesson_numbers(numbers):
     groups.append(str(start) if start == end else f"{start}–{end}")
     return ", ".join(groups)
 
+def current_academic_year():
+    today = datetime.now(ZoneInfo("Europe/Warsaw"))
+    start = today.year if today.month >= 10 else today.year - 1
+    return f"{start}/{start+1}"
+
+def clean_academic_year(value):
+    raw = str(value or "").strip()
+    if not raw:
+        return current_academic_year()
+    match = re.fullmatch(r"([0-9]{4})\s*[/\-–—]\s*([0-9]{2}|[0-9]{4})", raw)
+    if not match:
+        raise ValueError("Rok akademicki: wpisz np. 2026/2027 lub 2026/27.")
+    start, end = int(match.group(1)), match.group(2)
+    if not (1900 <= start <= 2199) or end not in (str(start+1), str(start+1)[-2:]):
+        raise ValueError("Rok akademicki musi obejmować dwa kolejne lata.")
+    return f"{start}/{start+1}"
+
+def clean_semester(value):
+    raw = str(value or "").strip() or "1"
+    match = re.fullmatch(r"(?:semestr\s*)?(0?[1-9]|1[0-2])", raw, flags=re.IGNORECASE)
+    if not match:
+        raise ValueError("Semestr musi być numerem od 1 do 12. Rok akademicki wpisz osobno.")
+    return str(int(match.group(1)))
+
 def publish(catalogue, inputs):
-    group = clean_text(inputs.get("group", ""), "Group", 40)
+    group = clean_text(inputs.get("group", ""), "Kierunek", 40)
+    alias = catalogue.get("aliases", {}).get(group, {})
+    group = alias.get("group", group)
     valid = {g["id"] for g in catalogue["groups"]}
     if group not in valid:
-        raise ValueError("Wybierz grupę studentów z listy.")
-    semester = clean_text(str(inputs.get("semester") or "").strip() or "1", "Semestr", 80)
+        raise ValueError("Wybierz kierunek studiów z listy.")
+    semester = clean_semester(alias.get("semester") or inputs.get("semester"))
+    academic_year = clean_academic_year(inputs.get("academic_year"))
     title = clean_text(inputs.get("title", ""), "Tytuł", 160)
     url = clean_prezi(inputs.get("prezi_url", ""))
     lessons = catalogue["lessons"]
-    same_group = [l for l in lessons if l.get("group") == group and str(l.get("semester")) == semester]
+    same_group = [l for l in lessons if l.get("group") == group and str(l.get("semester")) == semester
+        and l.get("academic_year") == academic_year]
     raw_number = str(inputs.get("lesson_number") or "").strip()
     if raw_number:
         numbers = parse_lesson_numbers(raw_number)
@@ -101,7 +131,7 @@ def publish(catalogue, inputs):
     number = format_lesson_numbers(numbers)
     existing = next((l for l in same_group if existing_numbers(l) == numbers), None)
     if existing is None:
-        existing = {"group": group, "semester": semester, "number": number, "title": title, "resources": []}
+        existing = {"group": group, "semester": semester, "academic_year": academic_year, "number": number, "title": title, "resources": []}
         lessons.append(existing)
     existing["number"] = number
     existing["title"] = title
@@ -111,8 +141,10 @@ def publish(catalogue, inputs):
     def sort_key(l):
         semester_key = str(l.get("semester", ""))
         numbers = existing_numbers(l)
+        year_key = str(l.get("academic_year", ""))
+        start = int(year_key[:4]) if year_key[:4].isdigit() else 0
         return (group_order.get(l.get("group"), 999), semester_key.casefold().zfill(3),
-            numbers or (9999,), str(l.get("number", "")))
+            -start, numbers or (9999,), str(l.get("number", "")))
     lessons.sort(key=sort_key)
     return catalogue
 

@@ -10,11 +10,11 @@ Only users with write access to this GitHub repository can run its publishing wo
 
 1. In Settings → Pages, set the publishing source to **GitHub Actions** once.
 2. Open **Actions → Teacher panel — Publish Prezi → Run workflow** on the default branch (`main`).
-3. Select a teaching group, enter the presentation title and a public/shareable HTTPS Prezi link. Semester defaults to 1; leave the lesson number empty to assign the next available number automatically. Combined lessons can be entered as e.g. `1 and 2`, `1/2`, `P1/P2` or `1–2`.
+3. Select a programme (SPBW, SPIB or NPBHP), enter the presentation title and a public/shareable HTTPS Prezi link. Semester defaults to 1; the academic year defaults to the current academic year (starting in October). Leave the lesson number empty to assign the next available number automatically. Combined lessons can be entered as e.g. `1 and 2`, `1/2`, `P1/P2` or `1–2`.
 4. Click **Run workflow**. Wait for the publishing and deployment jobs to succeed.
-5. The Presentations section appears on INGNITION automatically once the first presentation is published. Students can select their group and semester.
+5. The Presentations section appears on INGNITION automatically once the first presentation is published. Students choose their programme → semester, then optionally filter by academic year. The most recent year with presentations is selected by default.
 
-Use the same group, semester and lesson number to update an existing Prezi entry. If the lesson number is blank and the same Prezi link is already present in that group and semester, it updates the existing entry rather than duplicating it. Other resources on that lesson are preserved. Only student-ready presentation titles and shareable Prezi links should be entered. A successful deployment does not change the access permissions of a private Prezi; verify its sharing settings yourself.
+Use the same programme, semester, academic year and lesson number to update an existing Prezi entry. If the lesson number is blank and the same Prezi link is already present for that programme, semester and academic year, it updates the existing entry rather than duplicating it. A different academic year creates a separate archived entry. Other resources on that lesson are preserved. Only student-ready presentation titles and shareable Prezi links should be entered. A successful deployment does not change the access permissions of a private Prezi; verify its sharing settings yourself.
 
 For deploying changes without publishing a presentation, use **Actions → Deploy INGNITION → Run workflow**, or push changes to the default branch.
 
@@ -24,7 +24,7 @@ Serve the repository root over HTTP (e.g. `python -m http.server 8000`).
 
 ## Content files
 
-- `data/lessons.json` contains student-facing presentation metadata. The publishing workflow edits only this file.
+- `data/lessons.json` contains student-facing catalogue metadata: programme records, legacy group aliases, and lessons with semester and academic year. The publishing workflow edits only this file.
 - `data/grammar.json` is a verbatim snapshot of LEXICON's `content/grammar.json`; source blob SHA: ede1c7cb23978faf5aaceb3f9c515eb6650ce37f. Update the copy when teaching content changes. It includes explanations and self-study questions, not LEXICON's exam data.
 - `data/videos.json` lists public Rock Your English video links and associated grammar topic IDs. Videos belong to their creators. This site links to them; it does not rehost videos.
 - Do not publish confidential material, exam keys, personal data or third-party course materials without permission. The repository and any Pages site are public.

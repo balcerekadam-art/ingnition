@@ -12,7 +12,7 @@ const remote = (url) => {
 };
 let data, quiz;
 const sections = {
-  classroom: ["Presentations", "Prezentacje Prezi według grupy i semestru.", "presentation"],
+  classroom: ["Presentations", "Prezentacje Prezi według kierunku, semestru i roku akademickiego.", "presentation"],
   grammar: ["World of Grammar", "Wyjaśnienia po polsku, struktury i przykłady z LEXICON.", "book"],
   videos: ["Video library", "Wybrane filmy Rock Your English.", "play"],
   revision: ["Revision", "Sprawdź swoją znajomość gramatyki w krótkich ćwiczeniach.", "quiz"]
@@ -64,16 +64,25 @@ function videoTile(v) {
   return '<a class="tile" href="'+h(videoURL(v))+'" target="_blank" rel="noopener noreferrer"><div class="video-icon">'+icon("play")+'</div><span class="tile-label">ROCK YOUR ENGLISH · #'+h(v.episode)+'</span><h3>'+h(v.title)+'</h3><span class="tile-link">Obejrzyj na YouTube ↗</span></a>';
 }
 function hasPresentations() { return data.lessons.lessons.length > 0; }
+function presentationCount(n) {
+  return n+" "+(n===1?"prezentacja":n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?"prezentacje":"prezentacji");
+}
+function programmeLessons(id) { return data.lessons.lessons.filter(l=>l.group===id); }
+function programmePath(id,semester="") {
+  return "#classroom/"+encodeURIComponent(id)+(semester?"/"+encodeURIComponent(semester):"");
+}
+function programmeTile(programme,showPreview=false) {
+  const lessons=programmeLessons(programme.id);
+  const years=lessons.map(l=>l.academic_year||"").sort();
+  const newest=years[years.length-1]||"";
+  const recent=lessons.filter(l=>(l.academic_year||"")===newest).slice(-2).reverse();
+  const preview=showPreview&&recent.length?'<p>'+recent.map(l=>h("Semestr "+l.semester+" · "+l.title)).join("<br>")+'</p>':"";
+  return '<a class="tile" href="'+h(programmePath(programme.id))+'">'+icon("presentation")+'<span class="tile-label">'+h(programme.id)+'</span><h3>'+h(programme.label)+'</h3><p>'+h(programme.mode||"")+'</p>'+preview+'<span class="tile-link">'+h(presentationCount(lessons.length))+' · Wybierz semestr →</span></a>';
+}
 function homePresentations() {
   if(!hasPresentations()) return "";
-  const groups=data.lessons.groups.map(g=>({group:g,lessons:data.lessons.lessons.filter(l=>l.group===g.id)})).filter(item=>item.lessons.length);
-  const groupTiles=groups.map(({group,lessons})=>{
-    const n=lessons.length;
-    const count=n+" "+(n===1?"prezentacja":n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?"prezentacje":"prezentacji");
-    const preview=lessons.slice(-2).reverse().map(l=>h((l.number?"Zajęcia "+l.number+": ":"")+l.title)).join("<br>");
-    return '<a class="tile" href="#classroom/'+encodeURIComponent(group.id)+'">'+icon("presentation")+'<span class="tile-label">'+h(count)+'</span><h3>'+h(group.label)+'</h3><p>'+preview+'</p><span class="tile-link">Prezentacje grupy →</span></a>';
-  }).join("");
-  return sectionHead("Presentations","Wybierz swoją grupę","#classroom","Wszystkie prezentacje")+'<div class="grid">'+groupTiles+'</div>';
+  const available=data.lessons.groups.filter(g=>programmeLessons(g.id).length);
+  return sectionHead("Presentations","Wybierz kierunek studiów","#classroom","Wszystkie kierunki")+'<div class="grid">'+available.map(g=>programmeTile(g,true)).join("")+'</div>';
 }
 function home() {
   const tiles = Object.entries(sections).filter(([id])=>id!=="classroom"||hasPresentations()).map(([id,[title,desc,ico]]) =>
@@ -85,32 +94,48 @@ function home() {
     sectionHead("World of Grammar", data.grammar.topics.length+" zagadnień · "+data.grammar.questions.length+" ćwiczeń","#grammar","Wszystkie zagadnienia")+'<div class="grid">'+worldTiles+'</div>'+
     sectionHead("Rock Your English","Wybrane materiały wideo","#videos","Zobacz bibliotekę")+'<div class="grid">'+data.videos.videos.slice(0,3).map(videoTile).join("")+'</div>';
 }
-function classroom(initialGroup="") {
-  const groups = data.lessons.groups;
-  view.innerHTML = pageTitle("Presentations","Wybierz swoją grupę i znajdź prezentacje z zajęć.","INGNITION")+
-    '<div class="controls"><label>Grupa<select id="group-filter"><option value="">Wszystkie grupy</option>'+groups.map(g=>'<option value="'+h(g.id)+'">'+h(g.label)+'</option>').join("")+'</select></label><label>Semestr<select id="semester-filter"><option value="">Wszystkie semestry</option></select></label><label class="grow">Szukaj<input type="search" id="lesson-search" placeholder="Temat lub numer zajęć"></label></div><div id="classroom-results"></div>';
-  const group = $("#group-filter"), semester = $("#semester-filter"), search = $("#lesson-search");
-  group.value = groups.some(g=>g.id===initialGroup) ? initialGroup : "";
-  function syncSemesters() {
-    const previous=semester.value;
-    const values=[...new Set(data.lessons.lessons.filter(l=>!group.value||l.group===group.value).map(l=>String(l.semester ?? "")).filter(Boolean))].sort();
-    semester.innerHTML='<option value="">Wszystkie semestry</option>'+values.map(v=>'<option value="'+h(v)+'">'+h(v)+'</option>').join("");
-    if(values.includes(previous)) semester.value=previous;
+function classroom(initialPath="",initialYear="") {
+  const programmes=data.lessons.groups;
+  const [rawCode,rawSemester]=initialPath.split("/");
+  const alias=data.lessons.aliases?.[rawCode];
+  const code=alias?.group||rawCode;
+  const programme=programmes.find(g=>g.id===code);
+  const semester=rawSemester||alias?.semester||"";
+  if(!programme){
+    view.innerHTML=pageTitle("Presentations","Wybierz swój kierunek studiów.","INGNITION")+
+      '<div class="grid">'+programmes.map(g=>programmeTile(g)).join("")+'</div>';
+    return;
   }
-  function draw() {
-    const term=search.value.toLowerCase().trim();
-    const results=data.lessons.lessons.filter(l=>(!group.value||l.group===group.value)&&(!semester.value||String(l.semester)===semester.value)&&(!term||[l.title,l.number,l.group,l.semester].join(" ").toLowerCase().includes(term)));
-    const groupTiles = groups.filter(g=>!group.value||g.id===group.value).map(g=>{
-      const count=data.lessons.lessons.filter(l=>l.group===g.id).length;
-      return '<a class="tile" href="#classroom/'+encodeURIComponent(g.id)+'"><span class="group-chip">'+h(g.label)+'</span><p>'+count+' opublikowanych zajęć</p><span class="tile-link">Materiały →</span></a>';
+  const lessons=programmeLessons(programme.id);
+  const semesters=[...new Set(lessons.map(l=>String(l.semester)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pl",{numeric:true}));
+  const root='<a href="#classroom">Presentations</a>';
+  const trail='<div class="breadcrumb">'+root+'<span> / </span>';
+  if(!semester||!semesters.includes(semester)){
+    const cards=semesters.map(s=>{
+      const n=lessons.filter(l=>String(l.semester)===s).length;
+      return '<a class="tile" href="'+h(programmePath(programme.id,s))+'">'+icon("presentation")+'<h3>Semestr '+h(s)+'</h3><p>'+h(presentationCount(n))+'</p><span class="tile-link">Zobacz prezentacje →</span></a>';
     }).join("");
-    const list=results.map(l=>'<article class="lesson-item"><div><span class="tile-label">'+h(l.group)+' · Semestr '+h(l.semester)+'</span><h3>'+h(l.number ? (/^\d+$/.test(String(l.number)) ? "Lesson " : "Lessons ")+l.number+": " : "")+h(l.title)+'</h3>'+(l.description?'<p>'+h(l.description)+'</p>':'')+'</div><div class="actions">'+(l.resources ?? []).map(r=>{const url=remote(r.url) || (String(r.url).startsWith("materials/") && !String(r.url).includes("..") ? r.url : null);return url?'<a class="btn" href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(r.label)+' ↗</a>':""}).join("")+'</div></article>').join("");
-    $("#classroom-results").innerHTML=(!group.value&&!term?'<div class="grid">'+groupTiles+'</div>':'')+sectionHead(group.value ? "Materiały: "+groups.find(g=>g.id===group.value).label : "Lekcje")+(list?'<div class="lesson-list">'+list+'</div>':notice(term||semester.value?"Nie znaleziono materiałów odpowiadających filtrom.":"Materiały dla tej grupy nie zostały jeszcze opublikowane."));
+    view.innerHTML=trail+'<span>'+h(programme.id)+'</span></div>'+
+      pageTitle(programme.label,programme.mode,programme.id)+sectionHead("Semestry")+
+      (cards?'<div class="grid">'+cards+'</div>':notice("Prezentacje dla tego kierunku nie zostały jeszcze opublikowane."));
+    return;
   }
-  group.addEventListener("change",()=>{syncSemesters();draw()});
-  semester.addEventListener("change",draw);
+  const items=lessons.filter(l=>String(l.semester)===semester);
+  const years=[...new Set(items.map(l=>l.academic_year||"").filter(Boolean))].sort().reverse();
+  view.innerHTML=trail+'<a href="'+h(programmePath(programme.id))+'">'+h(programme.id)+'</a><span> / </span><span>Semestr '+h(semester)+'</span></div>'+
+    pageTitle("Semestr "+semester,programme.label+" · "+programme.mode,programme.id)+
+    '<div class="controls"><label>Rok akademicki<select id="academic-year-filter">'+years.map(y=>'<option value="'+h(y)+'">'+h(y)+'</option>').join("")+'<option value="">Wszystkie lata</option></select></label><label class="grow">Szukaj<input type="search" id="lesson-search" placeholder="Temat lub numer zajęć"></label></div><div id="classroom-results"></div>';
+  const year=$("#academic-year-filter"),search=$("#lesson-search");
+  year.value=years.includes(initialYear)?initialYear:years[0]||"";
+  function draw(){
+    const term=search.value.toLowerCase().trim();
+    const results=items.filter(l=>(!year.value||l.academic_year===year.value)&&(!term||[l.title,l.number,l.academic_year].join(" ").toLowerCase().includes(term)));
+    const list=results.map(l=>'<article class="lesson-item"><div><span class="tile-label">'+h(l.academic_year||"")+'</span><h3>'+h(l.number ? (/^\d+$/.test(String(l.number)) ? "Lesson " : "Lessons ")+l.number+": " : "")+h(l.title)+'</h3>'+(l.description?'<p>'+h(l.description)+'</p>':'')+'</div><div class="actions">'+(l.resources??[]).map(r=>{const url=remote(r.url)||(String(r.url).startsWith("materials/")&&!String(r.url).includes("..")?r.url:null);return url?'<a class="btn" href="'+h(url)+'" target="_blank" rel="noopener noreferrer">'+h(r.label)+' ↗</a>':""}).join("")+'</div></article>').join("");
+    $("#classroom-results").innerHTML='<p class="search-results">'+h(presentationCount(results.length))+'</p>'+(list?'<div class="lesson-list">'+list+'</div>':notice("Nie znaleziono prezentacji odpowiadających filtrom."));
+  }
+  year.addEventListener("change",draw);
   search.addEventListener("input",draw);
-  syncSemesters();draw();
+  draw();
 }
 function grammar(initialWorld="") {
   const worlds=data.grammar.worlds;
@@ -218,7 +243,7 @@ function route() {
   const active=Object.prototype.hasOwnProperty.call(sections,page)&&(page!=="classroom"||hasPresentations())?page:"home";
   navLinks.forEach(a=>a.dataset.nav===active?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   quiz=null;
-  if(page==="classroom"&&hasPresentations()) classroom(id);
+  if(page==="classroom"&&hasPresentations()) classroom(id,params.get("year")||"");
   else if(page==="grammar") id?topic(id):grammar(params.get("world")||"");
   else if(page==="videos") videos();
   else if(page==="revision") revision(id||"all");
@@ -227,7 +252,7 @@ function route() {
   scrollTo({top:0,behavior:"instant"});
 }
 async function loadJSON(file) {
-  const response=await fetch(file);
+  const response=await fetch(file,file==="data/lessons.json"?{cache:"no-cache"}:{});
   if(!response.ok)throw Error(file+" ("+response.status+")");
   return response.json();
 }

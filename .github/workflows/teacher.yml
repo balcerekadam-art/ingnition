@@ -4,21 +4,15 @@ name: Teacher panel — Publish Prezi
   workflow_dispatch:
     inputs:
       group:
-        description: Wybierz grupę studentów
+        description: Kierunek (SPBW · SPIB · NPBHP)
         required: false
-        default: "Wybierz grupę"
+        default: "Wybierz kierunek"
         type: choice
         options:
-          - "Wybierz grupę"
-          - BW1
-          - BW3
-          - IB1
-          - IB3
-          - NPBHP1
-          - SPBW1
-          - SPBW3
+          - "Wybierz kierunek"
+          - SPBW
           - SPIB
-          - BHP
+          - NPBHP
       title:
         description: Tytuł prezentacji (wymagany)
         required: false
@@ -28,9 +22,13 @@ name: Teacher panel — Publish Prezi
         required: false
         type: string
       semester:
-        description: Semestr (domyślnie 1)
+        description: Numer semestru (domyślnie 1)
         required: false
         default: "1"
+        type: string
+      academic_year:
+        description: Rok akademicki (np. 2026/27; pusty = bieżący)
+        required: false
         type: string
       lesson_number:
         description: Numer zajęć (np. 1, P10, 1 and 2; pusty = następny)
