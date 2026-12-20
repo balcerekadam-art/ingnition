@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp index.html style.css app.js icon.svg .nojekyll _site/
-          cp data/grammar.json data/lessons.json data/videos.json data/writing.json _site/data/
+          cp data/grammar.json data/lessons.json data/videos.json data/writing.json data/speaking.json _site/data/
           if [ -d materials ]; then cp -r materials _site/; fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

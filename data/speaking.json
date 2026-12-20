@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "intro": {
+    "title": "Take the stage. Don't read the script.",
+    "motto": "Nie musisz grać jak Slash. Wystarczy, że dobrze zagrasz prosty riff.",
+    "text": "Wystąpienie po angielsku nie jest testem z najtrudniejszych słówek. Twoim zadaniem jest przekazać myśl tak, żeby publiczność ją zrozumiała. Nawet przy angielskim na poziomie A2–B1 możesz brzmieć profesjonalnie: wybierz krótkie zdania, jasną strukturę, konkretne przykłady i naturalne pauzy. Nie udawaj, że wiesz wszystko. Wiesz, o czym mówisz – i to jest Twój punkt wyjścia."
+  },
+  "structure": [
+    {
+      "title": "Opening",
+      "pl": "Otwarcie",
+      "time": "ok. 15% czasu",
+      "tip": "Przywitaj odbiorców, nazwij temat i powiedz, dlaczego jest ważny. Nie zaczynaj od przeprosin za swój angielski.",
+      "example": "Good morning. Today, I'd like to talk about clear communication during team training. It matters because misunderstandings can waste time."
+    },
+    {
+      "title": "Roadmap",
+      "pl": "Mapa wypowiedzi",
+      "time": "jedno zdanie",
+      "tip": "Zapowiedz dwa lub trzy główne punkty. To Twoja setlista – dzięki niej publiczność wie, dokąd zmierzasz.",
+      "example": "I'll focus on two things: giving clear instructions and checking understanding."
+    },
+    {
+      "title": "Main body",
+      "pl": "Rozwinięcie",
+      "time": "ok. 70% czasu",
+      "tip": "Każdy punkt rozwiń w 2–4 krótkich zdaniach. Powiedz co, dlaczego i podaj przykład. Użyj prostych przejść zamiast nagłego przeskakiwania między tematami.",
+      "example": "First, keep instructions short. Long sentences can be hard to follow. For example, give one task at a time. Now, let's move on to checking understanding."
+    },
+    {
+      "title": "Closing",
+      "pl": "Podsumowanie",
+      "time": "ok. 15% czasu",
+      "tip": "Przypomnij najważniejszą myśl; nie wprowadzaj nowego zagadnienia. Zakończ wyraźnie.",
+      "example": "To sum up, clear communication is about simple language and checking understanding. Thank you for listening."
+    },
+    {
+      "title": "Questions",
+      "pl": "Pytania od słuchaczy",
+      "time": "jeśli przewidziano",
+      "tip": "Słuchaj do końca, upewnij się, że rozumiesz pytanie, a potem odpowiedz jednym zdaniem i dodaj uzasadnienie. Gdy nie wiesz – powiedz to uczciwie.",
+      "example": "That's a good question. Let me check that I've understood it correctly."
+    }
+  ],
+  "point": {
+    "title": "One point, one riff",
+    "intro": "Gdy nie wiesz, jak rozwinąć myśl, skorzystaj z czterech elementów PREL (Point – Reason – Example – Link). Nie musisz budować długiego zdania z trzema podrzędnymi. Cztery krótkie zdania wystarczą.",
+    "steps": [
+      [
+        "Point",
+        "Co chcesz powiedzieć?",
+        "Clear communication is important."
+      ],
+      [
+        "Reason",
+        "Dlaczego?",
+        "It helps people understand their tasks."
+      ],
+      [
+        "Example",
+        "Jaki konkretny przykład ilustruje myśl?",
+        "For example, short instructions can make group work easier."
+      ],
+      [
+        "Link",
+        "Wróć do wniosku albo przejdź dalej.",
+        "That is why simple language is useful."
+      ]
+    ]
+  },
+  "rhetoric": [
+    {
+      "title": "Signposting",
+      "pl": "Daj publiczności znaki drogowe",
+      "tip": "First, next, finally, to sum up. Słuchacze nie widzą Twojego planu w głowie. Sygnalizuj każdą zmianę punktu, ale nie zaczynaj każdego zdania od spójnika.",
+      "example": "First, let's look at the main problem. Now, let's move on to the solution."
+    },
+    {
+      "title": "The rule of three",
+      "pl": "Trzy elementy łatwo śledzić",
+      "tip": "Gdy pasuje do treści, pogrupuj informacje w trzy elementy. Dwa też są w porządku, jeżeli masz tylko dwa ważne punkty. Nie dodawaj sztucznego trzeciego.",
+      "example": "The project has three aims: clarity, teamwork and feedback."
+    },
+    {
+      "title": "Rhetorical question",
+      "pl": "Pytanie, które uruchamia myślenie",
+      "tip": "Zadaj jedno krótkie pytanie, zrób pauzę i sam na nie odpowiedz. Nie musisz wymuszać reakcji publiczności.",
+      "example": "What makes a good team? In my view, it starts with communication."
+    },
+    {
+      "title": "Concrete example",
+      "pl": "Przykład zamiast ogólnika",
+      "tip": "Po ważnym stwierdzeniu podaj sytuację, którą łatwo sobie wyobrazić. Jeśli przykład jest fikcyjny, zaznacz to.",
+      "example": "Imagine a team receiving three different tasks at the same time. Clear instructions can help."
+    },
+    {
+      "title": "Contrast",
+      "pl": "Pokaż różnicę",
+      "tip": "Zestaw dwie rzeczy, żeby uwypuklić sens. Unikaj fałszywych opozycji i niepotrzebnych uogólnień.",
+      "example": "The goal is not to sound complicated. The goal is to be understood."
+    },
+    {
+      "title": "Repetition with purpose",
+      "pl": "Powtórz kluczową myśl",
+      "tip": "Tak jak refren wraca do głównego motywu, wróć do najważniejszego zdania w zakończeniu. Nie powtarzaj całej prezentacji.",
+      "example": "Clear instructions. Clear answers. Clear communication."
+    }
+  ],
+  "tricks": [
+    [
+      "Krótkie zdania",
+      "Jedna myśl = jedno zdanie. Jeśli zaczynasz się gubić, zakończ zdanie i rozpocznij następne."
+    ],
+    [
+      "Pauza jest Twoim sprzymierzeńcem",
+      "Kiedy zapomnisz słowa, zatrzymaj się na chwilę. Nie próbuj zagadać ciszy. Pauza po ważnym zdaniu daje odbiorcom czas na przetworzenie informacji."
+    ],
+    [
+      "Patrz na ludzi lub w ich kierunku",
+      "Spoglądaj na różne części sali w sposób, który jest dla Ciebie komfortowy. Nie musisz utrzymywać stałego kontaktu wzrokowego. Nie prezentuj do ekranu za plecami. Stań lub usiądź stabilnie, trzymaj notatki tak, by nie zasłaniały twarzy. Naturalny gest może pomóc podkreślić ważny punkt; nie musisz gestykulować na siłę."
+    ],
+    [
+      "Słowa kluczowe zamiast zdań",
+      "Na kartce zapisz 3–5 haseł na punkt (np. teamwork – short instructions – example). Spójrz na hasło, podnieś wzrok i wypowiedz myśl własnymi słowami."
+    ],
+    [
+      "Wolniej, nie sztucznie",
+      "Mów w swoim tempie, z krótką pauzą między myślami. Gdy czujesz pośpiech, wróć do następnego hasła. Nie musisz imitować akcentu native speakera."
+    ],
+    [
+      "Slajd to tło, nie teleprompter",
+      "Pokaż ilustrację, kluczowe słowa albo wykres. Najpierw wskaż, na co patrzeć, a potem powiedz, co z tego wynika."
+    ],
+    [
+      "Przygotuj początek i koniec",
+      "Pierwsze i ostatnie jedno–dwa zdania możesz przećwiczyć dokładniej. Środek opieraj na hasłach, żeby nie załamać się po pominięciu jednego słowa."
+    ],
+    [
+      "Gdy brakuje słowa, opisz je inaczej",
+      "Nie pamiętasz terminu? Użyj prostego opisu, zapytaj o słowo lub przejdź do przykładu. Nie wymyślaj technicznego terminu, którego znaczenia nie znasz."
+    ],
+    [
+      "Zachowaj uczciwość",
+      "Nie znasz odpowiedzi? Powiedz, co wiesz, czego nie wiesz i co możesz sprawdzić. Profesjonalizm to rzetelność, nie wszechwiedza."
+    ],
+    [
+      "Zakończ bez pośpiechu",
+      "Powiedz główny wniosek, podziękuj, zrób pauzę. Nie kończ słowami „that's all, I guess” ani nie schodź ze sceny podczas ostatniego zdania."
+    ]
+  ],
+  "upgrades": [
+    [
+      "It is my intention to elaborate upon the subject of communication.",
+      "Today, I'll talk about communication.",
+      "Krótko i naturalnie: prosty angielski nadal może być formalny."
+    ],
+    [
+      "There are numerous factors that contribute to difficulties in this area.",
+      "There are three main problems.",
+      "Jeśli rzeczywiście są trzy, nazwij je po kolei."
+    ],
+    [
+      "The thing is very good.",
+      "This approach is useful because it saves time.",
+      "Użyj konkretnego rzeczownika i powodu – o ile możesz go uzasadnić."
+    ],
+    [
+      "I don't know how to say it, uh, what I mean is…",
+      "Let me put it another way.",
+      "Nie przepraszaj za każde zawahanie. Przeformułuj myśl."
+    ],
+    [
+      "As you can see, everything is getting better.",
+      "The figure rose from 40% to 70%.",
+      "Nazwij konkretną zmianę. Nie uogólniaj ponad dane."
+    ],
+    [
+      "I have no idea.",
+      "I don't have that information at the moment.",
+      "Jeśli to możliwe, dodaj: I'll check and get back to you. Nie obiecuj, jeśli nie możesz tego zrobić."
+    ]
+  ],
+  "phrases": [
+    {
+      "title": "Opening & roadmap",
+      "rows": [
+        [
+          "Good morning, everyone.",
+          "Dzień dobry wszystkim."
+        ],
+        [
+          "Today, I'd like to talk about…",
+          "Dzisiaj chciałbym/chciałabym opowiedzieć o…"
+        ],
+        [
+          "The aim of this presentation is to…",
+          "Celem tej prezentacji jest…"
+        ],
+        [
+          "I'll focus on two main points.",
+          "Skupię się na dwóch głównych punktach."
+        ]
+      ]
+    },
+    {
+      "title": "Structure & examples",
+      "rows": [
+        [
+          "First, let's look at…",
+          "Najpierw przyjrzyjmy się…"
+        ],
+        [
+          "Now, let's move on to…",
+          "Teraz przejdźmy do…"
+        ],
+        [
+          "The main point is that…",
+          "Najważniejsze jest to, że…"
+        ],
+        [
+          "This matters because…",
+          "To ważne, ponieważ…"
+        ],
+        [
+          "For example,…",
+          "Na przykład…"
+        ],
+        [
+          "In other words,…",
+          "Innymi słowy…"
+        ]
+      ]
+    },
+    {
+      "title": "Slides & data",
+      "rows": [
+        [
+          "This slide shows…",
+          "Ten slajd przedstawia…"
+        ],
+        [
+          "Please look at the chart.",
+          "Proszę spojrzeć na wykres."
+        ],
+        [
+          "The figure rose from… to…",
+          "Wartość wzrosła z… do…"
+        ],
+        [
+          "What we can see here is…",
+          "Widzimy tutaj, że…"
+        ],
+        [
+          "The key takeaway is…",
+          "Najważniejszy wniosek to…"
+        ]
+      ]
+    },
+    {
+      "title": "Rescue phrases",
+      "rows": [
+        [
+          "Let me think for a moment.",
+          "Proszę dać mi chwilę na zastanowienie."
+        ],
+        [
+          "Let me put it another way.",
+          "Ujmę to inaczej."
+        ],
+        [
+          "What I mean is…",
+          "Mam na myśli…"
+        ],
+        [
+          "Let me go back to my main point.",
+          "Wrócę do głównej myśli."
+        ],
+        [
+          "Could you repeat the question, please?",
+          "Czy można powtórzyć pytanie?"
+        ],
+        [
+          "Do you mean…?",
+          "Czy chodzi o…?"
+        ],
+        [
+          "I don't have the exact figure.",
+          "Nie znam dokładnej wartości."
+        ],
+        [
+          "I would need to check that.",
+          "Musiałbym/musiałabym to sprawdzić."
+        ]
+      ]
+    },
+    {
+      "title": "Closing & Q&A",
+      "rows": [
+        [
+          "To sum up,…",
+          "Podsumowując…"
+        ],
+        [
+          "The most important message is…",
+          "Najważniejsza informacja to…"
+        ],
+        [
+          "Thank you for listening.",
+          "Dziękuję za uwagę."
+        ],
+        [
+          "Are there any questions?",
+          "Czy są jakieś pytania?"
+        ],
+        [
+          "That's a good question.",
+          "To dobre pytanie."
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "title": "Clear communication in team training",
+    "subtitle": "Przykład ok. 1 minuty, w spokojnym tempie. Fikcyjna sytuacja szkoleniowa.",
+    "segments": [
+      [
+        "Opening",
+        "Good morning, everyone. Today, I'd like to talk about clear communication in team training. I'll focus on two things: short instructions and checking understanding."
+      ],
+      [
+        "Point 1",
+        "First, keep instructions short. Long sentences can be difficult to follow. For example, give one task at a time during a group exercise."
+      ],
+      [
+        "Point 2",
+        "Now, let's move on to checking understanding. We can ask team members to explain the task in their own words. This helps identify misunderstandings."
+      ],
+      [
+        "Closing",
+        "To sum up, clear communication does not require complicated English. It requires clear ideas and a simple structure. Thank you for listening. Are there any questions?"
+      ]
+    ],
+    "cues": [
+      [
+        "Opening",
+        "communication · training · two points"
+      ],
+      [
+        "Point 1",
+        "short instructions · one task · example"
+      ],
+      [
+        "Point 2",
+        "checking understanding · own words"
+      ],
+      [
+        "Closing",
+        "clear ideas · simple structure · questions"
+      ]
+    ]
+  },
+  "tasks": [
+    {
+      "title": "60-second challenge",
+      "prompt": "Opowiedz w 60 sekund o tym, dlaczego dobra komunikacja w zespole jest ważna. Przywitaj słuchaczy, podaj jeden argument z przykładem i zakończ jasnym wnioskiem. Bez skryptu."
+    },
+    {
+      "title": "The chart in three sentences",
+      "prompt": "W fikcyjnym projekcie odsetek terminowo oddanych prac wzrósł z 40% do 70%. Powiedz: co przedstawiają dane, jaka jest zmiana i czego nie wiesz na podstawie tych danych. Nie wymyślaj przyczyny."
+    },
+    {
+      "title": "Professional Q&A",
+      "prompt": "Kolega zadaje pytanie: „What is the exact cost of the new training programme?” Nie masz danych. Poproś o doprecyzowanie, jeśli trzeba, i uczciwie powiedz, czego nie możesz potwierdzić."
+    }
+  ],
+  "checklist": [
+    "Potrafię powiedzieć, jaki jest temat i cel w 1–2 zdaniach.",
+    "Mam maksymalnie trzy główne punkty.",
+    "Każdy punkt ma powód lub przykład.",
+    "Umiem przejść do następnego punktu bez czytania.",
+    "Korzystam z haseł, a nie pełnych zdań.",
+    "Mam jedno jasne zdanie końcowe i frazę ratunkową na pytania."
+  ]
+}

@@ -15,6 +15,7 @@ const sections = {
   classroom: ["Presentations", "Prezentacje Prezi według kierunku, semestru i roku akademickiego.", "presentation"],
   grammar: ["World of Grammar", "Wyjaśnienia po polsku, struktury i przykłady z LEXICON.", "book"],
   writing: ["Writing Lab", "Struktury tekstów, modele, słownictwo i ćwiczenia pisemne.", "writing"],
+  speaking: ["Speaking Lab", "Wystąpienia publiczne, retoryka i ćwiczenia bez czytania skryptu.", "speaking"],
   videos: ["Video library", "Wybrane filmy Rock Your English.", "play"],
   revision: ["Revision", "Sprawdź swoją znajomość gramatyki w krótkich ćwiczeniach.", "quiz"]
 };
@@ -22,6 +23,7 @@ const paths = {
   presentation: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8M7 9h10M7 12h7"/>',
   book: '<path d="M12 7c-2.5-2-5.8-2.7-9-1.6v14c3.2-1.1 6.5-.4 9 1.6 2.5-2 5.8-2.7 9-1.6v-14c-3.2-1.1-6.5-.4-9 1.6ZM12 7v14"/>',
   writing: '<path d="M12 19H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M7 8h6M7 12h4M7 16h3M14 19l1-4 5-5 3 3-5 5-4 1Z"/>',
+  speaking: '<rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/>',
   play: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
   quiz: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 10 2 2 5-5M8 16h8"/>'
 };
@@ -240,6 +242,83 @@ function writingTopic(id) {
   $("#writing-quiz-reset").addEventListener("click",()=>{answers.fill(null);choices.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong");});t.quiz.forEach((q,i)=>$("#writing-feedback-"+i).textContent="");score();choices[0]?.focus();});
 }
 
+
+let speakingTimerCleanup=null;
+function speakingLab(part="") {
+  const s=data.speaking;
+  if(!s){view.innerHTML=pageTitle("Speaking Lab","Wystąpienia publiczne po angielsku.")+notice("Nie udało się załadować przewodnika. Odśwież stronę, aby spróbować ponownie.");return;}
+  const jumps=[["structure","Budowa"],["rhetoric","Retoryka"],["tricks","Mini tricks"],["phrases","Phrase bank"],["model","Przykład"],["rehearsal","Próba bez skryptu"]];
+  const sec=id=>"speaking-"+id;
+  view.innerHTML=pageTitle("Speaking Lab","Prosty angielski. Jasny przekaz. Pewniejsze wystąpienia.","INGNITION")+
+    '<section class="speaking-intro"><div><h2 lang="en">'+h(s.intro.title)+'</h2><p class="speaking-motto">'+h(s.intro.motto)+'</p><p>'+h(s.intro.text)+'</p><button class="btn primary" type="button" data-speaking-jump="rehearsal">Przećwicz wystąpienie →</button></div><div class="speaking-microphone" aria-hidden="true">'+icon("speaking","speaking-big-icon")+'</div></section>'+
+    '<nav class="writing-jumps" aria-label="W tym przewodniku">'+jumps.map(([id,label])=>'<button class="btn" type="button" data-speaking-jump="'+h(id)+'">'+h(label)+'</button>').join("")+'</nav>'+
+    '<section class="writing-section" id="'+sec("structure")+'">'+sectionHead("Build your setlist","Pięć kroków: od otwarcia do pytań. Proporcje czasu są orientacyjne i nie obejmują osobnego Q&A.")+
+    '<ol class="speaking-structure">'+s.structure.map(step=>'<li><div class="speaking-step-top"><h3 lang="en">'+h(step.title)+'</h3><span class="pill">'+h(step.time)+'</span></div><p class="speaking-pl">'+h(step.pl)+'</p><p>'+h(step.tip)+'</p><div class="speaking-example" lang="en">'+h(step.example)+'</div></li>').join("")+'</ol>'+
+    '<div class="speaking-point"><h3>'+h(s.point.title)+'</h3><p>'+h(s.point.intro)+'</p><div class="speaking-point-grid">'+s.point.steps.map(([name,why,ex])=>'<div><h4 lang="en">'+h(name)+'</h4><p>'+h(why)+'</p><p class="speaking-example" lang="en">'+h(ex)+'</p></div>').join("")+'</div></div></section>'+
+    '<section class="writing-section" id="'+sec("rhetoric")+'">'+sectionHead("Rhetoric without drama","Proste techniki, które pomagają utrzymać uwagę i uporządkować przekaz.")+'<div class="topic-layout">'+s.rhetoric.map(r=>'<article class="detail speaking-technique"><h3 lang="en">'+h(r.title)+'</h3><p class="speaking-pl">'+h(r.pl)+'</p><p>'+h(r.tip)+'</p><p class="speaking-example" lang="en">'+h(r.example)+'</p></article>').join("")+'</div></section>'+
+    '<section class="writing-section" id="'+sec("tricks")+'">'+sectionHead("Stage tricks","Profesjonalizm nie polega na znajomości najdłuższych słów w słowniku.")+'<div class="speaking-tricks">'+s.tricks.map(([title,tip])=>'<article><h3>'+h(title)+'</h3><p>'+h(tip)+'</p></article>').join("")+'</div>'+
+    sectionHead("Say it simply","Przykłady: łatwiej wypowiedzieć, łatwiej zrozumieć.")+'<div class="writing-mistakes">'+s.upgrades.map(([before,after,why])=>'<article class="writing-mistake"><div class="writing-pair"><p><span class="writing-example-label writing-bad">Zamiast</span><span lang="en">'+h(before)+'</span></p><p><span class="writing-example-label writing-good">Spróbuj</span><span lang="en">'+h(after)+'</span></p></div><p class="writing-reason">'+h(why)+'</p></article>').join("")+'</div></section>'+
+    '<section class="writing-section" id="'+sec("phrases")+'">'+sectionHead("Phrase bank","Naucz się kilku krótkich zwrotów z każdej grupy. Nie ucz się całej wypowiedzi na pamięć.")+
+    '<div class="speaking-phrase-controls controls"><label class="grow">Szukaj zwrotu<input type="search" id="speaking-phrase-search" placeholder="np. question, podsumowanie, example"></label></div><div id="speaking-phrase-results"></div>'+
+    '<div class="writing-related"><span>Więcej o omawianiu danych i wykresów:</span><div class="actions"><a class="btn" href="#writing/data-analysis">Data &amp; Chart Analysis →</a></div></div></section>'+
+    '<section class="writing-section" id="'+sec("model")+'">'+sectionHead("From script to stage","Tak wygląda różnica między treścią wypowiedzi a kartami z hasłami.")+
+    '<div class="writing-model-shell"><div class="writing-model-toolbar"><div><h3 lang="en">'+h(s.model.title)+'</h3><span>'+h(s.model.subtitle)+'</span></div><div class="actions"><button type="button" id="speaking-model-toggle" class="btn" aria-expanded="false" aria-controls="speaking-model-text">Pokaż wzorcową wypowiedź</button></div></div>'+
+    '<div class="speaking-model-cards">'+s.model.cues.map(([label,cue])=>'<article class="speaking-cue-preview"><h4 lang="en">'+h(label)+'</h4><p lang="en">'+h(cue)+'</p></article>').join("")+'</div>'+
+    '<article class="writing-document speaking-model-text" id="speaking-model-text" hidden>'+s.model.segments.map(([label,txt])=>'<div class="model-block"><div class="model-label" lang="en">'+h(label)+'</div><div class="model-copy" lang="en"><p>'+h(txt)+'</p></div></div>').join("")+'</article></div>'+
+    '<p class="notice"><strong>Metoda próby:</strong> przeczytaj wzór raz, schowaj go i powiedz tę samą myśl inaczej, wykorzystując tylko hasła. Potem powtórz próbę na głos, tym razem z minutnikiem. Nie odtwarzaj zdań słowo w słowo.</p></section>'+
+    '<section class="writing-section" id="'+sec("rehearsal")+'">'+sectionHead("No-script challenge","Zbuduj cztery krótkie karty z hasłami. Powiedz treść każdej karty własnymi słowami.")+
+    '<div class="speaking-rehearsal"><div id="speaking-edit"><div class="speaking-rehearsal-head"><div><h3>Twoje cue cards</h3><p>W każdej karcie zapisz 3–5 haseł, a nie gotowe zdania. Możesz skorzystać z przykładu lub wpisać własny temat.</p></div><div class="actions"><button class="btn" type="button" id="speaking-use-model">Hasła z przykładu</button><button class="btn" type="button" id="speaking-clear">Wyczyść</button></div></div>'+
+    '<div class="speaking-input-grid">'+s.model.cues.map(([label],i)=>'<label for="speaking-cue-'+i+'"><strong lang="en">'+h(label)+'</strong><input type="text" maxlength="80" id="speaking-cue-'+i+'" placeholder="3–5 słów lub krótkich haseł" value="'+h(s.model.cues[i][1])+'"></label>').join("")+'</div>'+
+    '<div class="controls speaking-start-controls"><label>Minutnik<select id="speaking-duration"><option value="0">Bez limitu czasu</option><option value="60" selected>60 sekund</option><option value="90">90 sekund</option><option value="120">2 minuty</option><option value="180">3 minuty</option></select></label><button type="button" class="btn primary" id="speaking-start">Rozpocznij próbę →</button></div><p id="speaking-validation" class="search-results" role="status">Uzupełnij wszystkie cztery karty. Nie nagrywamy ani nie zapisujemy Twojej wypowiedzi.</p></div>'+
+    '<div id="speaking-stage" hidden><div class="speaking-stage-top"><span id="speaking-card-number" class="pill"></span><span id="speaking-clock-shell" class="speaking-clock-shell"><span>POZOSTAŁY CZAS</span><strong id="speaking-clock" class="speaking-clock" aria-live="off" aria-label="Pozostały czas"></strong></span></div><div id="speaking-live-card" class="speaking-live-card" aria-live="polite"><h3 id="speaking-card-title" lang="en"></h3><p id="speaking-card-cue"></p></div><p class="speaking-stage-hint">Spójrz na hasła. Podnieś wzrok. Powiedz myśl własnymi słowami. Zmień kartę, gdy skończysz punkt.</p>'+
+    '<div class="actions speaking-stage-actions"><button type="button" class="btn" id="speaking-prev">← Poprzednia</button><button type="button" class="btn primary" id="speaking-next">Następna →</button><button type="button" class="btn" id="speaking-pause">Pauza</button><button type="button" class="btn" id="speaking-finish">Zakończ próbę</button></div><p id="speaking-time-status" class="search-results" role="status"></p></div>'+
+    '<div id="speaking-done" hidden class="speaking-done"><h3>Soundcheck complete!</h3><p id="speaking-summary"></p><p>Sprawdź checklistę poniżej. Jeśli coś było trudne, popraw jedno hasło i zrób kolejną próbę.</p><button type="button" class="btn primary" id="speaking-edit-again">Wróć do kart</button></div></div>'+
+    '<div class="detail speaking-checklist-card"><h3>Checklist przed wystąpieniem</h3><div id="speaking-checklist" class="writing-checklist">'+s.checklist.map((line,i)=>'<label><input type="checkbox" value="'+i+'"><span>'+h(line)+'</span></label>').join("")+'</div><p id="speaking-check-status" class="search-results" role="status">0 / '+s.checklist.length+' punktów sprawdzonych</p></div>'+
+    sectionHead("Practice prompts","Trzy krótkie zadania do powtarzania samodzielnie lub w parach.")+'<div class="grid">'+s.tasks.map(task=>'<article class="tile"><h3 lang="en">'+h(task.title)+'</h3><p>'+h(task.prompt)+'</p></article>').join("")+'</div></section>'+
+    '<div class="actions writing-end"><a class="btn" href="#home">← Strona główna</a><a class="btn" href="#writing">Writing Lab →</a></div>';
+  function jump(id){document.getElementById(sec(id))?.scrollIntoView({block:"start"});}
+  document.querySelectorAll("[data-speaking-jump]").forEach(b=>b.addEventListener("click",()=>jump(b.dataset.speakingJump)));
+  const phraseInput=$("#speaking-phrase-search");
+  function drawPhrases(){
+    const term=phraseInput.value.toLowerCase().trim();
+    const groups=s.phrases.map(g=>({title:g.title,rows:g.rows.filter(([en,pl])=>!term||[g.title,en,pl].join(" ").toLowerCase().includes(term))})).filter(g=>g.rows.length);
+    $("#speaking-phrase-results").innerHTML=groups.length?groups.map(g=>'<section class="speaking-phrase-group"><h3 lang="en">'+h(g.title)+'</h3><div class="writing-phrase-list">'+g.rows.map(([en,pl])=>'<div class="writing-phrase"><strong lang="en">'+h(en)+'</strong><span>'+h(pl)+'</span></div>').join("")+'</div></section>').join(""):notice("Nie znaleziono zwrotów. Spróbuj np. „example” lub „pytanie”.");
+  }
+  phraseInput.addEventListener("input",drawPhrases);drawPhrases();
+  const modelToggle=$("#speaking-model-toggle"),modelText=$("#speaking-model-text");
+  modelToggle.addEventListener("click",()=>{const show=modelText.hidden;modelText.hidden=!show;modelToggle.setAttribute("aria-expanded",String(show));modelToggle.textContent=show?"Ukryj wzorcową wypowiedź":"Pokaż wzorcową wypowiedź";});
+  const checks=[...document.querySelectorAll("#speaking-checklist input")];
+  checks.forEach(c=>c.addEventListener("change",()=>{$("#speaking-check-status").textContent=checks.filter(i=>i.checked).length+" / "+checks.length+" punktów sprawdzonych";}));
+  const fields=s.model.cues.map((_,i)=>$("#speaking-cue-"+i));
+  const start=$("#speaking-start");
+  function validate(){const valid=fields.every(f=>f.value.trim());start.disabled=!valid;$("#speaking-validation").textContent=valid?"Karty gotowe. Nie nagrywamy ani nie zapisujemy Twojej wypowiedzi.":"Uzupełnij wszystkie cztery karty. Hasła, nie całe zdania.";}
+  fields.forEach(f=>f.addEventListener("input",validate));
+  $("#speaking-use-model").addEventListener("click",()=>{fields.forEach((f,i)=>f.value=s.model.cues[i][1]);validate();});
+  $("#speaking-clear").addEventListener("click",()=>{fields.forEach(f=>f.value="");validate();fields[0].focus();});
+  validate();
+  let cards=[],index=0,duration=0,remaining=0,deadline=0,interval=null,running=false,visited=new Set();
+  const edit=$("#speaking-edit"),stage=$("#speaking-stage"),done=$("#speaking-done"),clock=$("#speaking-clock"),pause=$("#speaking-pause"),timeStatus=$("#speaking-time-status"),prev=$("#speaking-prev"),next=$("#speaking-next");
+  function stopClock(){if(interval!==null){clearInterval(interval);interval=null;}running=false;}
+  speakingTimerCleanup=stopClock;
+  function showCard(){visited.add(index);$("#speaking-card-number").textContent="Karta "+(index+1)+" / "+cards.length;$("#speaking-card-title").textContent=cards[index][0];$("#speaking-card-cue").textContent=cards[index][1];prev.disabled=index===0;next.textContent=index===cards.length-1?"Zakończ →":"Następna →";}
+  function drawClock(){const seconds=Math.max(0,Math.ceil(remaining/1000));clock.textContent=Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0");}
+  function tick(){remaining=Math.max(0,deadline-Date.now());drawClock();if(!remaining){stopClock();pause.disabled=true;timeStatus.textContent="Czas minął. Dokończ myśl spokojnie i zakończ próbę, kiedy będziesz gotów/gotowa.";} }
+  function resumeClock(){if(!remaining)return;deadline=Date.now()+remaining;running=true;pause.textContent="Pauza";timeStatus.textContent="";interval=setInterval(tick,200);}
+  function finish(){if(running)tick();stopClock();stage.hidden=true;done.hidden=false;$("#speaking-summary").textContent="Wyświetlono "+visited.size+" z "+cards.length+" kart."+(duration?" Minutnik służy wyłącznie do treningu; nie ocenia Twojego angielskiego.":"");$("#speaking-edit-again").focus();}
+  start.addEventListener("click",()=>{
+    if(!fields.every(f=>f.value.trim())){validate();return;}
+    stopClock();cards=fields.map((f,i)=>[s.model.cues[i][0],f.value.trim()]);index=0;visited=new Set();
+    duration=Number($("#speaking-duration").value);remaining=duration*1000;
+    edit.hidden=true;done.hidden=true;stage.hidden=false;$("#speaking-clock-shell").hidden=!duration;pause.hidden=!duration;pause.disabled=false;timeStatus.textContent="";drawClock();showCard();if(duration)resumeClock();next.focus();
+  });
+  prev.addEventListener("click",()=>{if(index>0){index--;showCard();}});
+  next.addEventListener("click",()=>{if(index===cards.length-1)finish();else{index++;showCard();}});
+  pause.addEventListener("click",()=>{if(running){tick();if(remaining){stopClock();pause.textContent="Wznów";timeStatus.textContent="Minutnik wstrzymany.";}}else resumeClock();});
+  $("#speaking-finish").addEventListener("click",finish);
+  $("#speaking-edit-again").addEventListener("click",()=>{stopClock();done.hidden=true;edit.hidden=false;fields[0].focus();});
+  if(jumps.some(([id])=>id===part))requestAnimationFrame(()=>jump(part));
+}
+
 function grammar(initialWorld="") {
   const worlds=data.grammar.worlds;
   view.innerHTML=pageTitle("World of Grammar","Przeglądaj wyjaśnienia, przykłady i ćwiczenia z LEXICON.","INGNITION")+
@@ -340,6 +419,7 @@ function finishQuiz() {
 }
 function route() {
   if(!data)return;
+  if(speakingTimerCleanup){speakingTimerCleanup();speakingTimerCleanup=null;}
   const raw=location.hash.slice(1)||"home", [path,query=""]=raw.split("?"), [page,...rest]=path.split("/");
   let id="";try{id=decodeURIComponent(rest.join("/"));}catch{}
   const params=new URLSearchParams(query);
@@ -349,6 +429,7 @@ function route() {
   if(page==="classroom"&&hasPresentations()) classroom(id,params.get("year")||"");
   else if(page==="grammar") id?topic(id):grammar(params.get("world")||"");
   else if(page==="writing") id?writingTopic(id):writingLab();
+  else if(page==="speaking") speakingLab(params.get("part")||"");
   else if(page==="videos") videos();
   else if(page==="revision") revision(id||"all");
   else home();
@@ -356,12 +437,12 @@ function route() {
   scrollTo({top:0,behavior:"instant"});
 }
 async function loadJSON(file) {
-  const response=await fetch(file,["data/lessons.json","data/writing.json"].includes(file)?{cache:"no-cache"}:{});
+  const response=await fetch(file,["data/lessons.json","data/writing.json","data/speaking.json"].includes(file)?{cache:"no-cache"}:{});
   if(!response.ok)throw Error(file+" ("+response.status+")");
   return response.json();
 }
-Promise.all([loadJSON("data/grammar.json"),loadJSON("data/lessons.json"),loadJSON("data/videos.json"),loadJSON("data/writing.json").catch(error=>{console.warn("Writing Lab",error);return null;})]).then(([grammar,lessons,videos,writing])=>{
-  data={grammar,lessons,videos,writing};
+Promise.all([loadJSON("data/grammar.json"),loadJSON("data/lessons.json"),loadJSON("data/videos.json"),loadJSON("data/writing.json").catch(error=>{console.warn("Writing Lab",error);return null;}),loadJSON("data/speaking.json").catch(error=>{console.warn("Speaking Lab",error);return null;})]).then(([grammar,lessons,videos,writing,speaking])=>{
+  data={grammar,lessons,videos,writing,speaking};
   const presentationNav=document.querySelector('[data-nav="classroom"]');
   if(presentationNav) presentationNav.hidden=!hasPresentations();
   route();
