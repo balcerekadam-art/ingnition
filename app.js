@@ -92,12 +92,20 @@ function home() {
   const tiles = Object.entries(sections).filter(([id])=>id!=="classroom"||hasPresentations()).map(([id,[title,desc,ico]]) =>
     '<a class="tile" href="#'+id+'">'+icon(ico)+'<h3>'+h(title)+'</h3><p>'+h(desc)+'</p><span class="tile-link">Otwórz →</span></a>').join("");
   const worldTiles = data.grammar.worlds.map(w=>'<a class="tile" href="#grammar?world='+h(w.id)+'"><span class="tile-label">'+w.topics.length+' zagadnień</span><h3>'+h(w.title)+'</h3><p>'+h(w.description)+'</p><span class="tile-link">Przejdź do gramatyki →</span></a>').join("");
-  view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions">'+(hasPresentations()?'<a class="btn primary" href="#classroom">Moje prezentacje →</a><a class="btn" href="#grammar">Zacznij od gramatyki</a>':'<a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a>')+'</div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section>'+
+  view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions">'+(hasPresentations()?'<a class="btn primary" href="#classroom">Moje prezentacje →</a><a class="btn" href="#grammar">Zacznij od gramatyki</a>':'<a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a>')+'<a class="home-qr-link" id="home-qr-link" href="ingnition-qr.svg" target="_blank" rel="noopener" aria-label="Powiększ kod QR INGNITION"><img src="ingnition-qr.svg" width="56" height="56" alt=""><span>Kod QR <span aria-hidden="true">↗</span></span></a></div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section><dialog id="home-qr-dialog" class="home-qr-dialog" aria-labelledby="home-qr-title"><div class="home-qr-dialog-body"><div class="home-qr-dialog-head"><h2 id="home-qr-title">Udostępnij INGNITION</h2><button class="btn" type="button" id="home-qr-close" autofocus aria-label="Zamknij kod QR">Zamknij ×</button></div><p>Zeskanuj kod aparatem telefonu, aby otworzyć portal.</p><img class="home-qr-large" src="ingnition-qr.svg" width="410" height="410" alt="Kod QR prowadzący do strony głównej INGNITION"><p class="home-qr-address">balcerekadam-art.github.io/ingnition/</p></div></dialog>'+
     sectionHead("Explore INGNITION")+'<div class="grid explore">'+tiles+'</div>'+
     homePresentations()+
     homeWriting()+
     sectionHead("World of Grammar", data.grammar.topics.length+" zagadnień · "+data.grammar.questions.length+" ćwiczeń","#grammar","Wszystkie zagadnienia")+'<div class="grid">'+worldTiles+'</div>'+
     sectionHead("Rock Your English","Wybrane materiały wideo","#videos","Zobacz bibliotekę")+'<div class="grid">'+data.videos.videos.slice(0,3).map(videoTile).join("")+'</div>';
+  const qrLink=$("#home-qr-link"),qrDialog=$("#home-qr-dialog");
+  if(qrLink&&qrDialog&&typeof qrDialog.showModal==="function"){
+    qrLink.setAttribute("aria-haspopup","dialog");
+    qrLink.addEventListener("click",event=>{event.preventDefault();if(!qrDialog.open)qrDialog.showModal();});
+    $("#home-qr-close").addEventListener("click",()=>qrDialog.close());
+    qrDialog.addEventListener("click",event=>{if(event.target===qrDialog)qrDialog.close();});
+    qrDialog.addEventListener("close",()=>{if(qrLink.isConnected)qrLink.focus({preventScroll:true});});
+  }
 }
 function classroom(initialPath="",initialYear="") {
   const programmes=data.lessons.groups;

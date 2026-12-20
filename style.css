@@ -277,3 +277,18 @@ footer > span:first-child { font-weight:850; letter-spacing:.10em; color:var(--s
 @media(max-width:650px){.speaking-intro{grid-template-columns:1fr;gap:12px;}.speaking-microphone{display:none;}.speaking-structure,.speaking-tricks,.speaking-input-grid{grid-template-columns:1fr;}.speaking-structure li:last-child{grid-column:auto;}.speaking-structure li{padding:16px;}.speaking-step-top h3{font-size:18px;}.speaking-model-cards{padding:12px;gap:9px;}.speaking-cue-preview{padding:12px;}.speaking-cue-preview p{font-size:16px;}.speaking-point-grid{grid-template-columns:1fr;}.speaking-start-controls .btn{width:100%;}.speaking-stage-actions{justify-content:flex-start;}.speaking-clock-shell{gap:6px;}.speaking-clock-shell span{font-size:10px;}.speaking-clock{font-size:24px;}}
 
 @media (min-width:951px) { .grid.explore { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+
+/* Home: shareable QR code */
+.home-qr-link { display:inline-flex; align-items:center; gap:9px; color:var(--silver); padding:3px 8px 3px 3px; border:1px solid #4b4b55; border-radius:9px; background:#202027; font-size:13px; font-weight:700; line-height:1.25; position:relative; z-index:1; }
+.home-qr-link img { display:block; width:52px; height:52px; border-radius:4px; background:#fff; }
+.home-qr-link:hover { color:var(--pink-soft); border-color:var(--pink); text-decoration:none; }
+.home-qr-link span span { color:var(--pink-soft); }
+.home-qr-dialog { width:min(92vw,490px); max-height:90vh; max-height:90dvh; padding:0; margin:auto; border:1px solid #5b4b5a; border-radius:16px; background:var(--panel); color:var(--silver); box-shadow:0 20px 70px #000b; overflow:auto; }
+.home-qr-dialog::backdrop { background:#08080bdb; }
+.home-qr-dialog-body { padding:clamp(16px,3vw,26px); text-align:center; }
+.home-qr-dialog-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; text-align:left; }
+.home-qr-dialog-head h2 { font-size:clamp(19px,3vw,23px); color:var(--white); line-height:1.25; margin:0; }
+.home-qr-dialog-head .btn { flex:none; }
+.home-qr-dialog-body > p { margin:12px 0 16px; color:var(--muted); font-size:14px; }
+.home-qr-large { display:block; width:min(100%,410px,58vh); height:auto; aspect-ratio:1; margin:0 auto; background:#fff; border-radius:5px; }
+.home-qr-dialog-body .home-qr-address { margin:16px 0 0; overflow-wrap:anywhere; color:var(--silver); font-size:13px; }
