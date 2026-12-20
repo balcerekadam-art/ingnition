@@ -1,6 +1,13 @@
 "use strict";
 
 const view = document.getElementById("view");
+const siteFooter = document.getElementById("site-footer");
+if (siteFooter) {
+  const updateFooterClearance = () => document.documentElement.style.setProperty("--footer-clearance", Math.ceil(siteFooter.getBoundingClientRect().height + 8) + "px");
+  updateFooterClearance();
+  if (typeof ResizeObserver === "function") new ResizeObserver(updateFooterClearance).observe(siteFooter);
+  window.addEventListener("resize", updateFooterClearance, {passive:true});
+}
 const navLinks = [...document.querySelectorAll("[data-nav]")];
 const $ = (selector, root = document) => root.querySelector(selector);
 const h = (value) => String(value ?? "").replace(/[&<>"']/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[ch]));
