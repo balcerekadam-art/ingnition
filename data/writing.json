@@ -1,0 +1,2081 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "correspondence",
+      "title": "Formal correspondence",
+      "description": "Pisz do ludzi, instytucji i organizacji."
+    },
+    {
+      "id": "reporting",
+      "title": "Reports & data",
+      "description": "Dokumentuj fakty, wyniki i wnioski."
+    },
+    {
+      "id": "professional",
+      "title": "Professional & academic writing",
+      "description": "Przekonuj, streszczaj, instruuj i argumentuj."
+    }
+  ],
+  "topics": [
+    {
+      "id": "formal-letter",
+      "group": "correspondence",
+      "title": "Formal Letter",
+      "pl": "List oficjalny",
+      "desc": "Prośba, zapytanie lub kontakt z instytucją.",
+      "motto": "Marynarka na koncert? Tutaj akurat wypada.",
+      "intro": "List oficjalny nie musi brzmieć jak zaklęcie z XIX wieku. Ma być uprzejmy, konkretny i uporządkowany. Wyobraź sobie dobrze zagrany utwór: intro mówi, po co piszesz, zwrotki rozwijają temat, a outro zostawia odbiorcy jasną informację, co ma zrobić.",
+      "purpose": "Kiedy kontaktujesz się z instytucją, organizatorem szkolenia albo urzędem w sprawie wymagającej oficjalnej formy. Stosuj wymagany wzór, jeśli instytucja go udostępnia.",
+      "structure": [
+        [
+          "Heading",
+          "Dane nadawcy, odbiorcy i data, jeżeli piszesz pełny list. Brytyjska data: 20 December 2026. Temat listu można umieścić przed treścią. W prawdziwej korespondencji uzupełnij pełne adresy i kody pocztowe."
+        ],
+        [
+          "Salutation",
+          "Dear Ms Brown / Dear Dr Brown, gdy znasz nazwisko; Dear Sir or Madam, gdy go nie znasz."
+        ],
+        [
+          "Opening",
+          "Od razu cel: I am writing to enquire about…"
+        ],
+        [
+          "Main body",
+          "Rozwiń sprawę w osobnych akapitach. Podaj kontekst, pytania i potrzebne informacje."
+        ],
+        [
+          "Closing paragraph",
+          "Powiedz, czego oczekujesz, i uprzejmie zakończ: I would be grateful if…"
+        ],
+        [
+          "Sign-off",
+          "Yours sincerely, po nazwisku; Yours faithfully, po Dear Sir or Madam. Podpis."
+        ]
+      ],
+      "grammar": [
+        [
+          "Formal register",
+          "Pełne formy I am, I would, do not są bezpiecznym wyborem. Uprzejmość to nie to samo co zawiłe zdania."
+        ],
+        [
+          "Polite requests",
+          "Could you please…? oraz I would be grateful if you could… łagodzą prośbę, ale nadal jasno wskazują, czego potrzebujesz."
+        ],
+        [
+          "Indirect questions",
+          "Could you tell me when the course begins? Po when jest szyk zdania oznajmującego, nie begins the course."
+        ]
+      ],
+      "links": [
+        "modals-possibility",
+        "reported-questions",
+        "second"
+      ],
+      "phrases": [
+        [
+          "I am writing to enquire about…",
+          "Piszę, aby zapytać o…"
+        ],
+        [
+          "I am writing on behalf of…",
+          "Piszę w imieniu…"
+        ],
+        [
+          "I would like to request…",
+          "Chciałbym/chciałabym poprosić o…"
+        ],
+        [
+          "With reference to…",
+          "W nawiązaniu do…"
+        ],
+        [
+          "Could you please confirm whether…?",
+          "Czy mogliby Państwo potwierdzić, czy…?"
+        ],
+        [
+          "I would be grateful if you could provide…",
+          "Byłbym/byłabym wdzięczny/a za przekazanie…"
+        ],
+        [
+          "Please find enclosed…",
+          "W załączeniu (w liście) przesyłam…"
+        ],
+        [
+          "Thank you for your assistance.",
+          "Dziękuję za pomoc."
+        ],
+        [
+          "I look forward to hearing from you.",
+          "Z niecierpliwością oczekuję odpowiedzi."
+        ]
+      ],
+      "mistakes": [
+        [
+          "Hey guys!",
+          "Dear Sir or Madam,",
+          "To nie próba zespołu. Dopasuj powitanie do odbiorcy."
+        ],
+        [
+          "I want you to send me the price list.",
+          "I would be grateful if you could send me the price list.",
+          "Żądanie brzmi niepotrzebnie agresywnie."
+        ],
+        [
+          "I look forward to hear from you.",
+          "I look forward to hearing from you.",
+          "To jest tu przyimkiem, więc po nim stosujemy -ing."
+        ],
+        [
+          "Dear Ms Brown … Yours faithfully,",
+          "Dear Ms Brown … Yours sincerely,",
+          "W tradycyjnej brytyjskiej korespondencji dopasuj zakończenie do powitania."
+        ]
+      ],
+      "modelTitle": "Enquiry about a university training visit",
+      "model": [
+        [
+          "Nagłówek",
+          "Alex Morgan\nStudent Representative\nNorthbridge College\n10 Example Road\nNorthbridge\n20 December 2026\n\nThe Training Coordinator\nWestfield Training Centre\n20 Example Lane\nWestfield\n\nEnquiry about a university training visit"
+        ],
+        [
+          "Powitanie",
+          "Dear Sir or Madam,"
+        ],
+        [
+          "Cel",
+          "I am writing on behalf of a group of eighteen students to enquire about the possibility of arranging an educational visit to your training centre in March."
+        ],
+        [
+          "Szczegóły",
+          "We are particularly interested in observing how emergency services collaborate during simulated incidents. As part of our English course, we are also preparing a project on professional communication.\n\nCould you please let us know whether guided visits are available on weekdays? I would also be grateful if you could provide information about the duration of the visit, the cost and any requirements for visitors."
+        ],
+        [
+          "Zakończenie",
+          "Thank you for your time and assistance. I look forward to hearing from you."
+        ],
+        [
+          "Podpis",
+          "Yours faithfully,\nAlex Morgan"
+        ]
+      ],
+      "task": "Napisz list do centrum szkoleniowego z pytaniem o możliwość zorganizowania wizyty dla 20 studentów. Zapytaj o termin, koszt i język szkolenia. 100–150 słów (bez nagłówka i podpisu).",
+      "checklist": [
+        "Cel jest jasny już w pierwszym akapicie.",
+        "Zadaję wszystkie trzy pytania uprzejmie.",
+        "Używam pełnych form i akapitów.",
+        "Powitanie pasuje do podpisu."
+      ],
+      "quiz": [
+        [
+          "Które zakończenie pasuje do Dear Dr Patel,?",
+          [
+            "Yours faithfully,",
+            "Yours sincerely,",
+            "See you soon,"
+          ],
+          1,
+          "Znasz nazwisko, więc w tradycyjnym liście brytyjskim użyj Yours sincerely."
+        ],
+        [
+          "Które pytanie pośrednie jest poprawne?",
+          [
+            "Could you tell me when does the visit start?",
+            "Could you tell me when the visit starts?",
+            "Could you tell me when starts the visit?"
+          ],
+          1,
+          "Po when używamy szyku oznajmującego: the visit starts."
+        ]
+      ]
+    },
+    {
+      "id": "formal-email",
+      "group": "correspondence",
+      "title": "Formal Email",
+      "pl": "E-mail oficjalny",
+      "desc": "Szybka, elegancka komunikacja zawodowa.",
+      "motto": "Krótki punkowy kawałek, nie dwudziestominutowe solo.",
+      "intro": "E-mail zawodowy to zwięzły brat listu oficjalnego. Odbiorca może przeczytać go między spotkaniami. Temat wiadomości, jeden cel, konkretna prośba i podpis – bez ściany tekstu i bez rozpoczynania od całej historii Twojego życia.",
+      "purpose": "Do wykładowcy, koordynatora, pracodawcy lub partnera instytucjonalnego. Możesz być nieco mniej ceremonialny niż w pełnym liście, jeśli relacja na to pozwala.",
+      "structure": [
+        [
+          "Subject line",
+          "Krótki i konkretny: Request for a deadline extension."
+        ],
+        [
+          "Greeting",
+          "Dear Dr Wilson, / Dear Training Team,"
+        ],
+        [
+          "Purpose",
+          "Jedno lub dwa zdania: dlaczego piszesz i której sprawy dotyczy wiadomość."
+        ],
+        [
+          "Details & request",
+          "Nie więcej informacji, niż odbiorca potrzebuje. Wskaż oczekiwane działanie, termin lub załącznik."
+        ],
+        [
+          "Closing & signature",
+          "Thank you for your help. Kind regards, + imię, nazwisko, grupa (gdy istotna)."
+        ]
+      ],
+      "grammar": [
+        [
+          "Present Perfect",
+          "I have attached the revised file. Przesłanie pliku ma znaczenie teraz."
+        ],
+        [
+          "Modals",
+          "Could you confirm…? brzmi uprzejmiej niż Tell me…"
+        ],
+        [
+          "Clarity",
+          "Jedna sprawa w jednym akapicie; krótkie zdania. Nie każde zdanie wymaga strony biernej."
+        ]
+      ],
+      "links": [
+        "present-perfect",
+        "modals-possibility"
+      ],
+      "phrases": [
+        [
+          "I am writing regarding…",
+          "Piszę w sprawie…"
+        ],
+        [
+          "Following our discussion…",
+          "W nawiązaniu do naszej rozmowy…"
+        ],
+        [
+          "Further to your email…",
+          "W nawiązaniu do Państwa wiadomości…"
+        ],
+        [
+          "Could you please confirm receipt?",
+          "Czy mogą Państwo potwierdzić odbiór?"
+        ],
+        [
+          "I have attached the revised document.",
+          "Załączam poprawiony dokument."
+        ],
+        [
+          "Please let me know if you require any further information.",
+          "Proszę dać znać, jeśli potrzebują Państwo dalszych informacji."
+        ],
+        [
+          "Would it be possible to reschedule…?",
+          "Czy byłoby możliwe przełożenie…?"
+        ],
+        [
+          "Thank you for your time.",
+          "Dziękuję za poświęcony czas."
+        ],
+        [
+          "Kind regards,",
+          "Z poważaniem / pozdrawiam (neutralnie i zawodowo)."
+        ]
+      ],
+      "mistakes": [
+        [
+          "Subject: IMPORTANT!!!!!",
+          "Subject: Request to reschedule the seminar",
+          "Temat ma pomagać odbiorcy znaleźć wiadomość, nie generować alarmu."
+        ],
+        [
+          "Send me answer ASAP.",
+          "Could you confirm the date by Friday?",
+          "Konkretna data i uprzejmość są skuteczniejsze."
+        ],
+        [
+          "The file is in attachment.",
+          "I have attached the file.",
+          "Naturalna konstrukcja; sprawdź, czy rzeczywiście dodałeś plik."
+        ],
+        [
+          "Dear Professor, I need a reply urgently!!!!",
+          "Dear Professor Lewis, Could you reply by Thursday, if possible?",
+          "Dopasuj tytuł do osoby, nie używaj wielu wykrzykników."
+        ]
+      ],
+      "modelTitle": "Request to reschedule a presentation",
+      "model": [
+        [
+          "Temat",
+          "Subject: Request to reschedule the group presentation"
+        ],
+        [
+          "Powitanie",
+          "Dear Dr Wilson,"
+        ],
+        [
+          "Cel",
+          "I am writing regarding our group presentation on emergency communication, which is currently scheduled for 12 January."
+        ],
+        [
+          "Kontekst i prośba",
+          "One member of our group will be attending a compulsory practical session at that time. Would it be possible to move our presentation to 19 January? Our group has already completed the slides, and all members are available on the proposed date.\n\nI have attached the revised presentation outline for your reference."
+        ],
+        [
+          "Zakończenie",
+          "Thank you for considering our request. Please let me know if the alternative date is suitable."
+        ],
+        [
+          "Podpis",
+          "Kind regards,\nAlex Morgan\nGroup A"
+        ]
+      ],
+      "task": "Napisz e-mail do prowadzącego z prośbą o przełożenie prezentacji z powodu kolizji z innymi zajęciami. Zaproponuj konkretną datę. 80–120 słów.",
+      "checklist": [
+        "Temat wiadomości opisuje sprawę.",
+        "Odbiorca zna kontekst i powód prośby.",
+        "Proponuję rozwiązanie.",
+        "Jeśli wspominam załącznik, faktycznie go dodaję."
+      ],
+      "quiz": [
+        [
+          "Który temat e-maila jest najbardziej użyteczny?",
+          [
+            "Hello",
+            "Urgent!!!",
+            "Request for feedback on the draft report"
+          ],
+          2,
+          "Odbiorca od razu wie, czego dotyczy wiadomość."
+        ],
+        [
+          "Jak naturalnie poinformujesz o załączniku?",
+          [
+            "I have attached the revised report.",
+            "I send you in attachment the report.",
+            "The report is in attach."
+          ],
+          0,
+          "Have attached to naturalna konstrukcja z Present Perfect."
+        ]
+      ]
+    },
+    {
+      "id": "complaint",
+      "group": "correspondence",
+      "title": "Letter of Complaint",
+      "pl": "Skarga, reklamacja lub zażalenie",
+      "desc": "Opis problemu, dowody i oczekiwane rozwiązanie.",
+      "motto": "Frustracja jak na koncercie Slayera? Na papierze zagraj spokojnie.",
+      "intro": "Skarga ma doprowadzić do rozwiązania problemu, nie do pojedynku na decybele. Podaj fakty, wyjaśnij różnicę między tym, co obiecano, a tym, co otrzymałeś, i jasno wskaż oczekiwane rozwiązanie. Unikaj oskarżeń, których nie możesz uzasadnić.",
+      "purpose": "Gdy zgłaszasz problem z usługą, produktem, organizacją lub wyposażeniem. Complaint to skarga/reklamacja; formalne zażalenie od decyzji może wymagać odrębnego wzoru (appeal/complaint zależnie od procedury). Ten przewodnik uczy korespondencji, nie procedury prawnej.",
+      "structure": [
+        [
+          "Subject & reference",
+          "Przedmiot skargi, numer zamówienia lub data."
+        ],
+        [
+          "Opening",
+          "I am writing to complain about… Podaj, czego dotyczy problem."
+        ],
+        [
+          "Facts",
+          "Chronologicznie: co uzgodniono, co się stało, czym różni się stan rzeczywisty."
+        ],
+        [
+          "Impact & evidence",
+          "Skutek problemu i dowody (jeśli je masz), bez przesady i domysłów."
+        ],
+        [
+          "Requested resolution",
+          "Konkretny rezultat: wymiana, wyjaśnienie, ponowna realizacja lub zwrot."
+        ],
+        [
+          "Closing",
+          "Uprzejma prośba o odpowiedź. Tradycyjne zakończenie odpowiednie do powitania."
+        ]
+      ],
+      "grammar": [
+        [
+          "Past Simple",
+          "On 12 December, we received… – określona data i zakończone wydarzenie."
+        ],
+        [
+          "Passive Voice",
+          "The wrong materials were delivered. Na pierwszym planie jest problem; sprawcę wskaż, jeśli jest znany i istotny."
+        ],
+        [
+          "Present Perfect",
+          "We have not received a response. Problem trwa do teraz."
+        ],
+        [
+          "Polite firmness",
+          "I request a replacement / I would appreciate a written response. Stanowczość bez obrażania."
+        ]
+      ],
+      "links": [
+        "past-simple",
+        "present-perfect",
+        "passive",
+        "passive-tenses"
+      ],
+      "phrases": [
+        [
+          "I am writing to express my dissatisfaction with…",
+          "Piszę, aby wyrazić niezadowolenie z…"
+        ],
+        [
+          "The service did not meet the agreed requirements.",
+          "Usługa nie spełniała uzgodnionych wymagań."
+        ],
+        [
+          "Contrary to the information provided,…",
+          "Wbrew podanym informacjom…"
+        ],
+        [
+          "The items were delivered in poor condition.",
+          "Przedmioty dostarczono w złym stanie."
+        ],
+        [
+          "As a result, …",
+          "W rezultacie…"
+        ],
+        [
+          "I have enclosed photographs as evidence.",
+          "Dołączam zdjęcia jako dowód."
+        ],
+        [
+          "I would appreciate a replacement.",
+          "Proszę o wymianę."
+        ],
+        [
+          "I request a written explanation.",
+          "Proszę o pisemne wyjaśnienie."
+        ],
+        [
+          "I look forward to your response.",
+          "Oczekuję odpowiedzi."
+        ]
+      ],
+      "mistakes": [
+        [
+          "Your company is absolutely useless.",
+          "The order did not meet the agreed specifications.",
+          "Oceniaj problem, nie ludzi."
+        ],
+        [
+          "The delivery was happened on Monday.",
+          "The delivery arrived on Monday.",
+          "Happen nie tworzy zwykle strony biernej; arrive też nie."
+        ],
+        [
+          "I demand that you fix everything now!",
+          "I request a replacement for the missing items.",
+          "Precyzyjne, uzasadnione oczekiwanie."
+        ],
+        [
+          "You deliberately sent damaged equipment.",
+          "Two items were found to be damaged on delivery.",
+          "Nie przypisuj intencji bez dowodów."
+        ]
+      ],
+      "modelTitle": "Complaint about incomplete training materials",
+      "model": [
+        [
+          "Temat i powitanie",
+          "Subject: Complaint regarding order TR-204\n\nDear Sir or Madam,"
+        ],
+        [
+          "Cel",
+          "I am writing to express my dissatisfaction with the training materials delivered to our college on 12 December."
+        ],
+        [
+          "Fakty",
+          "The order included twenty course handbooks and twenty exercise booklets. However, only fourteen exercise booklets were delivered, and two of the handbooks had damaged covers. We reported the issue by email on the day of delivery but have not yet received a response."
+        ],
+        [
+          "Skutek i dowody",
+          "As a result, six students were unable to complete the planned classroom exercise. A copy of the order and photographs of the damaged handbooks are enclosed."
+        ],
+        [
+          "Rozwiązanie",
+          "I would be grateful if you could send the missing booklets and replace the damaged handbooks before our next scheduled session. Please also confirm the expected delivery date in writing."
+        ],
+        [
+          "Podpis",
+          "Yours faithfully,\nAlex Morgan"
+        ]
+      ],
+      "task": "Zamówiono 25 poradników, ale dostarczono tylko 18. Napisz skargę do dostawcy. Podaj datę, różnicę między zamówieniem a dostawą, skutek i rozwiązanie. 120–160 słów.",
+      "checklist": [
+        "Opisuję fakty i dokumenty, nie przypisuję winy bez dowodu.",
+        "Wskazuję skutek problemu.",
+        "Formułuję konkretne oczekiwane rozwiązanie.",
+        "Ton jest uprzejmy, ale stanowczy."
+      ],
+      "quiz": [
+        [
+          "Które zdanie jest najlepsze do skargi?",
+          [
+            "You are the worst supplier ever.",
+            "Seven of the agreed items were missing.",
+            "You obviously wanted to cheat us."
+          ],
+          1,
+          "Zgłaszasz obserwowalny, sprawdzalny fakt."
+        ],
+        [
+          "Wybierz prawidłowe zdanie.",
+          [
+            "The items were delivered yesterday.",
+            "The items was delivered yesterday.",
+            "The delivery was happened yesterday."
+          ],
+          0,
+          "Items są w liczbie mnogiej, więc were + imiesłów delivered."
+        ]
+      ]
+    },
+    {
+      "id": "cover-letter",
+      "group": "correspondence",
+      "title": "Cover Letter",
+      "pl": "List motywacyjny",
+      "desc": "Przekonaj odbiorcę, dlaczego pasujesz do stanowiska lub programu.",
+      "motto": "Nie wystarczy koszulka z logo zespołu. Pokaż, że potrafisz grać.",
+      "intro": "List motywacyjny to nie kopia CV i nie konkurs na wymyślną autopromocję. Wybierz dwie lub trzy kompetencje, podaj dowody i połącz je z tym, czego poszukuje organizacja. Nie wymyślaj doświadczenia. Dobrze opisany mały projekt jest lepszy niż gigantyczna przechwałka.",
+      "purpose": "Do aplikacji o praktyki, staż, stanowisko pracy lub program wymiany. Dostosuj tekst do realnego ogłoszenia.",
+      "structure": [
+        [
+          "Position & greeting",
+          "Nazwa stanowiska / programu oraz właściwe powitanie."
+        ],
+        [
+          "Opening",
+          "I am writing to apply for… Wskaż, skąd znasz ofertę, jeśli to istotne."
+        ],
+        [
+          "Relevant experience",
+          "Wybierz konkretne umiejętności; podaj przykład działania lub rezultatu."
+        ],
+        [
+          "Motivation & fit",
+          "Dlaczego właśnie ta instytucja i w jaki sposób możesz wnieść wartość."
+        ],
+        [
+          "Closing",
+          "Dostępność, gotowość do rozmowy, podpis."
+        ]
+      ],
+      "grammar": [
+        [
+          "Present Simple",
+          "I study internal security. Opis obecnej sytuacji."
+        ],
+        [
+          "Past Simple vs Present Perfect",
+          "Last term, I completed… / I have developed… – konkretny okres w przeszłości a doświadczenie istotne dziś."
+        ],
+        [
+          "Evidence",
+          "Zamiast I am very good at everything, użyj czasowników działania: organised, contributed, prepared."
+        ]
+      ],
+      "links": [
+        "simple",
+        "past-simple",
+        "present-perfect"
+      ],
+      "phrases": [
+        [
+          "I am writing to apply for…",
+          "Piszę, aby ubiegać się o…"
+        ],
+        [
+          "I am currently studying…",
+          "Obecnie studiuję…"
+        ],
+        [
+          "During my studies, I have developed…",
+          "Podczas studiów rozwinąłem/am…"
+        ],
+        [
+          "I was responsible for…",
+          "Odpowiadałem/am za…"
+        ],
+        [
+          "I contributed to…",
+          "Wniosłem/am wkład w…"
+        ],
+        [
+          "This experience strengthened my ability to…",
+          "To doświadczenie rozwinęło moją zdolność do…"
+        ],
+        [
+          "I am particularly interested in…",
+          "Szczególnie interesuję się…"
+        ],
+        [
+          "I would welcome the opportunity to discuss my application.",
+          "Chętnie omówię swoją kandydaturę."
+        ],
+        [
+          "Please find my CV attached.",
+          "W załączniku przesyłam CV."
+        ]
+      ],
+      "mistakes": [
+        [
+          "I am the best candidate ever.",
+          "My experience in group projects has strengthened my teamwork skills.",
+          "Dowód zamiast przechwałki."
+        ],
+        [
+          "I have completed a project last March.",
+          "I completed a project last March.",
+          "Z konkretną, zakończoną datą użyj Past Simple."
+        ],
+        [
+          "I am applying on this position.",
+          "I am applying for this position.",
+          "Apply for a position; apply to an organisation."
+        ]
+      ],
+      "modelTitle": "Application for a training administration internship",
+      "model": [
+        [
+          "Powitanie",
+          "Dear Ms Reed,"
+        ],
+        [
+          "Cel",
+          "I am writing to apply for the training administration internship advertised on your organisation's website."
+        ],
+        [
+          "Doświadczenie",
+          "I am currently studying internal security. During my studies, I have developed strong organisational and communication skills. Last term, I coordinated a group project involving five students, prepared a presentation in English and helped compile the final report."
+        ],
+        [
+          "Motywacja",
+          "I am particularly interested in the organisation of professional training and the use of clear communication in an international environment. I believe my attention to detail and willingness to learn would allow me to contribute to your training team."
+        ],
+        [
+          "Zakończenie",
+          "Please find my CV attached. I would welcome the opportunity to discuss my application at an interview. Thank you for your consideration."
+        ],
+        [
+          "Podpis",
+          "Yours sincerely,\nAlex Morgan"
+        ]
+      ],
+      "task": "Napisz list motywacyjny na fikcyjny staż w biurze szkoleń. Wybierz dwie prawdziwe umiejętności i pokaż je na przykładzie. 120–160 słów.",
+      "checklist": [
+        "Wymieniam stanowisko.",
+        "Dopasowuję kompetencje do zadania.",
+        "Podaję dowody zamiast ogólników.",
+        "Nie wymyślam doświadczenia."
+      ],
+      "quiz": [
+        [
+          "Które zdanie przedstawia konkretny dowód kompetencji?",
+          [
+            "I am amazing at communication.",
+            "Last term, I prepared a report for a five-person team.",
+            "I can do anything."
+          ],
+          1,
+          "Konkretne działanie jest bardziej przekonujące."
+        ],
+        [
+          "Która konstrukcja jest poprawna?",
+          [
+            "I am applying for the internship.",
+            "I am applying on the internship.",
+            "I am applying at the internship."
+          ],
+          0,
+          "Apply for a job/an internship."
+        ]
+      ]
+    },
+    {
+      "id": "incident-report",
+      "group": "reporting",
+      "title": "Incident Report",
+      "pl": "Raport o zdarzeniu",
+      "desc": "Rzeczowy zapis tego, co się stało, co ustalono i co zrobiono.",
+      "motto": "Nie jesteś wokalistą opowiadającym legendę o smoku. Jesteś kronikarzem faktów.",
+      "intro": "Incident report to zapis zdarzenia, nie opowiadanie i nie proces sądowy. Oddziel obserwacje od cudzych relacji i wniosków. W raportach strona bierna często pozwala skupić uwagę na czynności i jej przedmiocie: The area was inspected. Gdy wiadomo, kto działał, a odpowiedzialność jest ważna, aktywne The technician inspected the area bywa lepsze. Passive Voice to narzędzie, nie kamuflaż.",
+      "purpose": "Dokumentujesz fikcyjne zdarzenie szkoleniowe, problem techniczny lub incydent w pracy. W realnej organizacji zawsze stosuj obowiązujący formularz i zasady zgłaszania; poniżej model językowy, nie instrukcja działań operacyjnych.",
+      "structure": [
+        [
+          "Incident details",
+          "Data, miejsce, rodzaj zdarzenia, autor raportu, jeśli wymagany."
+        ],
+        [
+          "Initial information",
+          "Co zostało zauważone lub zgłoszone? Przez kogo, jeśli wiadomo i to istotne?"
+        ],
+        [
+          "Sequence of events",
+          "Chronologia w Past Simple. Opisuj obserwacje i działania, bez niepotwierdzonych szczegółów."
+        ],
+        [
+          "Actions taken & outcome",
+          "Co wykonano, jaki był stwierdzony rezultat. Informacje niepotwierdzone oznacz wyraźnie."
+        ],
+        [
+          "Follow-up",
+          "Co pozostaje do sprawdzenia lub uzupełnienia. Nie ogłaszaj przyczyny, jeśli nie jest potwierdzona."
+        ]
+      ],
+      "grammar": [
+        [
+          "Passive Voice: be + past participle",
+          "Active: The technician checked the device. Passive: The device was checked by the technician. Jeśli wykonawca nie jest istotny lub nieznany, pomiń by…"
+        ],
+        [
+          "Past Simple vs Past Continuous",
+          "The class was taking place when the equipment stopped working. Tło: was taking place; zdarzenie: stopped."
+        ],
+        [
+          "Reported information",
+          "A witness reported that… oznacza relację, a nie dowód. The cause has not been established oznacza, że nie ustalono przyczyny."
+        ],
+        [
+          "Accountability",
+          "The supervisor suspended the exercise. Strona czynna wskazuje wykonawcę, jeśli jego rola ma znaczenie. Nie używaj biernej do ukrywania odpowiedzialności."
+        ]
+      ],
+      "links": [
+        "passive",
+        "passive-tenses",
+        "past-simple",
+        "past-continuous",
+        "reported-statements"
+      ],
+      "phrases": [
+        [
+          "The incident occurred at…",
+          "Do zdarzenia doszło w/na…"
+        ],
+        [
+          "The issue was reported by…",
+          "Problem zgłosił/a…"
+        ],
+        [
+          "According to the initial report,…",
+          "Według wstępnego zgłoszenia…"
+        ],
+        [
+          "The equipment was inspected.",
+          "Sprzęt został sprawdzony."
+        ],
+        [
+          "The exercise was suspended.",
+          "Ćwiczenie zostało przerwane."
+        ],
+        [
+          "No injuries were reported.",
+          "Nie zgłoszono obrażeń (nie to samo co: nie było obrażeń)."
+        ],
+        [
+          "The condition of the equipment was documented.",
+          "Udokumentowano stan sprzętu."
+        ],
+        [
+          "The cause has not yet been established.",
+          "Przyczyna nie została jeszcze ustalona."
+        ],
+        [
+          "Further inspection is required.",
+          "Wymagana jest dalsza kontrola."
+        ],
+        [
+          "The incident was recorded in the training log.",
+          "Zdarzenie odnotowano w dzienniku szkolenia."
+        ]
+      ],
+      "mistakes": [
+        [
+          "The stupid machine went crazy.",
+          "The display stopped responding.",
+          "Zamiast emocji opisz konkretną obserwację."
+        ],
+        [
+          "The incident was happened in Room 4.",
+          "The incident occurred in Room 4.",
+          "Occur i happen są czasownikami nieprzechodnimi."
+        ],
+        [
+          "The equipment was broke.",
+          "The equipment was damaged.",
+          "Po be w stronie biernej potrzebujesz past participle: broken/damaged."
+        ],
+        [
+          "There were definitely no injuries.",
+          "No injuries were reported.",
+          "Jeżeli masz tylko zgłoszenia, nie twierdź więcej, niż wynika z informacji."
+        ]
+      ],
+      "modelTitle": "Training equipment malfunction — fictional classroom case",
+      "model": [
+        [
+          "Dane",
+          "Incident: Training equipment malfunction\nDate: 16 December 2026\nLocation: Training Room 4\nPrepared by: A. Morgan"
+        ],
+        [
+          "Initial information",
+          "During a classroom simulation, the instructor noticed that the exercise display had stopped responding. The issue was reported to the training coordinator."
+        ],
+        [
+          "Sequence of events",
+          "The instructor suspended the exercise. The affected display was inspected by a technician, and its condition was documented. The remaining training materials were not affected."
+        ],
+        [
+          "Outcome",
+          "The students completed an alternative classroom activity. No injuries were reported. The faulty display was recorded in the equipment log."
+        ],
+        [
+          "Follow-up",
+          "The cause of the malfunction has not yet been established. A technical assessment is pending, and the findings will be added to the incident record when available."
+        ]
+      ],
+      "task": "Raport o fikcyjnym incydencie szkoleniowym: podczas ćwiczenia projektor przestał działać; prowadzący zgłosił problem; zajęcia kontynuowano przy użyciu materiałów papierowych; przyczyny nie ustalono. 90–140 słów. Nie dodawaj nieznanych faktów.",
+      "checklist": [
+        "Podaję miejsce, datę i rodzaj zdarzenia, jeśli są dostępne.",
+        "Opisuję wydarzenia chronologicznie i bez emocji.",
+        "Stosuję stronę bierną tam, gdzie istotne jest działanie lub przedmiot.",
+        "Odróżniam potwierdzone fakty od informacji wymagających sprawdzenia."
+      ],
+      "quiz": [
+        [
+          "W którym zdaniu pasywna konstrukcja jest poprawna?",
+          [
+            "The incident was occurred yesterday.",
+            "The equipment was inspected yesterday.",
+            "The equipment inspected yesterday."
+          ],
+          1,
+          "Equipment + was + inspected. Jeśli ważne, dodaj wykonawcę z by."
+        ],
+        [
+          "Które zdanie nie wykracza poza to, co wiadomo?",
+          [
+            "The technician definitely caused the failure.",
+            "No injuries were reported.",
+            "The failure was obviously caused by negligence."
+          ],
+          1,
+          "To informacja o zgłoszeniach, a nie przypuszczenie."
+        ]
+      ]
+    },
+    {
+      "id": "formal-report",
+      "group": "reporting",
+      "title": "Formal Report",
+      "pl": "Raport analityczny",
+      "desc": "Ocena sytuacji na podstawie ustaleń oraz zalecenia.",
+      "motto": "Miksujesz album: nie kręcisz gałkami losowo, tylko pokazujesz, co działa i co poprawić.",
+      "intro": "Raport analityczny odpowiada na pytania: co sprawdziliśmy, czego się dowiedzieliśmy i co z tego wynika? W przeciwieństwie do incident report nie musi opisywać jednego zdarzenia. To uporządkowana analiza, w której dowody prowadzą do wniosków, a wnioski do zaleceń. Każde zalecenie musi mieć powód.",
+      "purpose": "Ocena kursu, materiałów, wyników ankiety, organizacji ćwiczeń lub projektu. Jeśli dane pochodzą z ograniczonej próby, zaznacz to i nie uogólniaj.",
+      "structure": [
+        [
+          "Title & purpose",
+          "Tytuł i cel: The purpose of this report is to assess…"
+        ],
+        [
+          "Method / scope",
+          "Źródła, okres, liczebność próby, ograniczenia. Jak uzyskano informacje?"
+        ],
+        [
+          "Findings",
+          "Fakty i obserwacje, często w podsekcjach. Pokaż mocne i słabe strony."
+        ],
+        [
+          "Conclusion",
+          "Zwięzła interpretacja ustaleń, bez dokładania nowych danych."
+        ],
+        [
+          "Recommendations",
+          "Konkretne, wykonalne działania wynikające z ustaleń."
+        ]
+      ],
+      "grammar": [
+        [
+          "Passive Voice",
+          "A questionnaire was completed by 24 students. Podkreśla metodę i próbę."
+        ],
+        [
+          "Linking evidence",
+          "However, whereas, in addition, therefore. Spójniki pokazują relacje, a nie tylko dodają profesjonalnego brzmienia."
+        ],
+        [
+          "Modals",
+          "The materials should be revised. Could i may pozwalają przedstawić ostrożną możliwość; should – zalecenie."
+        ],
+        [
+          "Objective language",
+          "The findings suggest… zamiast This proves… gdy dane są ograniczone."
+        ]
+      ],
+      "links": [
+        "passive",
+        "passive-modals",
+        "modals-obligation",
+        "modals-possibility",
+        "comparisons"
+      ],
+      "phrases": [
+        [
+          "The purpose of this report is to assess…",
+          "Celem raportu jest ocena…"
+        ],
+        [
+          "The report is based on…",
+          "Raport opiera się na…"
+        ],
+        [
+          "The findings indicate that…",
+          "Ustalenia wskazują, że…"
+        ],
+        [
+          "The majority of respondents…",
+          "Większość respondentów…"
+        ],
+        [
+          "A significant concern was…",
+          "Istotnym problemem było…"
+        ],
+        [
+          "In contrast,…",
+          "Natomiast…"
+        ],
+        [
+          "The results should be interpreted with caution.",
+          "Wyniki należy interpretować ostrożnie."
+        ],
+        [
+          "It is recommended that…",
+          "Zaleca się, aby…"
+        ],
+        [
+          "Priority should be given to…",
+          "Pierwszeństwo należy nadać…"
+        ],
+        [
+          "The findings suggest a need for…",
+          "Ustalenia wskazują na potrzebę…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "Everybody loved the course!",
+          "Eighteen of the 24 respondents rated the course positively.",
+          "Policz, zamiast uogólniać."
+        ],
+        [
+          "In my opinion the course was super.",
+          "The feedback was generally positive.",
+          "Raport skupia się na danych, nie luźnej opinii autora."
+        ],
+        [
+          "The materials should revised.",
+          "The materials should be revised.",
+          "Po should strona bierna to be + past participle."
+        ],
+        [
+          "Students want more activities. Therefore, buy new desks.",
+          "Students requested more speaking tasks. Therefore, additional speaking tasks should be included.",
+          "Zalecenie musi wynikać z ustaleń."
+        ]
+      ],
+      "modelTitle": "Evaluation of an English-language training workshop",
+      "model": [
+        [
+          "Purpose",
+          "This report evaluates a workshop on professional English for emergency services and identifies areas for improvement."
+        ],
+        [
+          "Method",
+          "An anonymous questionnaire was completed by 24 participants immediately after the workshop. The findings reflect the views of this group only."
+        ],
+        [
+          "Findings",
+          "Eighteen participants rated the workshop as useful or very useful. The role-play activities received positive feedback. However, nine respondents indicated that they needed additional time to complete the written report task. Six participants requested more examples of formal correspondence."
+        ],
+        [
+          "Conclusion",
+          "The workshop was generally well received, although the writing component would benefit from clearer models and additional practice time."
+        ],
+        [
+          "Recommendations",
+          "It is recommended that two annotated model texts be added to the workshop materials. In addition, the report-writing task should be allocated a longer session. A follow-up questionnaire could be used to assess whether these changes are effective."
+        ]
+      ],
+      "task": "Na podstawie fikcyjnej ankiety: 20 respondentów, 15 zadowolonych z kursu, 8 chce więcej konwersacji, 6 potrzebuje przykładów pisania. Napisz raport z dwoma zaleceniami. 130–180 słów.",
+      "checklist": [
+        "Cel i metoda są jasne.",
+        "Dane są zgodne z zadaniem (nie traktuję 8 i 6 jako rozłącznych grup bez informacji).",
+        "Wnioski wynikają z ustaleń.",
+        "Zalecenia są precyzyjne, nie przypadkowe."
+      ],
+      "quiz": [
+        [
+          "Które zdanie najlepiej pokazuje ustalenie?",
+          [
+            "Everyone absolutely loved the workshop.",
+            "Eighteen of 24 participants rated it positively.",
+            "I think it was awesome."
+          ],
+          1,
+          "Liczba i próba określają zakres twierdzenia."
+        ],
+        [
+          "Co pasuje do zaleceń raportu?",
+          [
+            "The examples should be revised.",
+            "The examples should revised.",
+            "The examples should to revise."
+          ],
+          0,
+          "Strona bierna po modalu: should be + past participle."
+        ]
+      ]
+    },
+    {
+      "id": "activity-report",
+      "group": "reporting",
+      "title": "Activity Report",
+      "pl": "Sprawozdanie z działań",
+      "desc": "Podsumowanie tego, co zostało zaplanowane, wykonane i osiągnięte.",
+      "motto": "Setlista po koncercie: co graliśmy, co wyszło i co zostaje do następnej próby.",
+      "intro": "Sprawozdanie skupia się na działaniach w określonym okresie. Nie jest tym samym co raport o incydencie: nie szukasz przebiegu jednego problemu. Pokazujesz realizację planu, udział, rezultaty, trudności i dalsze kroki. W angielskim zależnie od kontekstu spotkasz activity report, progress report albo after-action report; tu ćwiczymy zwykłe sprawozdanie z projektu lub szkolenia.",
+      "purpose": "Po warsztatach, semestrze, projekcie studenckim, ćwiczeniu edukacyjnym lub w trakcie realizacji projektu.",
+      "structure": [
+        [
+          "Title & reporting period",
+          "Co obejmuje dokument i jaki okres."
+        ],
+        [
+          "Objectives",
+          "Co planowano osiągnąć? Unikaj ogólników."
+        ],
+        [
+          "Activities completed",
+          "Co faktycznie zrealizowano: zakres, liczby, uczestnicy."
+        ],
+        [
+          "Results & difficulties",
+          "Co osiągnięto i jakie ograniczenia wystąpiły. Oddziel wykonanie zadania od skuteczności."
+        ],
+        [
+          "Next steps",
+          "Co pozostaje do wykonania, kto odpowiada za dalszy etap (jeśli znany)."
+        ]
+      ],
+      "grammar": [
+        [
+          "Past Simple",
+          "On 10 December, the team completed… – zakończony etap i określona data."
+        ],
+        [
+          "Present Perfect",
+          "To date, we have completed three modules. Dotychczasowy wynik w otwartym okresie."
+        ],
+        [
+          "Passive + numbers",
+          "Three sessions were delivered. Na pierwszym planie jest liczba przeprowadzonych zajęć."
+        ],
+        [
+          "Future arrangements",
+          "The team will review… / A review is planned for… – dalszy krok, nie już osiągnięty rezultat."
+        ]
+      ],
+      "links": [
+        "past-simple",
+        "present-perfect",
+        "passive",
+        "future"
+      ],
+      "phrases": [
+        [
+          "This report covers the period from… to…",
+          "Sprawozdanie obejmuje okres od… do…"
+        ],
+        [
+          "The main objective was to…",
+          "Głównym celem było…"
+        ],
+        [
+          "The following activities were completed:",
+          "Zrealizowano następujące działania:"
+        ],
+        [
+          "A total of… participants attended.",
+          "Łącznie uczestniczyło… osób."
+        ],
+        [
+          "To date, the team has completed…",
+          "Dotychczas zespół ukończył…"
+        ],
+        [
+          "The session was attended by…",
+          "W zajęciach uczestniczyło…"
+        ],
+        [
+          "The main challenge was…",
+          "Główną trudnością było…"
+        ],
+        [
+          "The planned objectives were partially achieved.",
+          "Zaplanowane cele osiągnięto częściowo."
+        ],
+        [
+          "The remaining tasks are scheduled for…",
+          "Pozostałe zadania zaplanowano na…"
+        ],
+        [
+          "The next stage will focus on…",
+          "Kolejny etap skupi się na…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "We made a training.",
+          "We conducted a training session.",
+          "Conduct/deliver/run a training session; attend a session jako uczestnik."
+        ],
+        [
+          "We achieved everything perfectly.",
+          "All three planned sessions were delivered; learning outcomes have not yet been evaluated.",
+          "Realizacja działań nie jest automatycznie dowodem sukcesu edukacyjnego."
+        ],
+        [
+          "In November, we have completed two workshops.",
+          "In November, we completed two workshops.",
+          "Zakończony okres: Past Simple."
+        ],
+        [
+          "The next workshop was planned next month.",
+          "The next workshop is scheduled for next month.",
+          "Nie myl tego, co zrealizowano, z planem."
+        ]
+      ],
+      "modelTitle": "December English workshop activity report",
+      "model": [
+        [
+          "Reporting period",
+          "Reporting period: 1–18 December 2026\nProject: Professional English Workshops"
+        ],
+        [
+          "Objectives",
+          "The main objective was to provide students with practice in formal correspondence, incident reporting and teamwork."
+        ],
+        [
+          "Activities completed",
+          "Three ninety-minute workshops were delivered. A total of 18 students took part in the programme. Students prepared formal emails, wrote short reports and completed a group communication task."
+        ],
+        [
+          "Results & difficulties",
+          "All planned sessions were completed, and 16 students submitted all three written tasks. Two students have not yet submitted the final report. The main challenge was the limited time available for individual feedback. No conclusions about improvement in proficiency can be drawn until the final assessment has been completed."
+        ],
+        [
+          "Next steps",
+          "The next stage will focus on individual feedback and revision. The two outstanding reports are due in January, and a short assessment is planned for the following session."
+        ]
+      ],
+      "task": "Napisz sprawozdanie z fikcyjnego projektu: 3 warsztaty, 22 uczestników, 19 ukończonych prac, 3 oczekujące, za mało czasu na feedback. Ustal realistyczny następny krok. 120–160 słów.",
+      "checklist": [
+        "Określam okres i cel.",
+        "Oddzielam plan, realizację i wynik.",
+        "Liczby są zgodne ze źródłem.",
+        "Następne kroki są oddzielone od działań wykonanych."
+      ],
+      "quiz": [
+        [
+          "Które zdanie opisuje zakończony etap w zeszłym tygodniu?",
+          [
+            "We have completed the workshop last week.",
+            "We completed the workshop last week.",
+            "We completing the workshop last week."
+          ],
+          1,
+          "Past Simple z last week."
+        ],
+        [
+          "Które zdanie odróżnia wykonanie od efektu?",
+          [
+            "All workshops were delivered, but learning outcomes have not yet been assessed.",
+            "All workshops were delivered, so everyone improved.",
+            "Everyone was successful, obviously."
+          ],
+          0,
+          "Nie można wnioskować o efektach uczenia tylko na podstawie realizacji."
+        ]
+      ]
+    },
+    {
+      "id": "data-analysis",
+      "group": "reporting",
+      "title": "Data & Chart Analysis",
+      "pl": "Analiza wykresów, tabel i danych",
+      "desc": "Opisuj trendy, porównuj liczby i wyciągaj ostrożne wnioski.",
+      "motto": "Wykres ma swój riff. Znajdź główny motyw, zamiast grać każdą nutę osobno.",
+      "intro": "Nie przepisuj tabeli w zdaniach. Najpierw przedstaw temat, jednostkę, zakres i okres. Potem znajdź główny trend, największe różnice i wyjątki. Dopiero wtedy wybierz liczby, które go ilustrują. Analiza danych to nie zgadywanie przyczyn. Gdy dwie rzeczy rosną razem, nie znaczy to automatycznie, że jedna powoduje drugą.",
+      "purpose": "Opis wykresów na zajęciach, podsumowanie ankiet, prezentacji wyników albo raportów. Wskaźniki i dane poniżej są fikcyjne, przeznaczone do ćwiczeń.",
+      "structure": [
+        [
+          "Introduction",
+          "The chart shows… – co przedstawia, jaka jednostka i jaki okres."
+        ],
+        [
+          "Overview",
+          "Ogólny obraz w 1–2 zdaniach: trend, najwyższa/najniższa kategoria, wyjątkowa zmiana."
+        ],
+        [
+          "Key comparisons",
+          "Wybierz ważne liczby. Porównaj like with like: ten sam wskaźnik, okres i jednostki."
+        ],
+        [
+          "Interpretation / limitations",
+          "Nie wymyślaj przyczyny. Wskaż ograniczenia, jeśli zadanie tego wymaga."
+        ]
+      ],
+      "grammar": [
+        [
+          "Trend verbs",
+          "Rise, increase, grow, fall, decrease, decline, remain stable, peak. A rise to 80% to wartość końcowa, a rise by 10 percentage points to wielkość zmiany."
+        ],
+        [
+          "Percentages vs percentage points",
+          "Z 40% do 70% to wzrost o 30 punktów procentowych, czyli względnie o (70–40)/40 × 100 = 75%. Nie mów po prostu increased by 30%."
+        ],
+        [
+          "Comparatives",
+          "Module B had a higher completion rate than Module A. Nearly twice as high ≠ twice as high."
+        ],
+        [
+          "Tenses & caution",
+          "Past Simple dla zakończonego okresu; Present Simple w The chart shows…; may/suggest do ostrożnej interpretacji."
+        ]
+      ],
+      "links": [
+        "comparisons",
+        "past-simple",
+        "simple",
+        "modals-possibility"
+      ],
+      "phrases": [
+        [
+          "The chart illustrates…",
+          "Wykres przedstawia…"
+        ],
+        [
+          "Overall, the rate increased.",
+          "Ogólnie wskaźnik wzrósł."
+        ],
+        [
+          "rose from 40% to 70%",
+          "wzrósł z 40% do 70%"
+        ],
+        [
+          "increased by 30 percentage points",
+          "wzrósł o 30 punktów procentowych"
+        ],
+        [
+          "peaked at 80%",
+          "osiągnął najwyższy poziom 80%"
+        ],
+        [
+          "remained unchanged at 60%",
+          "pozostał bez zmian na poziomie 60%"
+        ],
+        [
+          "fell slightly / sharply",
+          "nieznacznie / gwałtownie spadł"
+        ],
+        [
+          "whereas / by contrast",
+          "podczas gdy / natomiast"
+        ],
+        [
+          "accounted for 25% of the total",
+          "stanowił 25% całości"
+        ],
+        [
+          "was approximately twice as high as…",
+          "był około dwa razy tak wysoki jak…"
+        ],
+        [
+          "The figures suggest…, but do not establish…",
+          "Dane sugerują…, ale nie dowodzą…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "It increased by 70% (from 40% to 70%).",
+          "It increased to 70%, a rise of 30 percentage points.",
+          "By = wielkość zmiany, to = wartość końcowa."
+        ],
+        [
+          "In February the rate was more higher.",
+          "In February the rate was higher.",
+          "Nie łącz more z końcówką -er."
+        ],
+        [
+          "The chart proves that the new teacher is better.",
+          "The chart shows a higher completion rate; it does not identify the cause.",
+          "Korelacja i różnica nie dowodzą przyczyny."
+        ],
+        [
+          "The rate grew up to 80%.",
+          "The rate rose to 80%.",
+          "Grow up odnosi się głównie do dorastania; do wykresu użyj rose/increased."
+        ]
+      ],
+      "chart": {
+        "title": "Odsetek studentów oddających pracę w terminie",
+        "subtitle": "Fikcyjne dane dydaktyczne · styczeń–maj 2026",
+        "unit": "%",
+        "scale": 100,
+        "rows": [
+          [
+            "January",
+            40
+          ],
+          [
+            "February",
+            60
+          ],
+          [
+            "March",
+            60
+          ],
+          [
+            "April",
+            80
+          ],
+          [
+            "May",
+            70
+          ]
+        ],
+        "note": "W każdym miesiącu wskaźnik jest odsetkiem studentów w danym miesiącu, nie liczbą osób. Nie podano wielkości grup."
+      },
+      "modelTitle": "Analysis of assignment completion rates",
+      "model": [
+        [
+          "Introduction",
+          "The chart shows the percentage of students who submitted their assignments on time between January and May 2026."
+        ],
+        [
+          "Overview",
+          "Overall, the completion rate increased over the period, although there was a decline in the final month."
+        ],
+        [
+          "Details",
+          "The rate rose from 40% in January to 60% in February and remained unchanged in March. It then reached its highest point of 80% in April, twice the January rate. In May, the figure fell by 10 percentage points to 70%. Despite this decline, the May rate was still 30 percentage points higher than in January."
+        ],
+        [
+          "Interpretation",
+          "These figures indicate an overall improvement in timely submission rates during the period. However, the chart does not explain the reason for the changes or show how many students were included each month."
+        ]
+      ],
+      "task": "Opisz przykładowy drugi zestaw danych: liczba ukończonych modułów w kolejnych tygodniach: 10, 15, 15, 25, 20. Wskaż trend, szczyt, okres stabilności i końcowy spadek. 90–130 słów. Tu jednostką jest liczba modułów, nie procent.",
+      "checklist": [
+        "Podaję wskaźnik, jednostkę i okres.",
+        "Zaczynam od ogólnego trendu, potem wybieram istotne wartości.",
+        "Rozróżniam by i to, procenty i punkty procentowe.",
+        "Nie twierdzę, że znam przyczynę, jeśli wykres jej nie podaje."
+      ],
+      "quiz": [
+        [
+          "Z 40% do 70%: który opis jest poprawny?",
+          [
+            "It increased by 30 percentage points.",
+            "It increased by 70 percentage points.",
+            "It increased by 30%."
+          ],
+          0,
+          "70 minus 40 to 30 punktów procentowych. Względny wzrost wynosi 75%."
+        ],
+        [
+          "Z 80% do 70% w maju: które zdanie jest prawdziwe?",
+          [
+            "The rate fell to 10%.",
+            "The rate fell by 10 percentage points to 70%.",
+            "The rate remained stable."
+          ],
+          1,
+          "By opisuje zmianę, to – końcową wartość."
+        ]
+      ]
+    },
+    {
+      "id": "proposal",
+      "group": "professional",
+      "title": "Proposal",
+      "pl": "Propozycja projektu lub usprawnienia",
+      "desc": "Przekonaj odbiorcę, że warto wprowadzić konkretną zmianę.",
+      "motto": "Chcesz zorganizować festiwal? Najpierw musisz przekonać kogoś do sceny, terminu i budżetu.",
+      "intro": "Proposal to tekst skierowany w przyszłość. Raport pyta przede wszystkim: czego się dowiedzieliśmy? Propozycja: co zrobimy i dlaczego warto? Nawet najlepszy pomysł potrzebuje konkretnego planu, realistycznych korzyści i informacji o tym, czego wymaga.",
+      "purpose": "Zaproponowanie nowego warsztatu, materiału, projektu lub zmiany organizacyjnej. Odbiorca może zdecydować o przyjęciu, modyfikacji albo odrzuceniu propozycji.",
+      "structure": [
+        [
+          "Title & aim",
+          "Co proponujesz i w jakim celu."
+        ],
+        [
+          "Background / need",
+          "Problem lub potrzeba; jeśli masz dane, wykorzystaj je."
+        ],
+        [
+          "Proposed solution",
+          "Na czym polega pomysł: zakres, odbiorcy, działanie."
+        ],
+        [
+          "Resources & implementation",
+          "Czas, materiały, odpowiedzialność – nie obiecuj nieznanego budżetu."
+        ],
+        [
+          "Expected benefits & recommendation",
+          "Realistyczne przewidywane korzyści i decyzja, o którą prosisz."
+        ]
+      ],
+      "grammar": [
+        [
+          "Modals",
+          "Could be introduced / should be considered. Możliwość i rekomendacja zamiast gwarancji."
+        ],
+        [
+          "First Conditional",
+          "If the pilot is successful, we will consider expanding it. Warunek dotyczący przyszłości."
+        ],
+        [
+          "Second Conditional",
+          "If we introduced a weekly session, students would have more time to practise. Hipotetyczny scenariusz."
+        ],
+        [
+          "Persuasive but precise",
+          "The proposal would provide more opportunities to practise – nie obiecuj, że każdy na pewno poprawi wynik."
+        ]
+      ],
+      "links": [
+        "first",
+        "second",
+        "modals-possibility",
+        "modals-obligation",
+        "passive-modals"
+      ],
+      "phrases": [
+        [
+          "The aim of this proposal is to…",
+          "Celem propozycji jest…"
+        ],
+        [
+          "There is a need for…",
+          "Istnieje potrzeba…"
+        ],
+        [
+          "It is proposed that…",
+          "Proponuje się, aby…"
+        ],
+        [
+          "The initiative would involve…",
+          "Inicjatywa obejmowałaby…"
+        ],
+        [
+          "The project could be implemented in two stages.",
+          "Projekt można byłoby wdrożyć w dwóch etapach."
+        ],
+        [
+          "The main resources required are…",
+          "Najważniejsze potrzebne zasoby to…"
+        ],
+        [
+          "The initial cost would depend on…",
+          "Koszt początkowy zależałby od…"
+        ],
+        [
+          "This would enable participants to…",
+          "Umożliwiłoby to uczestnikom…"
+        ],
+        [
+          "A pilot session is recommended.",
+          "Zaleca się zajęcia pilotażowe."
+        ],
+        [
+          "I recommend that the proposal be considered.",
+          "Zalecam rozważenie propozycji."
+        ]
+      ],
+      "mistakes": [
+        [
+          "We should do something cool.",
+          "A weekly 30-minute writing workshop should be introduced.",
+          "Opisz konkretne działanie."
+        ],
+        [
+          "This will make every student fluent.",
+          "This would provide additional opportunities to practise speaking.",
+          "Korzyść realistyczna, nie gwarancja."
+        ],
+        [
+          "If we will get approval, we will start.",
+          "If we get approval, we will start.",
+          "W typowym First Conditional po if użyj Present Simple."
+        ]
+      ],
+      "modelTitle": "Proposal for a peer-writing workshop",
+      "model": [
+        [
+          "Aim",
+          "The aim of this proposal is to introduce a short peer-writing workshop for first-year students."
+        ],
+        [
+          "Background",
+          "Students currently practise formal correspondence and report writing during regular classes. However, the available classroom time limits opportunities for individual feedback."
+        ],
+        [
+          "Proposed solution",
+          "It is proposed that a thirty-minute optional workshop be organised once a month. Participants would exchange short texts, compare them with annotated models and use a checklist to provide constructive feedback."
+        ],
+        [
+          "Implementation",
+          "The initiative could be introduced as a two-month pilot. A classroom, sample texts and printed or digital checklists would be required. The organiser would need to confirm availability before setting the dates."
+        ],
+        [
+          "Expected benefits",
+          "The workshop would provide additional practice and encourage students to identify common writing errors independently. If the pilot is successful, further sessions could be considered."
+        ],
+        [
+          "Recommendation",
+          "I recommend that the two-month pilot be approved and evaluated through anonymous participant feedback."
+        ]
+      ],
+      "task": "Zaproponuj jednodniowe warsztaty z angielskiego zawodowego. Określ potrzebę, program, zasoby, oczekiwane korzyści i sposób oceny. 130–180 słów.",
+      "checklist": [
+        "Określam konkretny cel i potrzebę.",
+        "Mój plan jest realistyczny.",
+        "Korzyści wynikają z proponowanych działań.",
+        "Wyjaśniam, o jaką decyzję proszę."
+      ],
+      "quiz": [
+        [
+          "Które zdanie pasuje do propozycji?",
+          [
+            "The workshop would provide extra writing practice.",
+            "Every participant will definitely pass the exam.",
+            "The workshop was delivered yesterday."
+          ],
+          0,
+          "Would wskazuje przewidywaną korzyść bez nieuzasadnionej gwarancji."
+        ],
+        [
+          "Wybierz poprawny First Conditional.",
+          [
+            "If we receive approval, we will organise a pilot.",
+            "If we will receive approval, we organise a pilot.",
+            "If we received approval, we will organise a pilot."
+          ],
+          0,
+          "If + Present Simple, will + czasownik."
+        ]
+      ]
+    },
+    {
+      "id": "summary",
+      "group": "professional",
+      "title": "Summary & Briefing Note",
+      "pl": "Streszczenie i krótka notatka informacyjna",
+      "desc": "Wybierz kluczowe informacje bez kopiowania całego źródła.",
+      "motto": "Radio edit. Ten sam utwór, ale bez siedmiu minut gitarowej improwizacji.",
+      "intro": "Streszczenie ma zachować sens źródła przy mniejszej objętości. Briefing note idzie o krok dalej: wybiera informacje potrzebne konkretnemu odbiorcy, a czasem wskazuje, jakiej decyzji potrzeba. W obu formach nie dodawaj faktów ani opinii, których nie było w materiale. Jeśli briefing zawiera własne zalecenie, wyraźnie oddziel je od faktów.",
+      "purpose": "Przygotowanie krótkiego omówienia tekstu, protokołu, artykułu lub informacji dla zespołu. Podaj źródło, jeśli jest wymagane, i używaj własnych słów.",
+      "structure": [
+        [
+          "Topic & source",
+          "Nazwij źródło lub temat, ewentualnie datę."
+        ],
+        [
+          "Main point",
+          "Pierwsze zdanie lub nagłówek przedstawia najważniejszą informację."
+        ],
+        [
+          "Key facts",
+          "Wybierz 2–4 ważne informacje; zachowaj liczby, daty i kwalifikatory."
+        ],
+        [
+          "Implications / next step",
+          "W briefingu podaj skutek lub oczekiwaną decyzję, jeśli wynika ze źródła. W samym streszczeniu nie dopisuj własnego zalecenia."
+        ]
+      ],
+      "grammar": [
+        [
+          "Reported Speech",
+          "The author states that… / The coordinator reported that… Przytaczaj sens i przypisuj źródło."
+        ],
+        [
+          "Present Simple",
+          "The report outlines… – opis treści dokumentu; Past Simple dla wcześniejszych zdarzeń."
+        ],
+        [
+          "Paraphrasing",
+          "Zmieniaj strukturę zdania, nie tylko pojedyncze słowa. Zachowuj znaczenie i ważne zastrzeżenia."
+        ],
+        [
+          "Concision",
+          "Usuń przykłady poboczne, powtórzenia i zbędne przymiotniki. Nie usuwaj informacji, która zmienia sens."
+        ]
+      ],
+      "links": [
+        "reported-statements",
+        "simple",
+        "past-simple",
+        "relative-clauses"
+      ],
+      "phrases": [
+        [
+          "The report outlines…",
+          "Raport przedstawia…"
+        ],
+        [
+          "The main issue is…",
+          "Głównym zagadnieniem jest…"
+        ],
+        [
+          "According to the document,…",
+          "Według dokumentu…"
+        ],
+        [
+          "The author emphasises that…",
+          "Autor podkreśla, że…"
+        ],
+        [
+          "The key findings are as follows:",
+          "Najważniejsze ustalenia są następujące:"
+        ],
+        [
+          "The proposal is subject to approval.",
+          "Propozycja wymaga zatwierdzenia."
+        ],
+        [
+          "The figures are preliminary.",
+          "Dane są wstępne."
+        ],
+        [
+          "A decision is required by…",
+          "Decyzja jest potrzebna do…"
+        ],
+        [
+          "In brief,…",
+          "W skrócie…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "The author is absolutely right.",
+          "The author argues that…",
+          "Streszczenie nie służy wyrażaniu Twojej zgody."
+        ],
+        [
+          "The event has been confirmed.",
+          "The event is proposed and is subject to approval.",
+          "Nie zmieniaj propozycji w potwierdzony fakt."
+        ],
+        [
+          "The workshop is in January, and here is my own idea…",
+          "The document proposes a workshop in January.",
+          "Oddziel informację ze źródła od własnych komentarzy."
+        ]
+      ],
+      "source": {
+        "title": "Tekst źródłowy (fikcyjny)",
+        "text": "The college training team is considering an optional English-language workshop in January. The proposal includes a one-hour session for up to twenty students, focusing on incident report writing and formal emails. Two classrooms may be available, but a room has not yet been confirmed. Students have been asked to express interest by 8 January. The coordinator will review the number of responses and decide whether the workshop will take place. No participation fee is currently planned."
+      },
+      "modelTitle": "Briefing note for the student representative",
+      "model": [
+        [
+          "Main point",
+          "Proposed January workshop: the training team is considering a one-hour professional English session for up to twenty students."
+        ],
+        [
+          "Key facts",
+          "• The proposed topics are incident reports and formal emails.\n• The venue has not yet been confirmed.\n• No participation fee is currently planned."
+        ],
+        [
+          "Next step",
+          "Students should register their interest by 8 January. The coordinator will decide whether to run the session after reviewing the responses."
+        ]
+      ],
+      "task": "Na podstawie tekstu źródłowego napisz własne streszczenie (45–65 słów). Nie dodawaj faktów. Następnie przygotuj trzy punkty briefingu dla przedstawiciela grupy.",
+      "checklist": [
+        "Zachowuję najważniejsze informacje, daty i zastrzeżenia.",
+        "Piszę własnymi słowami.",
+        "Nie dodaję oceny ani niepotwierdzonych faktów.",
+        "Briefing ma odbiorcę i jasno wskazany dalszy krok."
+      ],
+      "quiz": [
+        [
+          "Który opis zachowuje status propozycji?",
+          [
+            "The January workshop will definitely take place.",
+            "The training team is considering a January workshop.",
+            "The workshop was cancelled."
+          ],
+          1,
+          "Considering oznacza rozważanie, nie ostateczną decyzję."
+        ],
+        [
+          "Które informacje są prawdziwe na podstawie źródła?",
+          [
+            "The room has been confirmed.",
+            "Students should express interest by 8 January.",
+            "There is a confirmed fee of £20."
+          ],
+          1,
+          "Termin jest podany; sala i opłata nie zostały potwierdzone."
+        ]
+      ]
+    },
+    {
+      "id": "instructions",
+      "group": "professional",
+      "title": "Instructions & Procedure",
+      "pl": "Instrukcja i procedura",
+      "desc": "Pisz działania w jasnej kolejności, bez niepotrzebnej dwuznaczności.",
+      "motto": "Jak instrukcja podłączenia sprzętu przed koncertem: każdy krok ma być czytelny.",
+      "intro": "Instrukcja ma być wykonana, a nie podziwiana. Krótkie, jednoznaczne kroki i właściwa kolejność są ważniejsze niż efektowny język. W dokumentach zawodowych odróżniaj wymaganie must od zalecenia should i opcji may. Poniższe przykłady dotyczą zwykłych czynności administracyjnych, nie procedur ratowniczych.",
+      "purpose": "Instrukcje dotyczące korzystania z platformy, przesyłania dokumentów lub realizowania zadania. Rzeczywiste instrukcje bezpieczeństwa muszą wynikać z zatwierdzonych procedur.",
+      "structure": [
+        [
+          "Title & purpose",
+          "Co odbiorca ma wykonać i jaki ma być efekt."
+        ],
+        [
+          "Requirements",
+          "Co jest potrzebne, np. dostęp do platformy, format pliku."
+        ],
+        [
+          "Steps",
+          "Numerowane kroki w kolejności; każdy zaczyna się czasownikiem."
+        ],
+        [
+          "Conditions / exceptions",
+          "If… / If you cannot… – kiedy zastosować inną ścieżkę."
+        ],
+        [
+          "Completion check",
+          "Skąd użytkownik wie, że zakończył zadanie?"
+        ]
+      ],
+      "grammar": [
+        [
+          "Imperatives",
+          "Open, select, enter, check, submit. Tryb rozkazujący w instrukcji jest naturalny."
+        ],
+        [
+          "Modals",
+          "You must include… = obowiązek; you should check… = zalecenie; you may… = możliwość/pozwolenie."
+        ],
+        [
+          "Conditional clauses",
+          "If the file is too large, contact the coordinator. Warunek + instrukcja."
+        ],
+        [
+          "Passive wording",
+          "The file must be submitted by Friday. Obowiązek, gdy wykonawca wynika z kontekstu."
+        ]
+      ],
+      "links": [
+        "modals-obligation",
+        "modals-possibility",
+        "first",
+        "zero",
+        "passive-modals"
+      ],
+      "phrases": [
+        [
+          "Before you begin, ensure that…",
+          "Przed rozpoczęciem upewnij się, że…"
+        ],
+        [
+          "Open the submission page.",
+          "Otwórz stronę przesyłania prac."
+        ],
+        [
+          "Select the appropriate option.",
+          "Wybierz odpowiednią opcję."
+        ],
+        [
+          "Enter the required information.",
+          "Wprowadź wymagane informacje."
+        ],
+        [
+          "Make sure that…",
+          "Upewnij się, że…"
+        ],
+        [
+          "Do not include…",
+          "Nie dołączaj…"
+        ],
+        [
+          "Once you have completed…",
+          "Po ukończeniu…"
+        ],
+        [
+          "If an error message appears,…",
+          "Jeśli pojawi się komunikat o błędzie…"
+        ],
+        [
+          "Check that the confirmation message is displayed.",
+          "Sprawdź, czy wyświetlił się komunikat potwierdzający."
+        ],
+        [
+          "You must / should / may…",
+          "Musisz / powinieneś / możesz…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "You must to upload the file.",
+          "You must upload the file.",
+          "Po must użyj podstawowej formy bez to."
+        ],
+        [
+          "Do the thing and send it somehow.",
+          "Upload the completed PDF to the submission page.",
+          "Opisuj działanie, obiekt i miejsce."
+        ],
+        [
+          "You can submit before Friday. (gdy to obowiązkowy termin)",
+          "You must submit the file by Friday.",
+          "Can wyraża możliwość, must – obowiązek."
+        ],
+        [
+          "Click everything.",
+          "Select the module, then click Submit.",
+          "Każdy krok ma być konkretny i w kolejności."
+        ]
+      ],
+      "modelTitle": "Submitting a writing assignment — fictional learning platform",
+      "model": [
+        [
+          "Purpose",
+          "Use the following steps to submit a completed writing assignment for review."
+        ],
+        [
+          "Requirements",
+          "You must have access to the course platform and a completed PDF file. The file name must include the assignment number."
+        ],
+        [
+          "Steps",
+          "1. Open the course platform and select the correct module.\n2. Open the assignment submission page.\n3. Upload the PDF file and check that the correct file is displayed.\n4. Review the assignment number and select Submit."
+        ],
+        [
+          "Exceptions",
+          "If an error message appears, note the message and contact the course coordinator. Do not send duplicate submissions unless requested."
+        ],
+        [
+          "Completion check",
+          "Check that the submission status reads 'Submitted'. Keep the confirmation for your records."
+        ]
+      ],
+      "task": "Napisz instrukcję dla kolegi, który po raz pierwszy ma przesłać prezentację na fikcyjną platformę kursu. Podaj wymagania, 4 kroki, warunek i sposób potwierdzenia. 80–120 słów.",
+      "checklist": [
+        "Każdy krok zaczyna się jasnym czasownikiem.",
+        "Kroki są w logicznej kolejności.",
+        "Must i should mają właściwe znaczenie.",
+        "Wiadomo, kiedy zadanie zostało zakończone."
+      ],
+      "quiz": [
+        [
+          "Które zdanie precyzyjnie wyraża obowiązek?",
+          [
+            "You may attach the PDF.",
+            "You should probably attach the PDF.",
+            "You must attach the PDF."
+          ],
+          2,
+          "Must wskazuje wymaganie, may pozwolenie, should zalecenie."
+        ],
+        [
+          "Które zdanie ma poprawną konstrukcję?",
+          [
+            "You must to select the module.",
+            "Select the correct module.",
+            "You must selecting the module."
+          ],
+          1,
+          "Imperative zaczyna się podstawową formą czasownika."
+        ]
+      ]
+    },
+    {
+      "id": "opinion-essay",
+      "group": "professional",
+      "title": "Opinion Essay",
+      "pl": "Rozprawka argumentacyjna",
+      "desc": "Stanowisko, argumenty, przykłady i logiczny wniosek.",
+      "motto": "Nie wystarczy powiedzieć: Metallica jest najlepsza. Musisz jeszcze wyjaśnić dlaczego.",
+      "intro": "Rozprawka to uporządkowana argumentacja. Każdy akapit jest jak riff: ma główny motyw, rozwinięcie i sens w całym utworze. W opinion essay podaj stanowisko i je uzasadnij. W eseju for and against przedstaw obie strony i zakończ zgodnie z poleceniem; nie zakładaj, że wszystkie egzaminy wymagają identycznego układu.",
+      "purpose": "Gdy zadanie wymaga oceny poglądu, argumentów za i przeciw lub odpowiedzi na pytanie. Czytaj dokładnie polecenie i kryteria oceny.",
+      "structure": [
+        [
+          "Introduction",
+          "Przedstaw temat własnymi słowami. Zajmij stanowisko, jeśli tego wymaga typ eseju."
+        ],
+        [
+          "Body 1",
+          "Argument → wyjaśnienie → przykład → powiązanie z tematem. Jeden główny argument w akapicie."
+        ],
+        [
+          "Body 2",
+          "Drugi argument lub kontrargument i odpowiedź na niego. Unikaj powtarzania pierwszego."
+        ],
+        [
+          "Conclusion",
+          "Wniosek wynikający z argumentów. Bez nowych przykładów i twierdzeń."
+        ]
+      ],
+      "grammar": [
+        [
+          "Linkers",
+          "Firstly, moreover, however, nevertheless, consequently, therefore. Wybierz na podstawie związku logicznego, nie długości słowa."
+        ],
+        [
+          "While / whereas",
+          "While online learning is flexible, in-person learning offers immediate interaction. Kontrast."
+        ],
+        [
+          "Examples & caution",
+          "For instance… / This may… – przykłady uzasadniają argument, a modale pomagają nie uogólniać."
+        ],
+        [
+          "Conditionals",
+          "If students receive regular feedback, they can identify common errors. Warunek i potencjalny rezultat."
+        ]
+      ],
+      "links": [
+        "modals-possibility",
+        "first",
+        "second",
+        "comparisons",
+        "relative-clauses"
+      ],
+      "phrases": [
+        [
+          "There is ongoing debate about…",
+          "Trwa dyskusja na temat…"
+        ],
+        [
+          "It is often argued that…",
+          "Często utrzymuje się, że…"
+        ],
+        [
+          "From my perspective,…",
+          "Z mojego punktu widzenia…"
+        ],
+        [
+          "One major advantage is that…",
+          "Jedną z głównych zalet jest to, że…"
+        ],
+        [
+          "This is particularly relevant because…",
+          "Jest to szczególnie istotne, ponieważ…"
+        ],
+        [
+          "For instance,…",
+          "Na przykład…"
+        ],
+        [
+          "Nevertheless,…",
+          "Niemniej jednak…"
+        ],
+        [
+          "Although this argument has merit,…",
+          "Choć argument ten ma wartość…"
+        ],
+        [
+          "Consequently,…",
+          "W konsekwencji…"
+        ],
+        [
+          "Taking these points into account,…",
+          "Biorąc te kwestie pod uwagę…"
+        ],
+        [
+          "To conclude,…",
+          "Podsumowując…"
+        ]
+      ],
+      "mistakes": [
+        [
+          "Firstly, firstly, secondly, moreover, furthermore…",
+          "One major advantage is… For instance,…",
+          "Spójniki mają pomagać czytelnikowi, a nie udawać argumenty."
+        ],
+        [
+          "In my opinion I think that…",
+          "In my view,…",
+          "Nie powtarzaj tej samej funkcji wstępu."
+        ],
+        [
+          "Despite students need feedback…",
+          "Although students need feedback,…",
+          "Although + zdanie; despite + rzeczownik lub -ing (lub the fact that…)."
+        ],
+        [
+          "In conclusion, a completely new point is…",
+          "To conclude, the arguments above suggest…",
+          "Wniosek domyka argumentację; nie rozpoczyna nowej."
+        ]
+      ],
+      "modelTitle": "Should universities combine online materials with classroom lessons?",
+      "model": [
+        [
+          "Introduction",
+          "Universities increasingly use online resources alongside traditional lessons. In my view, combining these two approaches can make language education more effective, provided that digital materials support rather than replace classroom interaction."
+        ],
+        [
+          "Argument 1",
+          "One major advantage of online materials is that students can revise at their own pace. For instance, a student who finds formal report writing difficult can return to model texts and grammar explanations several times before submitting an assignment. This can help students prepare more confidently for classroom tasks."
+        ],
+        [
+          "Argument 2 & counterargument",
+          "However, online study alone cannot provide every opportunity for real communication. Classroom lessons allow students to ask questions, exchange ideas and practise responding spontaneously. Although digital exercises are convenient, they are most useful when combined with feedback and interaction."
+        ],
+        [
+          "Conclusion",
+          "To conclude, universities should use online resources as a complement to classroom teaching. A balanced approach provides both independent revision and meaningful opportunities to practise communication."
+        ]
+      ],
+      "task": "Czy studenci powinni obowiązkowo realizować projekty grupowe po angielsku? Napisz opinion essay z jasnym stanowiskiem, dwoma argumentami, przykładem i wnioskiem. 150–200 słów; na egzaminie zawsze stosuj wymagany limit.",
+      "checklist": [
+        "Odpowiadam na pytanie i mam jasne stanowisko.",
+        "Każdy akapit rozwija jeden argument.",
+        "Przykłady faktycznie wyjaśniają argumenty.",
+        "Wniosek podsumowuje, nie dodaje nowej tezy."
+      ],
+      "quiz": [
+        [
+          "Który spójnik pokazuje kontrast?",
+          [
+            "Consequently",
+            "Furthermore",
+            "Nevertheless"
+          ],
+          2,
+          "Nevertheless oznacza 'niemniej jednak', sygnalizuje kontrast."
+        ],
+        [
+          "Co powinno pojawić się w zakończeniu eseju?",
+          [
+            "Nowy argument niezwiązany z rozwinięciem",
+            "Synteza argumentów i stanowisko zgodne z poleceniem",
+            "Kopia całego pierwszego akapitu"
+          ],
+          1,
+          "Wniosek scala wcześniejsze argumenty."
+        ]
+      ]
+    }
+  ]
+}

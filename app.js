@@ -14,12 +14,14 @@ let data, quiz;
 const sections = {
   classroom: ["Presentations", "Prezentacje Prezi według kierunku, semestru i roku akademickiego.", "presentation"],
   grammar: ["World of Grammar", "Wyjaśnienia po polsku, struktury i przykłady z LEXICON.", "book"],
+  writing: ["Writing Lab", "Struktury tekstów, modele, słownictwo i ćwiczenia pisemne.", "writing"],
   videos: ["Video library", "Wybrane filmy Rock Your English.", "play"],
   revision: ["Revision", "Sprawdź swoją znajomość gramatyki w krótkich ćwiczeniach.", "quiz"]
 };
 const paths = {
   presentation: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8M7 9h10M7 12h7"/>',
   book: '<path d="M12 7c-2.5-2-5.8-2.7-9-1.6v14c3.2-1.1 6.5-.4 9 1.6 2.5-2 5.8-2.7 9-1.6v-14c-3.2-1.1-6.5-.4-9 1.6ZM12 7v14"/>',
+  writing: '<path d="M12 19H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M7 8h6M7 12h4M7 16h3M14 19l1-4 5-5 3 3-5 5-4 1Z"/>',
   play: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
   quiz: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 10 2 2 5-5M8 16h8"/>'
 };
@@ -89,8 +91,9 @@ function home() {
     '<a class="tile" href="#'+id+'">'+icon(ico)+'<h3>'+h(title)+'</h3><p>'+h(desc)+'</p><span class="tile-link">Otwórz →</span></a>').join("");
   const worldTiles = data.grammar.worlds.map(w=>'<a class="tile" href="#grammar?world='+h(w.id)+'"><span class="tile-label">'+w.topics.length+' zagadnień</span><h3>'+h(w.title)+'</h3><p>'+h(w.description)+'</p><span class="tile-link">Przejdź do gramatyki →</span></a>').join("");
   view.innerHTML = '<section class="hero"><div><h1><strong>ING</strong>NITION</h1><h2>English for Emergency Services</h2><p>Materiały do angielskiego dla studentów Akademii Pożarniczej. Learning. Thinking. Igniting.</p><div class="actions">'+(hasPresentations()?'<a class="btn primary" href="#classroom">Moje prezentacje →</a><a class="btn" href="#grammar">Zacznij od gramatyki</a>':'<a class="btn primary" href="#grammar">Zacznij od gramatyki →</a><a class="btn" href="#revision">Sprawdź swoją wiedzę</a>')+'</div></div><img class="hero-symbol" src="icon.svg" alt="" aria-hidden="true"></section>'+
-    sectionHead("Explore INGNITION")+'<div class="grid'+(hasPresentations()?' four':'')+'">'+tiles+'</div>'+
+    sectionHead("Explore INGNITION")+'<div class="grid explore">'+tiles+'</div>'+
     homePresentations()+
+    homeWriting()+
     sectionHead("World of Grammar", data.grammar.topics.length+" zagadnień · "+data.grammar.questions.length+" ćwiczeń","#grammar","Wszystkie zagadnienia")+'<div class="grid">'+worldTiles+'</div>'+
     sectionHead("Rock Your English","Wybrane materiały wideo","#videos","Zobacz bibliotekę")+'<div class="grid">'+data.videos.videos.slice(0,3).map(videoTile).join("")+'</div>';
 }
@@ -137,6 +140,106 @@ function classroom(initialPath="",initialYear="") {
   search.addEventListener("input",draw);
   draw();
 }
+
+function writingTile(t) {
+  return '<a class="tile writing-tile" href="#writing/'+h(t.id)+'">'+icon("writing")+'<h3 lang="en">'+h(t.title)+'</h3><span class="writing-pl">'+h(t.pl)+'</span><p>'+h(t.desc)+'</p><span class="tile-link">Zobacz wzór i zwroty →</span></a>';
+}
+function homeWriting() {
+  if(!data.writing?.topics?.length) return "";
+  const featured=["formal-letter","incident-report","data-analysis"].map(id=>data.writing.topics.find(t=>t.id===id)).filter(Boolean);
+  return sectionHead("Writing Lab","Wzory tekstów, słownictwo i praktyka","#writing","Wszystkie formy")+'<div class="grid">'+featured.map(writingTile).join("")+'</div>';
+}
+function writingLab() {
+  if(!data.writing) {
+    view.innerHTML=pageTitle("Writing Lab","Materiały do pisania po angielsku.")+notice("Nie udało się załadować przewodników. Odśwież stronę, aby spróbować ponownie.");
+    return;
+  }
+  const {topics,groups}=data.writing;
+  view.innerHTML=pageTitle("Writing Lab","Od pierwszego akapitu do ostatniej kropki. Wybierz formę, zobacz pełny wzór, naucz się zwrotów i sprawdź swój tekst.","INGNITION")+
+    '<div class="controls"><label class="grow">Szukaj formy lub zwrotu<input type="search" id="writing-search" placeholder="np. raport, complaint, passive voice"></label><label>Rodzaj tekstu<select id="writing-filter"><option value="">Wszystkie formy</option>'+groups.map(g=>'<option value="'+h(g.id)+'">'+h(g.title)+'</option>').join("")+'</select></label></div><div id="writing-results"></div>';
+  const search=$("#writing-search"), filter=$("#writing-filter");
+  function draw(){
+    const term=search.value.toLowerCase().trim();
+    const matches=groups.filter(g=>!filter.value||g.id===filter.value).map(g=>({g,items:topics.filter(t=>t.group===g.id&&(!term||[t.title,t.pl,t.desc,t.purpose,t.intro,...t.phrases.flat(),...t.grammar.flat()].join(" ").toLowerCase().includes(term)))})).filter(item=>item.items.length);
+    const n=matches.reduce((count,m)=>count+m.items.length,0);
+    $("#writing-results").innerHTML='<p class="search-results">'+(n===1?"1 forma":n===2||n===3||n===4?n+" formy":n+" form")+'</p>'+ (n?matches.map(({g,items})=>'<section aria-label="'+h(g.title)+'">'+sectionHead(g.title,g.description)+'<div class="grid">'+items.map(writingTile).join("")+'</div></section>').join(""):notice("Nie znaleziono odpowiadającej formy. Spróbuj np. „list”, „raport” lub „complaint”."));
+  }
+  search.addEventListener("input",draw);filter.addEventListener("change",draw);draw();
+}
+function writingChart(chart) {
+  if(!chart) return "";
+  return '<figure class="writing-chart"><figcaption><h3>'+h(chart.title)+'</h3><p>'+h(chart.subtitle)+'</p></figcaption><table><thead><tr><th scope="col">Month</th><th scope="col">0–'+h(chart.scale)+h(chart.unit)+'</th><th scope="col">Rate</th></tr></thead><tbody>'+
+    chart.rows.map(([label,value])=>'<tr><th scope="row" lang="en">'+h(label)+'</th><td><div class="writing-bar-track" aria-hidden="true"><div class="writing-bar" style="width:'+Math.max(0,Math.min(100,Number(value)/Number(chart.scale)*100))+'%"></div></div></td><td class="writing-value">'+h(value)+h(chart.unit)+'</td></tr>').join("")+
+    '</tbody></table><p class="writing-chart-note">'+h(chart.note)+'</p></figure>';
+}
+function writingSource(source) {
+  return source?'<aside class="writing-source"><h3>'+h(source.title)+'</h3><p lang="en">'+h(source.text)+'</p></aside>':"";
+}
+function writingModelHead(t,label,index) {
+  // For report-style genres these are genuine English headings, not teaching annotations.
+  return ["incident-report","formal-report","activity-report","proposal","summary","instructions"].includes(t.id)&&!(index===0&&["incident-report","activity-report"].includes(t.id)) ? label : "";
+}
+function writingModelDocument(t) {
+  const title=["formal-report","activity-report","proposal","summary","instructions"].includes(t.id)?t.modelTitle:"";
+  return (title?'<h3 class="model-document-title" lang="en">'+h(title)+'</h3>':"")+t.model.map(([label,txt],idx)=>{
+    const heading=writingModelHead(t,label,idx);
+    return '<div class="model-block"><div class="model-label" hidden>'+h(label)+'</div><div class="model-copy" lang="en">'+(heading?'<h4>'+h(heading)+'</h4>':"")+'<p>'+h(txt)+'</p></div></div>';
+  }).join("");
+}
+function writingPlainText(t) {
+  const title=["formal-report","activity-report","proposal","summary","instructions"].includes(t.id)?t.modelTitle:"";
+  return [title,...t.model.map(([label,txt],idx)=>[writingModelHead(t,label,idx),txt].filter(Boolean).join("\n"))].filter(Boolean).join("\n\n");
+}
+function writingTopic(id) {
+  const t=data.writing?.topics.find(topic=>topic.id===id);
+  if(!t){writingLab();return;}
+  const group=data.writing.groups.find(g=>g.id===t.group);
+  const links=t.links.map(topicById).filter(Boolean);
+  const jumpList=[["writing-structure","Budowa"],["writing-grammar","Gramatyka"],["writing-phrases","Słownictwo"],["writing-mistakes","Typowe błędy"],["writing-model","Wzór"],["writing-practice","Ćwiczenia"]];
+  view.innerHTML='<div class="breadcrumb"><a href="#writing">Writing Lab</a><span> / </span><span>'+h(group?.title||"")+'</span><span> / </span><span>'+h(t.title)+'</span></div>'+
+    '<div class="topic-heading writing-heading"><h1 lang="en">'+h(t.title)+'</h1><p>'+h(t.pl)+'</p></div>'+
+    '<section class="topic-intro writing-intro"><h2>'+h(t.motto)+'</h2><p>'+h(t.intro)+'</p><p><strong>Kiedy używać?</strong> '+h(t.purpose)+'</p></section>'+
+    '<nav class="writing-jumps" aria-label="W tym przewodniku">'+jumpList.map(([target,label])=>'<button type="button" class="btn" data-writing-jump="'+h(target)+'">'+h(label)+'</button>').join("")+'</nav>'+
+    '<section class="writing-section" id="writing-structure">'+sectionHead("Struktura tekstu","Kolejność ma znaczenie.")+
+    '<ol class="writing-steps">'+t.structure.map(([title,desc])=>'<li><h3 lang="en">'+h(title)+'</h3><p>'+h(desc)+'</p></li>').join("")+'</ol></section>'+
+    '<section class="writing-section" id="writing-grammar">'+sectionHead("Grammar in action","Nie tylko co napisać, ale też dlaczego tak.")+'<div class="topic-layout">'+t.grammar.map(([title,desc])=>'<div class="detail"><h3>'+h(title)+'</h3><p>'+h(desc)+'</p></div>').join("")+'</div>'+
+    (links.length?'<div class="writing-related"><span>Powtórz w World of Grammar:</span><div class="actions">'+links.map(item=>'<a class="btn" href="#grammar/'+h(item.id)+'">'+h(item.title)+' →</a>').join("")+'</div></div>':"")+'</section>'+
+    '<section class="writing-section" id="writing-phrases">'+sectionHead("Phrase bank","Zwroty do wykorzystania we własnym tekście.")+'<div class="writing-phrase-list">'+t.phrases.map(([en,pl])=>'<div class="writing-phrase"><strong lang="en">'+h(en)+'</strong><span>'+h(pl)+'</span></div>').join("")+'</div></section>'+
+    '<section class="writing-section" id="writing-mistakes">'+sectionHead("Do & don’t","Zamiast tego → napisz tak.")+'<div class="writing-mistakes">'+t.mistakes.map(([bad,good,why])=>'<article class="writing-mistake"><div class="writing-pair"><p><span class="writing-example-label writing-bad">✗ Unikaj</span><span lang="en">'+h(bad)+'</span></p><p><span class="writing-example-label writing-good">✓ Lepiej</span><span lang="en">'+h(good)+'</span></p></div><p class="writing-reason">'+h(why)+'</p></article>').join("")+'</div></section>'+
+    '<section class="writing-section" id="writing-model">'+sectionHead("Model text","Fikcyjny przykład napisany w brytyjskim angielskim.")+writingChart(t.chart)+writingSource(t.source)+
+    '<div class="writing-model-shell"><div class="writing-model-toolbar"><div><h3>'+h(t.modelTitle)+'</h3><span>Włącz objaśnienia, aby zobaczyć funkcję poszczególnych części.</span></div><div class="actions"><button type="button" id="writing-annotate" class="btn" aria-pressed="false">Pokaż objaśnienia</button><button type="button" id="writing-copy" class="btn">Kopiuj tekst</button></div><p id="writing-copy-status" role="status" class="writing-copy-status"></p></div><article id="writing-document" class="writing-document" aria-label="Modelowy tekst po angielsku">'+writingModelDocument(t)+'</article></div></section>'+
+    '<section class="writing-section" id="writing-practice">'+sectionHead("Your turn","Spróbuj samodzielnie, a potem sprawdź tekst.")+'<div class="detail writing-task"><h3>Zadanie pisemne</h3><p>'+h(t.task)+'</p><h3>Checklist</h3><div id="writing-checklist" class="writing-checklist">'+t.checklist.map((line,i)=>'<label><input type="checkbox" value="'+i+'"><span>'+h(line)+'</span></label>').join("")+'</div><p id="writing-check-status" class="search-results" role="status">0 / '+t.checklist.length+' punktów sprawdzonych</p></div>'+
+    '<div class="writing-quiz"><h3>Quick soundcheck</h3><p>Sprawdź, czy wiesz, jak zastosować najważniejsze zasady.</p>'+t.quiz.map(([q,options],i)=>'<fieldset class="writing-question"><legend>'+h(q)+'</legend><div class="choice-list">'+options.map((option,j)=>'<button type="button" class="choice" data-writing-q="'+i+'" data-writing-a="'+j+'">'+h(option)+'</button>').join("")+'</div><p class="writing-feedback" id="writing-feedback-'+i+'" role="status"></p></fieldset>').join("")+'<p id="writing-quiz-score" role="status" class="search-results">Odpowiedz na oba pytania.</p><button id="writing-quiz-reset" type="button" class="btn">Spróbuj ponownie</button></div></section>'+
+    '<div class="actions writing-end"><a href="#writing" class="btn primary">← Wszystkie formy</a>'+(links.length?'<a class="btn" href="#grammar">World of Grammar →</a>':"")+'</div>';
+  document.querySelectorAll("[data-writing-jump]").forEach(button=>button.addEventListener("click",()=>document.getElementById(button.dataset.writingJump)?.scrollIntoView({block:"start"})));
+  const annotate=$("#writing-annotate");
+  annotate.addEventListener("click",()=>{
+    const enabled=annotate.getAttribute("aria-pressed")!=="true";
+    annotate.setAttribute("aria-pressed",String(enabled));annotate.textContent=enabled?"Ukryj objaśnienia":"Pokaż objaśnienia";
+    $("#writing-document").classList.toggle("annotated",enabled);
+    document.querySelectorAll("#writing-document .model-label").forEach(label=>label.hidden=!enabled);
+  });
+  $("#writing-copy").addEventListener("click",async()=>{
+    const status=$("#writing-copy-status");
+    try{if(!navigator.clipboard?.writeText)throw Error("clipboard");await navigator.clipboard.writeText(writingPlainText(t));status.textContent="Tekst skopiowany.";}
+    catch{status.textContent="Nie udało się skopiować automatycznie. Możesz zaznaczyć tekst i skopiować go ręcznie.";}
+  });
+  const checks=[...document.querySelectorAll("#writing-checklist input")];
+  checks.forEach(input=>input.addEventListener("change",()=>{$("#writing-check-status").textContent=checks.filter(c=>c.checked).length+" / "+checks.length+" punktów sprawdzonych";}));
+  const choices=[...document.querySelectorAll("[data-writing-q]")],answers=new Array(t.quiz.length).fill(null);
+  function score(){
+    const n=answers.filter(a=>a!==null).length;
+    $("#writing-quiz-score").textContent=n===answers.length?"Wynik: "+answers.filter((a,i)=>a===t.quiz[i][2]).length+" / "+answers.length+" poprawnych odpowiedzi":"Odpowiedzi: "+n+" / "+answers.length;
+  }
+  choices.forEach(button=>button.addEventListener("click",()=>{
+    const i=Number(button.dataset.writingQ),a=Number(button.dataset.writingA),correct=t.quiz[i][2];
+    if(answers[i]!==null)return;answers[i]=a;
+    choices.filter(b=>Number(b.dataset.writingQ)===i).forEach(b=>{b.disabled=true;const j=Number(b.dataset.writingA);if(j===correct)b.classList.add("correct");else if(j===a)b.classList.add("wrong");});
+    $("#writing-feedback-"+i).textContent=(a===correct?"✓ Dobrze! ":"Nie tym razem. ")+t.quiz[i][3];score();
+  }));
+  $("#writing-quiz-reset").addEventListener("click",()=>{answers.fill(null);choices.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong");});t.quiz.forEach((q,i)=>$("#writing-feedback-"+i).textContent="");score();choices[0]?.focus();});
+}
+
 function grammar(initialWorld="") {
   const worlds=data.grammar.worlds;
   view.innerHTML=pageTitle("World of Grammar","Przeglądaj wyjaśnienia, przykłady i ćwiczenia z LEXICON.","INGNITION")+
@@ -245,6 +348,7 @@ function route() {
   quiz=null;
   if(page==="classroom"&&hasPresentations()) classroom(id,params.get("year")||"");
   else if(page==="grammar") id?topic(id):grammar(params.get("world")||"");
+  else if(page==="writing") id?writingTopic(id):writingLab();
   else if(page==="videos") videos();
   else if(page==="revision") revision(id||"all");
   else home();
@@ -252,12 +356,12 @@ function route() {
   scrollTo({top:0,behavior:"instant"});
 }
 async function loadJSON(file) {
-  const response=await fetch(file,file==="data/lessons.json"?{cache:"no-cache"}:{});
+  const response=await fetch(file,["data/lessons.json","data/writing.json"].includes(file)?{cache:"no-cache"}:{});
   if(!response.ok)throw Error(file+" ("+response.status+")");
   return response.json();
 }
-Promise.all([loadJSON("data/grammar.json"),loadJSON("data/lessons.json"),loadJSON("data/videos.json")]).then(([grammar,lessons,videos])=>{
-  data={grammar,lessons,videos};
+Promise.all([loadJSON("data/grammar.json"),loadJSON("data/lessons.json"),loadJSON("data/videos.json"),loadJSON("data/writing.json").catch(error=>{console.warn("Writing Lab",error);return null;})]).then(([grammar,lessons,videos,writing])=>{
+  data={grammar,lessons,videos,writing};
   const presentationNav=document.querySelector('[data-nav="classroom"]');
   if(presentationNav) presentationNav.hidden=!hasPresentations();
   route();

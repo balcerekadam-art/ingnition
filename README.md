@@ -2,7 +2,7 @@
 
 **English for Emergency Services** · Powered by LEXICON
 
-Student-facing hub for classroom presentations, World of Grammar, Rock Your English links and grammar revision. Designed for desktop, tablet and mobile in obsidian, silver and pink.
+Student-facing hub for classroom presentations, World of Grammar, Writing Lab, Rock Your English links and grammar revision. Designed for desktop, tablet and mobile in obsidian, silver and pink.
 
 ## Teacher panel — publish a Prezi
 
@@ -26,6 +26,7 @@ Serve the repository root over HTTP (e.g. `python -m http.server 8000`).
 
 - `data/lessons.json` contains student-facing catalogue metadata: programme records, legacy group aliases, and lessons with semester and academic year. The publishing workflow edits only this file.
 - `data/grammar.json` is a verbatim snapshot of LEXICON's `content/grammar.json`; source blob SHA: ede1c7cb23978faf5aaceb3f9c515eb6650ce37f. Update the copy when teaching content changes. It includes explanations and self-study questions, not LEXICON's exam data.
+- `data/writing.json` contains original Writing Lab guides, model texts, phrase banks, checklists and self-check questions. The model cases, chart data and source excerpts are fictional. Grammar links point to the existing World of Grammar topics.
 - `data/videos.json` lists public Rock Your English video links and associated grammar topic IDs. Videos belong to their creators. This site links to them; it does not rehost videos.
 - Do not publish confidential material, exam keys, personal data or third-party course materials without permission. The repository and any Pages site are public.
 
