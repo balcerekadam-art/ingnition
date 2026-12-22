@@ -312,3 +312,13 @@ html { scroll-padding-bottom:var(--footer-clearance,80px); }
   #site-footer { position:static; }
   body { padding-bottom:0; }
 }
+
+/* v0.6.0 – dostępna nawigacja i kontakt */
+.nav { flex-wrap:wrap; overflow:visible; min-width:0; }
+.nav a:focus-visible { outline:2px solid var(--pink); outline-offset:2px; }
+.contact-details { display:grid; gap:4px; margin:16px 0 0; }
+.contact-details dt { color:var(--muted); font-weight:650; }
+.contact-details dd { margin:0 0 14px; overflow-wrap:anywhere; }
+.contact-details dd:last-child { margin-bottom:0; }
+@media(max-width:650px){ .nav{gap:2px;} .nav a{padding:6px 8px;} }
+.writing-section { scroll-margin-top:var(--topbar-clearance,145px); }

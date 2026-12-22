@@ -14,13 +14,13 @@ LESSONS = ROOT / "data" / "lessons.json"
 def clean_text(value, field, max_length):
     value = str(value or "").strip()
     if not value or len(value) > max_length or any(ord(c) < 32 or ord(c) == 127 for c in value):
-        raise ValueError(f"{field}: enter a non-empty value of at most {max_length} characters.")
+        raise ValueError(f"{field}: wpisz niepustą wartość (maks. {max_length} znaków).")
     return value
 
 def clean_prezi(value):
-    value = clean_text(value, "Prezi link", 2048)
+    value = clean_text(value, "Link Prezi", 2048)
     if any(c.isspace() for c in value):
-        raise ValueError("Prezi link must not contain spaces.")
+        raise ValueError("Link Prezi nie może zawierać spacji.")
     url = urlsplit(value)
     hostname = (url.hostname or "").lower()
     if (
@@ -31,7 +31,7 @@ def clean_prezi(value):
         or url.port is not None
         or not url.path.strip("/")
     ):
-        raise ValueError("Provide a shareable HTTPS link to a presentation on prezi.com.")
+        raise ValueError("Podaj publiczny link HTTPS do prezentacji na prezi.com.")
     return value
 
 def parse_lesson_numbers(value):
@@ -151,16 +151,16 @@ def publish(catalogue, inputs):
 def main():
     event_path = os.environ.get("GITHUB_EVENT_PATH")
     if not event_path:
-        raise SystemExit("This tool must run via the teacher workflow.")
+        raise SystemExit("Uruchom to narzędzie z panelu nauczyciela.")
     with open(event_path, encoding="utf-8") as file:
         inputs = json.load(file).get("inputs", {})
     catalogue = json.loads(LESSONS.read_text(encoding="utf-8"))
     try:
         publish(catalogue, inputs)
     except ValueError as exc:
-        raise SystemExit(f"Publication rejected: {exc}")
+        raise SystemExit(f"Publikacja odrzucona: {exc}")
     LESSONS.write_text(json.dumps(catalogue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Presentation metadata validated and saved.")
+    print("Dane prezentacji sprawdzone i zapisane.")
 
 if __name__ == "__main__":
     main()

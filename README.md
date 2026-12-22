@@ -2,36 +2,41 @@
 
 **English for Emergency Services** · Powered by LEXICON
 
-Student-facing hub for classroom presentations, World of Grammar, Writing Lab, Speaking Lab, Rock Your English links and grammar revision. Designed for desktop, tablet and mobile in obsidian, silver and pink.
+Portal dla studentów Akademii Pożarniczej. Prezentacje, World of Grammar, Writing Lab, Speaking Lab, filmy Rock Your English i powtórki.
 
-## Teacher panel — publish a Prezi
+## Wersja 0.6.0 — Language & Accessibility Update
 
-Only users with write access to this GitHub repository can run its publishing workflow. Students have no publishing interface on the public INGNITION site. The Actions workflow configuration and published presentation data are public; do not enter confidential information.
+Nawigacja, komunikaty, porady, instrukcje i informacje organizacyjne są po polsku. Nazwy własne działów oraz terminologia pozostają po angielsku lub dwujęzycznie. Zdania, modele i odpowiedzi ćwiczeń pozostają po angielsku. Oryginalny plik LEXICON pozostaje bez zmian; tłumaczenia poleceń są nakładane w interfejsie.
 
-1. In Settings → Pages, set the publishing source to **GitHub Actions** once.
-2. Open **Actions → Teacher panel — Publish Prezi → Run workflow** on the default branch (`main`).
-3. Select a programme (SPBW, SPIB, NPBW, NPIB or NPBHP), enter the presentation title and a public/shareable HTTPS Prezi link. Semester defaults to 1; the academic year defaults to the current academic year (starting in October). Leave the lesson number empty to assign the next available number automatically. Combined lessons can be entered as e.g. `1 and 2`, `1/2`, `P1/P2` or `1–2`.
-4. Click **Run workflow**. Wait for the publishing and deployment jobs to succeed.
-5. The Presentations section appears on INGNITION automatically once the first presentation is published. Students choose their programme → semester, then optionally filter by academic year. The most recent year with presentations is selected by default.
+## Panel nauczyciela — publikacja Prezi
 
-Use the same programme, semester, academic year and lesson number to update an existing Prezi entry. If the lesson number is blank and the same Prezi link is already present for that programme, semester and academic year, it updates the existing entry rather than duplicating it. A different academic year creates a separate archived entry. Other resources on that lesson are preserved. Only student-ready presentation titles and shareable Prezi links should be entered. A successful deployment does not change the access permissions of a private Prezi; verify its sharing settings yourself.
+Panel jest dostępny wyłącznie dla osób z odpowiednimi uprawnieniami do repozytorium. Student nie ma przycisku publikacji na portalu. Konfiguracja i katalog prezentacji są publiczne: nie wpisuj informacji poufnych.
 
-For deploying changes without publishing a presentation, use **Actions → Deploy INGNITION → Run workflow**, or push changes to the default branch.
+1. W Settings → Pages ustaw źródło publikacji na **GitHub Actions**.
+2. Otwórz **Actions → Panel nauczyciela — publikacja Prezi → Run workflow** na gałęzi `main`.
+3. Wybierz kierunek, wpisz tytuł i publiczny link HTTPS Prezi. Semestr domyślnie 1, rok akademicki bieżący (od października). Pusty numer zajęć oznacza następny wolny numer; można wpisywać np. 1, P10, 1 and 2, 1/2, 1–3.
+4. Kliknij **Run workflow** i poczekaj na zakończenie publikacji.
+5. Studenci wybierają kierunek i semestr, następnie rok akademicki. Domyślnie wyświetlany jest najnowszy dostępny rok.
 
-## Running locally
+Ten sam kierunek, semestr, rok i numer aktualizują istniejący wpis. Pusty numer wraz z identycznym linkiem dla tego samego kierunku, semestru i roku również aktualizuje wpis. Inny rok tworzy osobny wpis archiwalny. Pozostałe materiały zajęć są zachowane. Publikacja nie zmienia uprawnień prywatnego Prezi: sprawdź ustawienia udostępniania.
 
-Serve the repository root over HTTP (e.g. `python -m http.server 8000`).
+Aby opublikować zmiany bez dodawania prezentacji, wybierz **Actions → Deploy INGNITION → Run workflow** lub zapisz zmiany na gałęzi głównej.
 
-## Content files
+## Uruchomienie lokalne
 
-- `data/lessons.json` contains student-facing catalogue metadata: programme records, legacy group aliases, and lessons with semester and academic year. The publishing workflow edits only this file.
-- `data/grammar.json` is a verbatim snapshot of LEXICON's `content/grammar.json`; source blob SHA: ede1c7cb23978faf5aaceb3f9c515eb6650ce37f. Update the copy when teaching content changes. It includes explanations and self-study questions, not LEXICON's exam data.
-- `data/writing.json` contains original Writing Lab guides, model texts, phrase banks, checklists and self-check questions. The model cases, chart data and source excerpts are fictional. Grammar links point to the existing World of Grammar topics.
-- `data/speaking.json` contains the original Speaking Lab guide: presentation structure, rhetoric, bilingual phrases, cue-card model, practice tasks and checklist. The optional rehearsal timer and editable cue cards are browser-only and do not store or transmit student input.
-- `data/videos.json` lists public Rock Your English video links and associated grammar topic IDs. Videos belong to their creators. This site links to them; it does not rehost videos.
-- Do not publish confidential material, exam keys, personal data or third-party course materials without permission. The repository and any Pages site are public.
+W katalogu repozytorium uruchom `python -m http.server 8000`.
 
-## Source
+## Dane
+
+- `data/lessons.json` — katalog prezentacji z kierunkami, semestrami, latami i aliasami. Tylko ten plik jest edytowany przez panel publikacji.
+- `data/grammar.json` — niezmieniona kopia LEXICON (SHA: ede1c7cb23978faf5aaceb3f9c515eb6650ce37f). Zawiera wyjaśnienia i pytania do samodzielnej nauki, nie dane egzaminacyjne.
+- `data/writing.json` — autorskie przewodniki, wzory, zwroty, listy kontrolne i pytania. Przykłady, dane wykresów oraz teksty źródłowe są fikcyjne.
+- `data/speaking.json` — autorski przewodnik, karty z hasłami, retoryka, zwroty i zadania. Minutnik i karty działają lokalnie; nie zapisują ani nie transmitują wpisywanych treści.
+- `data/videos.json` — publiczne odnośniki Rock Your English. Filmy należą do ich twórców; portal ich nie przechowuje.
+
+Nie publikuj danych poufnych, kluczy egzaminacyjnych, danych osobowych studentów ani cudzych materiałów bez zgody.
+
+## Źródła
 
 LEXICON: https://github.com/balcerekadam-art/lexicon
 
