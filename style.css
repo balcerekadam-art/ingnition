@@ -27,12 +27,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .topbar-inner { max-width: 1230px; margin: auto; padding: 16px 28px; display: flex; justify-content: space-between; gap: 20px; align-items: center; }
 .brand { display: flex; gap: 10px; align-items: center; color: var(--silver); min-width: max-content; }
 .brand:hover { text-decoration: none; }
-.brand-mark { display: grid; place-items: center; width: 48px; height: 48px; background: #262630; border: 1px solid #494952; border-radius: 11px; font-size: 23px; font-weight: 850; letter-spacing: -3px; position: relative; }
-.brand-mark span { display: inline; }
-.brand-mark { display: flex; align-items:center; justify-content:center; padding-right: 3px; }
-.brand-mark span, .wordmark b, footer b { color: var(--pink); }
-.wordmark { font-weight: 850; letter-spacing: .095em; line-height: 1.1; font-size: 22px; }
-.wordmark small { display: block; font-size: 8px; letter-spacing: .13em; color: var(--muted); font-weight: 600; margin-top: 6px; }
+.brand-logo { display: block; width: 240px; max-width: 100%; height: auto; }
+footer b { color: var(--pink); }
 .nav { display: flex; gap: 5px; align-items: center; overflow-x: auto; scrollbar-width: thin; }
 .nav a { white-space: nowrap; color: var(--muted); font-weight: 650; font-size: 14px; padding: 8px 12px; border-radius: 7px; }
 .nav a:hover { color: var(--white); background: var(--panel); text-decoration: none; }

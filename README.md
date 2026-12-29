@@ -4,6 +4,10 @@
 
 Portal dla studentów Akademii Pożarniczej. Prezentacje, World of Grammar, Writing Lab, Speaking Lab, filmy Rock Your English i powtórki.
 
+## Wersja 0.6.2 — Visual Identity Update
+
+Zatwierdzone logo INGNITION, favicon, Apple Touch Icon oraz ikony PWA 192/512 px. Manifest używa względnych ścieżek dla GitHub Pages. Wersja pamięci podręcznej zasobów: `0.6.2` (parametry `?v=0.6.2`); aplikacja nie używa service workera. Nawigacja v0.6.1, kolorystyka i materiały edukacyjne pozostają zachowane.
+
 ## Wersja 0.6.0 — Language & Accessibility Update
 
 Nawigacja, komunikaty, porady, instrukcje i informacje organizacyjne są po polsku. Nazwy własne działów oraz terminologia pozostają po angielsku lub dwujęzycznie. Zdania, modele i odpowiedzi ćwiczeń pozostają po angielsku. Oryginalny plik LEXICON pozostaje bez zmian; tłumaczenia poleceń są nakładane w interfejsie.
