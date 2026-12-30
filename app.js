@@ -424,6 +424,7 @@ function revision(initial="all") {
 function renderQuiz() {
   if(!quiz)return;
   if(quiz.index>=quiz.questions.length){ finishQuiz();return; }
+  quizMenuBack(quiz.group);
   const state=quiz, q=state.questions[state.index], choices=shuffle(q.options), total=state.questions.length, typed=q.typed===true;
   view.innerHTML=pageTitle("Powtórki","Rozwiąż zadania we własnym tempie.")+
     '<section class="practice-panel"><div class="practice-progress"><span>Pytanie '+(state.index+1)+' / '+total+'</span><span>Wynik: '+state.score+'</span></div><div class="progress-track" role="progressbar" aria-label="Postęp" aria-valuenow="'+state.index+'" aria-valuemax="'+total+'"><div class="progress-fill" style="width:'+(state.index/total*100)+'%"></div></div><p class="question-total">'+(typed?"Wpisz poprawną odpowiedź.":"Wybierz poprawną odpowiedź.")+'</p><h2>'+h(localPrompt(q.prompt))+'</h2>'+
@@ -448,17 +449,43 @@ function renderQuiz() {
   if(typed)$("#typed-form").addEventListener("submit",e=>{e.preventDefault();check($("#typed-answer").value);});
   else document.querySelectorAll("[data-choice]").forEach(b=>b.addEventListener("click",()=>check(choices[Number(b.dataset.choice)])));
   $("#next-question").addEventListener("click",()=>{if(!state.answered)return;state.index++;state.answered=false;renderQuiz();});
-  $("#quit-quiz").addEventListener("click",()=>{quiz=null;revision(state.group);});
+  $("#quit-quiz").addEventListener("click",()=>{quiz=null;revision(state.group);menuNavigation("revision","revision",location.hash.slice(1).split("/").slice(1).join("/"),new URLSearchParams());});
 }
 function finishQuiz() {
   const state=quiz,n=state.questions.length,pct=Math.round(state.score/n*100);
   recordProgress(state.group,state.score,n);quiz=null;
+  quizMenuBack(state.group);
   view.innerHTML=pageTitle("Powtórki","Wynik powtórki")+'<section class="practice-panel"><div class="tile-mark" style="font-size:48px">'+pct+'%</div><h2>'+state.score+' / '+n+' poprawnych odpowiedzi</h2><p>Możesz powtórzyć ten sam zakres lub przejść do innego zagadnienia.</p><div class="actions"><button class="btn primary" id="again">Nowa próba</button><a class="btn" href="#grammar">Wróć do gramatyki</a></div></section>';
-  $("#again").addEventListener("click",()=>revision(state.group));
+  $("#again").addEventListener("click",()=>{revision(state.group);menuNavigation("revision","revision",location.hash.slice(1).split("/").slice(1).join("/"),new URLSearchParams());});
 }
 function contact() {
   view.innerHTML=pageTitle("Kontakt","Studium Języków Obcych · Akademia Pożarnicza","INGNITION")+
     '<section class="detail"><h2>Adam Balcerek</h2><dl class="contact-details"><dt>Adres e-mail</dt><dd><a href="mailto:abalcerek@apoz.edu.pl">abalcerek@apoz.edu.pl</a></dd><dt>Godziny dyżuru</dt><dd>Środy, 11:30–13:00</dd><dt>Pokój</dt><dd>230 · budynek F</dd></dl></section>';
+}
+function menuNavigation(active,page,id,params) {
+  let bar=document.getElementById("menu-navigation");
+  if(!bar){
+    bar=document.createElement("nav");bar.id="menu-navigation";bar.className="actions";bar.setAttribute("aria-label","Nawigacja po menu");bar.style.cssText="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px";
+    view.before(bar);
+  }
+  bar.hidden=active==="home";bar.style.display=bar.hidden?"none":"flex";
+  let parent="#home";
+  if(page==="classroom"&&id){
+    const [code,semester]=id.split("/"),alias=data.lessons.aliases?.[code];
+    parent=(semester||alias?.semester)?programmePath(alias?.group||code):"#classroom";
+  }else if(page==="grammar"&&id){
+    const w=worldByTopic(id);parent=w?"#grammar?world="+encodeURIComponent(w.id):"#grammar";
+  }else if(page==="grammar"&&params.get("world"))parent="#grammar";
+  else if(page==="writing"&&id)parent="#writing";
+  else if(page==="speaking"&&params.get("part"))parent="#speaking";
+  else if(page==="revision"&&id&&id!=="all")parent=topicById(id)?"#grammar/"+encodeURIComponent(id):"#revision";
+  bar.innerHTML='<a class="btn" id="menu-back" href="'+h(parent)+'">← Powrót</a><a class="btn" href="#home">⌂ Strona główna</a>';
+}
+function quizMenuBack(group){
+  const back=document.getElementById("menu-back");
+  if(!back)return;
+  back.href="#revision"+(group==="all"?"":"/"+encodeURIComponent(group));
+  back.onclick=e=>{e.preventDefault();quiz=null;revision(group);const raw=location.hash.slice(1).split("?")[0];menuNavigation("revision","revision",raw.split("/").slice(1).join("/"),new URLSearchParams());scrollTo({top:0,behavior:"instant"});};
 }
 function route() {
   if(!data)return;
@@ -477,6 +504,7 @@ function route() {
   else if(page==="revision") revision(id||"all");
   else if(page==="contact") contact();
   else home();
+  menuNavigation(active,page,id,params);
   document.title=(sections[active]?.[0]||"Strona główna")+" — INGNITION";
   scrollTo({top:0,behavior:"instant"});
 }
